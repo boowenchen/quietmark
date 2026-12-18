@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "68",
+    "opening": "near-intents-agent-api/audit/v2\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:04:32.764Z\",\"evidenceHash\":\"425523553832e66cc7d3263b7c2cb0366696335e40d7bf9f12a5227347baa743\",\"resourceId\":\"op_-jRaEThFR4pY0DzamUVZT1cObMvxIHA-RWhK0mhiXXb\",\"salt\":\"JQyUmJUFgehbL1sr0i7dagFzz6n0QBJ8a6CKUejQq0w=\"}",
+    "terms": "{\"amount\":\"50799\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"recipient\":\"2b9a7a849327cf0a72ea44fff8a0b983cb5f3ffd4c25d0e726cdb81d273c27fe\",\"reference\":\"sha256:5d5115aa6ad26dfe386078f7036d15bb032a08762e7fb196568bef328584af3f\",\"tx_hash\":\"ZhF1D4Mt3h11MAeTtepULF6hKo5eHX65FRmd7c3Pdwy\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "2b9a7a849327cf0a72ea44fff8a0b983cb5f3ffd4c25d0e726cdb81d273c27fe",
+    "salt": "a8c45236dde1ff247a48da977a846d5d46f75f8db3dee1e2bfc316aa6975126e",
+    "priceSalt": "d6919acacee21490a1fd402837aeb274991244c4ef659ec26651795434e847bc",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "50799"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "6077",
+    "b": "22179",
+    "jobId": "f2e1ac4da3043c644e5503e6fa049f53dbd9a98627c48a965ad4693055ddf6b3",
+    "tier": 0
+  },
+  "public": {
+    "entry": "0b0c0cda9d31d3ebfa7f059b728cbdf1968fb34b3e736182766514e9aeb2035c",
+    "R": "5d5115aa6ad26dfe386078f7036d15bb032a08762e7fb196568bef328584af3f",
+    "Cp": "01984cda35730ef9a774ad2c86e440fbbef13f501575107c40b3d36b79c2f9e7",
+    "Cprice": "79f4b7e1b3b544238875cfa567683378080de617f5884acd4838f17186b1366d",
+    "nullifier": "e2aa0f641881df5a1fcbb13281d34adea3975c21a9a0436ce3987059e50a8d55",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.2: opening starts with the audit/v1 prefix line",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: audit opening has the wrong prefix",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

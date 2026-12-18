@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "66",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.swap\",\"createdAt\":\"2026-12-18T10:04:25.183Z\",\"evidenceHash\":\"a4d49dee7e79ed588fa35137b0f705a6321c113748d063b4e1be94d829993500\",\"resourceId\":\"op_mpxUybkau9yZ_uoXo6oQUe-kCxEmlhwKW_pyIF10ANl\",\"salt\":\"71iSV/neaqkp+tz45xC6dOqM9GKFoGB39uV9AxQ26mM=\"}",
+    "terms": "{\"amount\":\"80794\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"destination_tx_hash\":\"GZQRGeeWqSU9kftzVQS85U4shi4zR8fHAtEXwTdR7j6t\",\"recipient\":\"ec48522c29b0450fc4cb70deeea06975b5eaea350503afa8cdf118f0a57979bc\",\"reference\":\"sha256:2ccdf71a52bb3e5af35ca0608a39e7049472c8e72e59e115c358f52ecf9d9390\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "ec48522c29b0450fc4cb70deeea06975b5eaea350503afa8cdf118f0a57979bc",
+    "salt": "4c60ffbb91fa3a61726ab38cbf5af0a90bf2361ff020e35cca293bbaddb9543e",
+    "priceSalt": "f52c5cfefb3e12022c38c8abcd5cec683a5d5191c09208b7032628e297c18954",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "80794"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "8845",
+    "b": "22550",
+    "jobId": "1b01a987cce12eb056e22256dc2ada4775eba1cebd439b79950e5e0736d1ccec",
+    "tier": 0
+  },
+  "public": {
+    "entry": "04861658368c0af3e0e331962d1d5838b722fde2070d6f6c4f5ac2ca21310ac7",
+    "R": "2ccdf71a52bb3e5af35ca0608a39e7049472c8e72e59e115c358f52ecf9d9390",
+    "Cp": "6489e0662b39f2849f0b4a9da59c7a8b8b9e9e99c48dcc5853d57723f41d2b2a",
+    "Cprice": "de8514a5c9efa60a71b4f83ef6a9309c97574d956446fa62df2c97c615b44468",
+    "nullifier": "ec931723a35d410b170190e3c9b66749ec98c1a562397b69860db7210e48b76f",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.2: action is execute.receipt",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: the opening is not a receipt's",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

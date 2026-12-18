@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "49",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:03:16.649Z\",\"evidenceHash\":\"fde5f7d2715a0d180af71422796ed6d40e41df2af6ee4bea169e0d755fbd0d6f\",\"resourceId\":\"op_4qlbPTOC3fLxWsGwPxO2RYF_rbyV7mDguNbA3SMTcjw\",\"salt\":\"a7++qWMZ18cil/ocUMxlOOT9DSSgU9ve3d+ZrAKPpds=\"}",
+    "terms": "{\"amount\":\"80041\",\"asset\":\"nep141:usdc.near\",\"confidential\":true,\"recipient\":\"2ac475f49c23df10b87bef7ff89c62dd094e0fbaea0c28b06d7f2f4c1ac2542d\",\"reference\":\"sha256:9aa34f09dce1d844065ef32baea56289607787ec5d4ce256f59b560d04e8f04a\",\"settlement_tx_hash\":\"3Q9y14zkZx2X2orEQSx1SmjHJZC3NLojEgYBM7SxzPHm\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "2ac475f49c23df10b87bef7ff89c62dd094e0fbaea0c28b06d7f2f4c1ac2542d",
+    "salt": "1398542f29fcc5af21503f1554f44a3717334560b7a82020a470ad9e6b603fc7",
+    "priceSalt": "43a9d095181c1a1f3772ba64174024953717085ba0d2861bc1605c929ce6f1f2",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "80041"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "1057",
+    "b": "25437",
+    "jobId": "40b63ea8c0f4272af25abe5dd9249d88fb091e70f6891e7bd9a63b0358be59b5",
+    "tier": 0
+  },
+  "public": {
+    "entry": "8cc8e065af523412a7194ba477020c7f94203f086ce7e154a1461681d8b3eac0",
+    "R": "9aa34f09dce1d844065ef32baea56289607787ec5d4ce256f59b560d04e8f04a",
+    "Cp": "8fed38c80124403f020cb000a8d3de0f43887cb70aa3aece8a0ccaeec9f50e84",
+    "Cprice": "fd5c22ff75f0a4e8dbf2b8b7d1e42f767bbd3b09b11b3dac01a80c8326ec2011",
+    "nullifier": "6c48c7c7389192d1766a62dda985674c4289bec8af4f773a42cf08e1458f8b1d",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.6: asset equals one of the 5 constants",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: the payment's asset is not the expected one",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "8",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:00:32.761Z\",\"evidenceHash\":\"372a96c3ca09374a48cd40fbc13667fbb79a4ca0729932368b1a7a66cd1d47ea\",\"resourceId\":\"op_qPQ52_0iHyYxkaLQhagjvr4Iufzdoc2EYD3uGY__M-R\",\"salt\":\"9jp4PX+nmcjgbryeFH92hCdRkV/jsrvQxruOGy2L7EM=\"}",
+    "terms": "{\"amount\":\"2000000241\",\"asset\":\"nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1\",\"confidential\":true,\"receipt_hash\":\"FVCQKagxoqyzchwTQxb7FiexhFw8RmNMSbyzUbRTcLbN\",\"recipient\":\"a44e78fe9373bdae58b31446b7b74bfbf7018e40ee5a9ab8ce0095f2e9d5bd96\",\"reference\":\"sha256:3536b01b19001c52fee0fc8964479f2e114f4aae6d6bedb23f1ea963ca7eb525\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "a44e78fe9373bdae58b31446b7b74bfbf7018e40ee5a9ab8ce0095f2e9d5bd96",
+    "salt": "8e44c7cb7905ed7012e6fb382e2f56242aba9b902003ba94d56c24f5142bbbca",
+    "priceSalt": "20cb36578cf331f875f252f8e17b6e268deb620c864adf9e0a754ec9e35637dc",
+    "asset": "nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1",
+    "amount": "2000000241"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "1449",
+    "b": "20529",
+    "jobId": "59b7e44b6d7336f28bb04c8b2201e243412d1f1b553100167525313c4952edc0",
+    "tier": 4
+  },
+  "public": {
+    "entry": "0340ef677f4b6b77bcf378ca9cca490001a8f68c32ebc74a2fe692e73bc53717",
+    "R": "3536b01b19001c52fee0fc8964479f2e114f4aae6d6bedb23f1ea963ca7eb525",
+    "Cp": "57201f4374931ec0067f6a2c81ea2386ce676becc70370da7809c1cb602cc70e",
+    "Cprice": "f8bacf1a2c8c4538d96bb0f18e634c07ccc841bd24c8fcad8d37b029c346ed4f",
+    "nullifier": "e6052cd2c8bd5ea31e2f18475898e8cf16f90882b2c3fd5f7c177ad629bd539c",
+    "minUnits": "1000000000"
+  },
+  "expect": "accept",
+  "reason": "valid transfer, asset 2 (6 decimals), tier 4",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

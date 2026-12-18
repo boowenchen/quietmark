@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "27",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:01:50.794Z\",\"evidenceHash\":\"923e7e0d0cf2be3a778195777998ce78761ee38785930e510d020d810b80cd85\",\"resourceId\":\"op_HoPAFvWYcT_ouukkUcDsr1Wr31OjHJM5D-e_Cuo-KQ1\",\"salt\":\"BfqCc+wbvOGjpVbZKjVkxxqeT5dfiwDBA7GRGOCuoIY=\"}",
+    "terms": "{\"amount\":\"50833\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"receipt_hash\":\"5LacvecGzp674YdPbq1xC6q7L3NQBVASneDMzb8NABdH\",\"recipient\":\"ab\",\"reference\":\"sha256:0c1bee370f7ad6756deb631af580783c35f018bdb98a911c9266409cc023bbf6\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "ab",
+    "salt": "63f0394e761386cc12f33d002b6ea6f27cfde9019f185b6de56aeda63d2283ab",
+    "priceSalt": "b53134f293c0146ae15fee60bebb4b31e81affcd2bca257086bc2ecd4f117ae9",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "50833"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "3783",
+    "b": "20749",
+    "jobId": "30a09a96bdeb6f8f6e9c435469a9a7e53ba3cd4af1807e2201f80d9eb7c14edc",
+    "tier": 0
+  },
+  "public": {
+    "entry": "d6fccb0d9747df86365ff2f62cd58030b224c9838982306a8da68a0dd3f2eef5",
+    "R": "0c1bee370f7ad6756deb631af580783c35f018bdb98a911c9266409cc023bbf6",
+    "Cp": "726a66ba48ae670a218d40ca9b098cdb40260fca1cc353b19b8c52b64408946e",
+    "Cprice": "803ab6e18535666b1a27d204d7a68ae8522e264707d559a82dd82d7eab0ea0cd",
+    "nullifier": "b04701f5f30813c59c2da6cf9c3bb04864319e6fc50a6c6c2853e1cc270f0096",
+    "minUnits": "10000"
+  },
+  "expect": "accept",
+  "reason": "valid receipt with a 2-character recipient and a single settlement hash",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

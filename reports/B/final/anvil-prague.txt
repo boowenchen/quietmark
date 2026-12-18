@@ -1,0 +1,2 @@
+forge-final prague: deploy gas total 7268981; verify tx status 0x1 gasUsed 2753481
+forge-final-opt prague: deploy gas total 3760372; verify tx status 0x1 gasUsed 909770

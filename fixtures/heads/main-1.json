@@ -1,0 +1,11 @@
+{
+  "origin": "api.agentsonintents.com/log",
+  "size": 1,
+  "root": "e5d0f193e1ec6cf7f688a0c1ef3fa6b2ad3522fe284bf3e4e1d7b845ea3b2a08",
+  "nonce": "63575a01b8820385c54cf732a190d5e07c0b2f4720fa531027907d68298f202f",
+  "payload": "{\"nonce\":\"63575a01b8820385c54cf732a190d5e07c0b2f4720fa531027907d68298f202f\",\"checkpoint\":\"api.agentsonintents.com/log\\n1\\n5dDxk+HsbPf2iKDB7z+msq01Iv4oS/Pk4de4Reo7Kgg=\\n\"}",
+  "witnessSig": "939fe7b284a27f704b12929e48c5ca468f5903402ece30db62fca384e752ae079a916086e9c227b7bb555b78085ec2be3f6a19eafbc553bca52c5b95c24f380b",
+  "witnessKey": "acc07f7509a7ec348ed05e3291bb125504dc02ff7c063e58facf63af7bf85bf8",
+  "expect": "accept",
+  "reason": "valid head signed by the mock witness key"
+}

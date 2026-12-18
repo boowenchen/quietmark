@@ -1,0 +1,14 @@
+node_modules/
+*.log
+.tmp/
+out/
+cache/
+target/
+dist/
+coverage/
+broadcast/
+deployments/
+.env
+.env.*
+*.key
+secrets/

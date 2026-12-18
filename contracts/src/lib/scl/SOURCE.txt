@@ -1,0 +1,20 @@
+Vendored, unmodified: Smooth Crypto Lib (SCL)
+Repository: https://github.com/get-smooth/crypto-lib
+Commit:     5d261bd33446a6eb974f4478e36ff7dacf924120 (version 0.2.1, 2026-11-17)
+Licence:    MIT (LICENSE in this folder)
+Only the files needed by src/lib/Ed25519.sol are copied, at their upstream paths.
+Git blob ids (equal to upstream; check with: git ls-tree -r HEAD contracts/src/lib/scl):
+  7c2b2958e6573bd1c94fd0f8a9110254e49b28b2 src/lib/libSCL_EIP6565.sol
+  da17c856488f293c9944a685524c6babc2ba7f06 src/fields/SCL_wei25519.sol
+  f2c1acf26486397a50fdb26f8515998c4bb37f60 src/fields/SCL_secp256r1.sol
+  5e888e7194ad580f78a5fa46ffaa469ce85c880b src/modular/SCL_sqrtMod_5mod8.sol
+  0b1520fa94ef0ac994f317ce213912bd29d7109e src/modular/SCL_modular.sol
+  89f26bd5c8be38604ba4061b0afd77aead11408f src/include/SCL_mask.h.sol
+  ef04ab2dda079a8ef3faaa00be98a99c54e4026f src/include/SCL_field.h.sol
+  d604d7e18484c7bd46838932d9a11820d40e20c8 src/include/SCL_errcodes.sol
+  f13fdd551b44b1bc11733b40db51990c413fb482 src/elliptic/SCL_ecOncurve.sol
+  50517757dc7bcdebd7ae3a3ed598d1bbd13c29e7 src/elliptic/SCL_mulmuladdX_fullgenW.sol
+  853ff6ea852e37965e9e36713d46fdc9506c9d7e src/hash/SCL_sha512.sol
+  00212fa3905fbbdbdcb1b5a7d062ffed4c247022 external/sha512/Sha2Ext.sol
+  db3abc775b3ac69ee04613a71f805419153de363 external/sha512/LibBytes.sol
+  d5d90a60002c50f2500cb2605a7877d2253a117b LICENSE

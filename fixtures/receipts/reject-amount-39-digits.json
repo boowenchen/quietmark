@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "46",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:03:04.245Z\",\"evidenceHash\":\"63d4747a835a19278c8b1601deb0b4b69282fe120033e02edcbcec8e43581c9e\",\"resourceId\":\"op_ShcBuJXVeeIA-v5u6Mx_fI2deVjK1X0JDcFJtnWvvew\",\"salt\":\"gYgbTe7qiAYZv+tjXkzkhxSRlrqMqgHjG/5RheiPj/c=\"}",
+    "terms": "{\"amount\":\"100000000000000000000000000000000000000\",\"asset\":\"nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near\",\"confidential\":true,\"recipient\":\"d52ce8320021abfc67dc6324beb6639be6d6945ec949ceffe370077f1be7d9d3\",\"reference\":\"sha256:82b2c2d19018a93ab0a220596ae0a1a55c8c56d8c5d0f9327e112647134dea0a\",\"tx_hash\":\"4kXcbqaZrWQjtFr2VKBhy5mhsKHR57uBpdY7rrbbd3cD\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "d52ce8320021abfc67dc6324beb6639be6d6945ec949ceffe370077f1be7d9d3",
+    "salt": "b9c2dfde3f29c9c72922f33ce2b7b0d56b1abe0dc5df3ddeec07cd286862b380",
+    "priceSalt": "050c46e69026d548a5279292ac6d31d3e647c50eea0a139e304d0d9535655f90",
+    "asset": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+    "amount": "100000000000000000000000000000000000000"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "8713",
+    "b": "24860",
+    "jobId": "fd5b3d634aba847c12cb52afd86154be8e24392c74a062b6e9e0b1693a164f93",
+    "tier": 0
+  },
+  "public": {
+    "entry": "6362c43a735e2fa937475aab59a5ca8df2cd4ba65f346e2aa980fa9baa863084",
+    "R": "82b2c2d19018a93ab0a220596ae0a1a55c8c56d8c5d0f9327e112647134dea0a",
+    "Cp": "bfe9d16ded2e006f058d070fafc60629ef2e2ae7fb5908989b1c0d6deb26be3e",
+    "Cprice": "46d48a90cc857c1ac134969af139a2953bebdb7f6cb37855035947f903352f27",
+    "nullifier": "220adcd5a6d1eb007b8d55de2c1930e5118c40a8bb2bf24f2ae3f253e911dc06",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.5: amount matches [1-9][0-9]{0,37}; 39 digits",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

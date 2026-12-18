@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "59",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:03:57.960Z\",\"evidenceHash\":\"9f052b01b630254dfb4a88a6e7df422a9b562c25074c626cb90ea5afc785c8ee\",\"resourceId\":\"op_vP3imjXxqn0wMLG3XheJLWXgi_E168llB174EVymCYh\",\"salt\":\"oyqT/oCxlG+tHJ/QtdBTZdlCBkvlpRB7UxMQBQlDs2R=\"}",
+    "terms": "{\"amount\":\"80902\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"recipient\":\"a1fbd449720e07be824ab93ced09517fbced3446ab0260d9bc00f33c6fd32009\",\"reference\":\"sha256:54c5b543bc41c22f6b8459e05d62d31e1bd9f9b948589758fbf7c9cdbf2fc29c\",\"transfer_intent_hash\":\"5ybkDLeuvhkRzfJGkFBqh7DAiAa758R6oFmtw4kHTKnd\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "a1fbd449720e07be824ab93ced09517fbced3446ab0260d9bc00f33c6fd32009",
+    "salt": "b2fb4c7556c49187e6eb0dc646ec36ebc0e46baf231bcff92db839b9551a67be",
+    "priceSalt": "6fbfc024ff26f96b59c939528518b1762e65d4724b971e279ed926003fa5b36f",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "80902"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "2767",
+    "b": "23983",
+    "jobId": "fd69b0009044e750330714b6a63777ee7f14f4ed35f627405401c0fee0e530e9",
+    "tier": 0
+  },
+  "public": {
+    "entry": "7e6717924b72231ce5d07efc103349a00d690e1bd4e5535fb14881387b88026e",
+    "R": "54c5b543bc41c22f6b8459e05d62d31e1bd9f9b948589758fbf7c9cdbf2fc29c",
+    "Cp": "99c8abd3e5ac7a7afdf206c9f4df2f6fadd70228be6fd6ab10d4d24d7746056e",
+    "Cprice": "8a9a811eb228f30043bdb8f3b0f31b7d178c8ff16d252ad9827c41da055cb005",
+    "nullifier": "5ea1210b56e2c33600369facef2344c3e1280b927d7270370672c63ccc9de8c5",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.2: salt is canonical padded base64 (last character's two low bits zero)",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: malformed base64",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

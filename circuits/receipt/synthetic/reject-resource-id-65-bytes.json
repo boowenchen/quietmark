@@ -1,0 +1,35 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "mock.quietmark.test/log",
+    "leaf_index": "7",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T12:34:56.789Z\",\"evidenceHash\":\"820792ee24ac32477cbf32ec3509401d06327f2288be8b8a0e7bc3c91a27bec5\",\"resourceId\":\"op_rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr\",\"salt\":\"6JJrcSCdUTQY9Q4rDlsZQRmWpdSIYjpYmnhXkfi0hhw=\"}",
+    "terms": "{\"amount\":\"1000000\",\"asset\":\"nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1\",\"confidential\":true,\"intent_hash\":\"QtNc5QGBYHSNQfrCgq3zpBywENrmWrHoqESMrzZ4YbcV\",\"recipient\":\"yakrhb6bg5kh.near\",\"reference\":\"sha256:d2ee9c015a93bc3f678ecfec64399f9afe0aefbaaaa2b7765d379f417eb56455\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "yakrhb6bg5kh.near",
+    "salt": "719e61e5a9ba0f4379c48a7401107ea83ef45794d5f009605f04818275e852c0",
+    "priceSalt": "eae8f2f97a82ebe230e3a65c3f55e10c865da7478abafaab68cd8d0c2d4b9f9c",
+    "asset": "nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1",
+    "amount": "1000000"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "41",
+    "b": "42",
+    "jobId": "6eec8ce5f981ebe8791b525f1af9ad25dab7ceacac27d586381c8a9884a0ce2f",
+    "tier": 1
+  },
+  "public": {
+    "entry": "54c7ac62b5d0492178b8191af57ff4d90324da630cfb74048caef50da1d8c292",
+    "R": "d2ee9c015a93bc3f678ecfec64399f9afe0aefbaaaa2b7765d379f417eb56455",
+    "Cp": "92dace3044c60dc320c35bddf387746c98c6d809a756fc5cd596f756eebc922d",
+    "Cprice": "f98626209384948e5ee881a6a8c466706b2a1cf0a78428812b4a04cce63a3097",
+    "nullifier": "c7c0c01a39b6ac191ec326147dfdf32757d324f6d666748ddaa15015b2880ad7",
+    "minUnits": "1000000"
+  },
+  "expect": "reject",
+  "reason": "resourceId longer than 64 bytes",
+  "expectError": "length"
+}

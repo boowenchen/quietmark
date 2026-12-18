@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "21",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:01:25.738Z\",\"evidenceHash\":\"fee3e654dea8810039637d489aec528e7d37fcfef731fb4d2dd523bedee8ca76\",\"resourceId\":\"op_6zETkugXSH5IKnByWr80p6TFLmf9Daq7JUBmga7YvBd\",\"salt\":\"XlokKl82PPhRdQkYaULqdbljqJBy7P3B01kaxnBFWnw=\"}",
+    "terms": "{\"amount\":\"100000000000000000000\",\"asset\":\"nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near\",\"confidential\":true,\"destination_tx_hash\":\"5587kFMoN4Xq4g9goemdMXRdwzCXf57JQYnBa9en8mLA\",\"recipient\":\"2ca0b16cff09bd15d0dffa94e710c2439fc57d34aed968b7518ad7f156c4a22e\",\"reference\":\"sha256:919da942a9a7c978337c9a1bda0618fe13982be67275c579729b74bfdaeda256\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "2ca0b16cff09bd15d0dffa94e710c2439fc57d34aed968b7518ad7f156c4a22e",
+    "salt": "28f3cf3468ea2f3ef105d1aee3eafb8aa70bbc3e6ed65a972836a8f14dd68f38",
+    "priceSalt": "e99e2c4a8bb67c23d8c0607e21f3ddb76dd20dd70158ea0b22b49c4708928179",
+    "asset": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+    "amount": "100000000000000000000"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "3047",
+    "b": "23976",
+    "jobId": "cf895305fe669869efa9c86de1d7291651191186e2e85b22ff312374f6ad4c32",
+    "tier": 3
+  },
+  "public": {
+    "entry": "f2f8b972dc763c211661c42d2b5a86c13b640e17e3120bc7e6d53a0a03cdef44",
+    "R": "919da942a9a7c978337c9a1bda0618fe13982be67275c579729b74bfdaeda256",
+    "Cp": "2a6db1580a5e7fd9c6c2ebedac749bc3f4a3d14dcc55ef5fd753bc0b438efba6",
+    "Cprice": "66633831e0c41e97e96137824b029f22b4a42584ac2a48a5628bb8ac99853a68",
+    "nullifier": "2252a753cd137802afe06795530f43996e95280e45bd0c5dc0c41e1794d92796",
+    "minUnits": "100000000"
+  },
+  "expect": "accept",
+  "reason": "amount equals the tier 3 threshold exactly (18-decimal asset)",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

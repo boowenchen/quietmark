@@ -1,0 +1,11 @@
+{
+  "origin": "api.agentsonintents.com/log",
+  "size": 9,
+  "root": "6666666666666666666666666666666666666666666666666666666666666666",
+  "nonce": "9ca627ad0c2aa8bd1426c3f5591c688035a2436dccb0f322438a3eb660fa0ab1",
+  "payload": "{\"nonce\":\"9ca627ad0c2aa8bd1426c3f5591c688035a2436dccb0f322438a3eb660fa0ab1\",\"checkpoint\":\"api.agentsonintents.com/log\\n9\\n6WozqiZMa/tMh08xkBguPK6dy43DUuFopWQPYmwpews=\\n\"}",
+  "witnessSig": "4a5aa0f91e3dbaecf79f4339f751a1292e979162b1421cc53e1994b603cdbf3b8d24ce6ded9204704ff6e67ba55251180bfd45b32e789f5b4aa6cc7c14320702",
+  "witnessKey": "acc07f7509a7ec348ed05e3291bb125504dc02ff7c063e58facf63af7bf85bf8",
+  "expect": "reject",
+  "reason": "root field differs from the signed payload"
+}

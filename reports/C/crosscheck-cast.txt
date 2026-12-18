@@ -1,0 +1,50 @@
+OK   REF_TAG = keccak256(quietmark/ref/v1)
+OK   R[0] abi.encode preimage
+OK   R[0] SHA-256(preimage)
+OK   R[1] abi.encode preimage
+OK   R[1] SHA-256(preimage)
+OK   R[2] abi.encode preimage
+OK   R[2] SHA-256(preimage)
+OK   R[3] abi.encode preimage
+OK   R[3] SHA-256(preimage)
+OK   Cp[0]
+OK   Cp[1]
+OK   Cp[2]
+OK   Cprice[0]
+OK   Cprice[1]
+OK   Cprice[2]
+OK   nullifier[0]
+OK   nullifier[1]
+OK   nullifier[2]
+OK   entry[0]
+OK   leaf[0]
+OK   entry[1]
+OK   leaf[1]
+OK   entry[2]
+OK   leaf[2]
+OK   node[0]
+OK   Invoice typehash
+OK   PaidRating typehash
+OK   [typical] invoice domainSeparator
+OK   [typical] invoice structHash
+OK   [typical] invoice digest
+OK   [typical] rating domainSeparator
+OK   [typical] rating structHash
+OK   [typical] rating digest
+OK   [typical] rating.invoiceDigest is the invoice digest
+OK   [boundary-max] invoice domainSeparator
+OK   [boundary-max] invoice structHash
+OK   [boundary-max] invoice digest
+OK   [boundary-max] rating domainSeparator
+OK   [boundary-max] rating structHash
+OK   [boundary-max] rating digest
+OK   [boundary-max] rating.invoiceDigest is the invoice digest
+OK   [boundary-min] invoice domainSeparator
+OK   [boundary-min] invoice structHash
+OK   [boundary-min] invoice digest
+OK   [boundary-min] rating domainSeparator
+OK   [boundary-min] rating structHash
+OK   [boundary-min] rating digest
+OK   [boundary-min] rating.invoiceDigest is the invoice digest
+
+48 matched, 0 failed

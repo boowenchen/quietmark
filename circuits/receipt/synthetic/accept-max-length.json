@@ -1,0 +1,34 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "mock.quietmark.test/log",
+    "leaf_index": "7",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T12:34:56.789Z~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\",\"evidenceHash\":\"a56813629f9a3ae612a1815d33b048533436affd1867128423efc552d9bb1c5b\",\"resourceId\":\"op_RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR\",\"salt\":\"dFIfBNw79mLc2LJ2jE1L0OpI8yf7tGa+jtU+5S2O4HQ=\"}",
+    "terms": "{\"amount\":\"99999999999999999999999999999999999999\",\"asset\":\"nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1\",\"confidential\":true,\"destination_tx_hash\":\"0x468238cee0fc200d06cd4eb0abe19a992e3f8367b4cff7c23770ddaf1999f7a4\",\"intent_hash\":\"599TxU11VqLZ3JmkVEePoN1f3Ep9ycgEBzW8hpFNs2gR\",\"receipt_hash\":\"CPFjS5YxaLzvJ5Lt1UDLNsMiYmT2rkWKBURuBB4CznVi\",\"recipient\":\"rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.near\",\"reference\":\"sha256:fbf941802931b63fd4de7306ce737ba3c00db2d97008463be3d7db90591cd524\",\"settlement_tx_hash\":\"0xa899c43a06b72d751479022d4708cbc2dcad284853c90164ebc21aea6ba1b097\",\"transfer_intent_hash\":\"rjDqoJngyBkK4f8FrhP9bnaWrobMzU5mc6ARM1g5SDE6x\",\"tx_hash\":\"QJVepjKk9QfXkAesGkse13XyP6dEckucM273q8Dh4zGu\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.near",
+    "salt": "5a5a9646c484c39410b658ffbf4d20eb4a588ba5a90ea85d8fe4fc029d3bde53",
+    "priceSalt": "d870f83dc10008a187f9d25b52581c0eb1343a5fbf888ce58655aa496032274b",
+    "asset": "nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1",
+    "amount": "99999999999999999999999999999999999999"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "41",
+    "b": "42",
+    "jobId": "e8d9bfc2c74f7400ec31fd1e642e9832a274250aa30fbe6183bfa929bb5653d2",
+    "tier": 4
+  },
+  "public": {
+    "entry": "a88a8be10411e8d0aebe63782e377e0853b86af6be8b7cd73bb2fbc332744e12",
+    "R": "fbf941802931b63fd4de7306ce737ba3c00db2d97008463be3d7db90591cd524",
+    "Cp": "01b7f7375aadb6968f32a6e1f38cb925e86c92a21db9ac701e5fefa6c6814c1e",
+    "Cprice": "a70645177a67d01bc1b034a7877a2d9f6fde97ad549fa98ce25665d86429e0d3",
+    "nullifier": "02fe1879cb47eaefb29439f117d82e8d4df8e7054310d89b06abc96e692106fa",
+    "minUnits": "1000000000"
+  },
+  "expect": "accept",
+  "reason": "maximum lengths: opening values 64 B, terms 768 B, amount 38 digits, longest asset id, all six settlement hashes"
+}

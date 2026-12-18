@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "42",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:02:48.567Z\",\"evidenceHash\":\"196dd4459f7116ccc4e57771669ba6effc81350a79f97d239cff354c46ce2cd8\",\"resourceId\":\"op_Gmpkk4sq8i1rhkklOif14L-lRybwH42VIoIYX2BkcIW\",\"salt\":\"BOLkL+K7SeOhowPzPIPkloAmc1g9AkbF7Yz+sjmhuOM=\"}",
+    "terms": "{\"amount\":\"60909\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":false,\"recipient\":\"2aaa388451eab9b2b6019ec699aff3319f297d6dd395855c67676eeb2b0481b4\",\"reference\":\"sha256:dd56a0adb0b720145b64bb96991e41836719ee5ba9fe93fd4a5fa2d5719ce7e7\",\"transfer_intent_hash\":\"7tnvNbxVFjqPeffpjawvZUUnYFSxwGDX125LFPaQS3MC\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "2aaa388451eab9b2b6019ec699aff3319f297d6dd395855c67676eeb2b0481b4",
+    "salt": "d68f611026d48bd5e93268a7384888a645b812b54ef4f6e0ad4f0e3dcb7e60f3",
+    "priceSalt": "8e6718387596d9622c1279f58ec5ce1dd07f481ebef36483e8607a5978709041",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "60909"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "8918",
+    "b": "21733",
+    "jobId": "f8d32494260a43af4ff387990d007220fc2bc60b5a302182833d2276d836f5db",
+    "tier": 0
+  },
+  "public": {
+    "entry": "0f27cff074fd0767a2b3581c7c692f55539c5ca94a3408badbde5334f893456c",
+    "R": "dd56a0adb0b720145b64bb96991e41836719ee5ba9fe93fd4a5fa2d5719ce7e7",
+    "Cp": "e6d25adbd09ac78c3a8c606dfb318756dca62a5347beab9ba9ce726629a477f1",
+    "Cprice": "26598f75d6840d630473cba01609829cd597ee6c5a73828d8528d9ca1e743136",
+    "nullifier": "99053fd24fe4bb6518c85d81c8096a8ae83d338bce58b5bf19bd7bb4076f8ef1",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.4: `confidential` is the literal true",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: the payment's confidential is not the expected one",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

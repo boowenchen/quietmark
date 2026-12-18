@@ -1,0 +1,16 @@
+No files changed, compilation skipped
+
+Ran 6 tests for test/ratings/QuietmarkRatingsFork.t.sol:QuietmarkRatingsForkTest
+[PASS] test_fork_endToEndAndOfficialReputationSummary() (gas: 30467564)
+Logs:
+  fork97 submit #1 gas (cold mirror to official ERC-8004) 1526129
+  fork97 submit #2 gas (warm mirror to official ERC-8004) 1398742
+
+[PASS] test_fork_mirrorOutOfGasKeepsRating() (gas: 13763954)
+[PASS] test_fork_operatorApprovalOnlyBlocksMirror() (gas: 15195314)
+[PASS] test_fork_registerFreshIdentitiesAndInvoiceKeys() (gas: 452768)
+[PASS] test_fork_revocationClockAndSecurityChecks() (gas: 85220599)
+[PASS] test_fork_zeroWalletAfterTransfer() (gas: 17410458)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 15.14s (27.51s CPU time)
+
+Ran 1 test suite in 15.25s (15.14s CPU time): 6 tests passed, 0 failed, 0 skipped (6 total tests)

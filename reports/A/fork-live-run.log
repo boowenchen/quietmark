@@ -1,0 +1,46 @@
+Compiling 35 files with Solc 0.8.30
+Solc 0.8.30 finished in 6.48s
+Compiler run successful!
+Script ran successfully.
+
+== Logs ==
+  C1 0xA52c93B5F367a05D31B76cB726dBB6A368804679
+  Ed25519Harness 0x3Ca8A6EB2Fe840806E9d836aEF13417aB0d84Dbb
+  head 1 size 17076 acceptedAt 1797584352
+  0xa4a32bf14d1b942806f61248b79de2f2079eede6b286c8d53798eaaca8efd872
+  consistency proof length 4 inclusion depth 15
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 97
+
+Estimated max fee per gas: 0.000000001 gwei
+Estimated base fee per gas: 0 gwei
+Estimated max priority fee per gas: 0.000000001 gwei
+
+Estimated total gas used for script: 8360731
+
+Estimated amount required: 0.000000000008360731 BNB
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: contracts/broadcast/LiveForkRun.s.sol/97/run-latest.json (local fork, not committed)
+
+Sensitive values saved to: contracts/cache/LiveForkRun.s.sol/97/run-latest.json (local, not committed)
+
+
+== post-run reads on the fork (cast call) ==
+headCount()(uint256) = 2
+frozen()(bool) = false
+origin()(string) = "api.agentsonintents.com/log"
+WITNESS_KEY()(bytes32) = 0x598165a18b588f504e159c0e2573d73983ae22bf15cf80d36902276d63a11101
+head(0) = 17024 [1.702e4] 0x250bec8f33d7e8eded6c754c5f4fb5eadcf585db2c672056f688b2ce3f5e6bc2 1797586016 [1.797e9] 
+head(1) = 17076 [1.707e4] 0xa4a32bf14d1b942806f61248b79de2f2079eede6b286c8d53798eaaca8efd872 1797586016 [1.797e9] 
+anvil: --fork-url https://bsc-testnet-rpc.publicnode.com --fork-block-number 149165076 --chain-id 97 --port 8611

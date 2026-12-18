@@ -1,0 +1,35 @@
+No files changed, compilation skipped
+
+Ran 10 tests for test/verifier/HonkVerifier.t.sol:HonkVerifierTest
+[PASS] testFuzz_RejectsTamperedPublicInput(uint8,uint256) (runs: 256, μ: 483034, ~: 493242)
+[PASS] test_PackMatchesProverLayout() (gas: 4519)
+[PASS] test_RejectsEachTamperedPublicInput() (gas: 5354687)
+[PASS] test_RejectsNonZkProof() (gas: 19526)
+[PASS] test_RejectsOtherTiers() (gas: 1960708)
+[PASS] test_RejectsTamperedProof() (gas: 1056720449)
+[PASS] test_RejectsTruncatedProof() (gas: 1785172)
+[PASS] test_RejectsUnreducedLimb() (gas: 490252)
+[PASS] test_RejectsWrongInputCount() (gas: 441647)
+[PASS] test_VerifiesRealProof() (gas: 2599299)
+Logs:
+  verify gas (in-test, excluding calldata and tx base) 2589684
+  proof bytes 9536
+
+Suite result: ok. 10 passed; 0 failed; 0 skipped; finished in 234.18ms (417.10ms CPU time)
+
+╭-----------------------------------------------------+-----------------+---------+--------+------------+---------╮
+| src/verifier/HonkVerifier.sol:HonkVerifier Contract |                 |         |        |            |         |
++=================================================================================================================+
+| Deployment Cost                                     | Deployment Size |         |        |            |         |
+|-----------------------------------------------------+-----------------+---------+--------+------------+---------|
+|                                                   0 |           18799 |         |        |            |         |
+|-----------------------------------------------------+-----------------+---------+--------+------------+---------|
+|                                                     |                 |         |        |            |         |
+|-----------------------------------------------------+-----------------+---------+--------+------------+---------|
+| Function Name                                       | Min             | Avg     | Median | Max        | # Calls |
+|-----------------------------------------------------+-----------------+---------+--------+------------+---------|
+| verify                                              |            2676 | 4181595 | 478170 | 1054601183 |     284 |
+╰-----------------------------------------------------+-----------------+---------+--------+------------+---------╯
+
+
+Ran 1 test suite in 262.20ms (234.18ms CPU time): 10 tests passed, 0 failed, 0 skipped (10 total tests)

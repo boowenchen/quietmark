@@ -1,0 +1,191 @@
+[
+  {
+    "kind": "route",
+    "chain": "near",
+    "ref": "fixtures/live/log-17024/vectors.json",
+    "what": "All 17,024 public NEAR Intents transparency log leaves recomputed to the witness-signed RFC 6962 root 0x250bec8f...6bc2.",
+    "at": "2026-12-18T07:09:00Z"
+  },
+  {
+    "kind": "proof",
+    "chain": "near",
+    "ref": "fixtures/sol/live/head-17076.json",
+    "what": "Live NEAR Intents witness-signed head at size 17,076 with 4-hash RFC 6962 consistency proof from 17,024 and 4 inclusion proofs.",
+    "at": "2026-12-18T08:52:19Z"
+  },
+  {
+    "kind": "proof",
+    "chain": "near",
+    "ref": "services/relayer/fixtures/live-tee-notary-17076.json",
+    "what": "Captured public NEAR Intents /tee/notary Intel TDX v4 birth attestation, birth report_data binding, C2SP cosignature/v1, and previous key-rotation checkpoint at size 15,306.",
+    "at": "2026-12-18T08:52:19Z"
+  },
+  {
+    "kind": "audit",
+    "chain": "bsc",
+    "ref": "docs/LEAK-STATS.md",
+    "what": "Quantified on-chain payment leak dataset: 1,508,158 attributable Base x402 settlements, 425,255 BSC ERC-8004 identities, 99.8% default agentWallet == owner.",
+    "at": "2026-12-18T06:46:45Z"
+  },
+  {
+    "kind": "audit",
+    "chain": "bsc-testnet",
+    "ref": "THREAT-MODEL.md",
+    "what": "Selective Visibility threat model v0.3 detailing actors, trust assumptions, residual leakage surfaces, and attack-defence tests.",
+    "at": "2026-12-18T16:53:00Z"
+  },
+  {
+    "kind": "test",
+    "chain": "bsc-testnet",
+    "ref": "reports/D/forge-test.log",
+    "what": "Offline Foundry suite: 84/84 tests passing across C1 WitnessedLogClient, strict Ed25519 (RFC 8032 + Wycheproof + order-2L regression), RFC 6962, UltraHonk verifier, C3 unit + retryMirror + stateful invariants.",
+    "at": "2026-12-18T21:55:00Z"
+  },
+  {
+    "kind": "test",
+    "chain": "bsc-testnet",
+    "ref": "reports/D/fork97-tests.log",
+    "what": "Official BSC Testnet (chain 97) ERC-8004 fork suite: 6/6 tests passing against live IdentityRegistry (0x8004A818...BD9e) and ReputationRegistry (0x8004B663...8713).",
+    "at": "2026-12-18T19:45:00Z"
+  },
+  {
+    "kind": "test",
+    "chain": "bsc-testnet",
+    "ref": "reports/D/npm-test.log",
+    "what": "SDK, MockLog, and Noir receipt circuit test suite: 150/150 passing including 200-case differential fuzz, tile inclusion builders, and cross-platform CRLF/LF fixture reproducibility.",
+    "at": "2026-12-18T21:56:00Z"
+  },
+  {
+    "kind": "test",
+    "chain": "near",
+    "ref": "reports/C/differential.md",
+    "what": "Differential verification of MockLog against official @near-intents-agent-api/sdk 0.9.8: 534/534 valid receipts accepted and 5,371/5,371 tampered receipts rejected.",
+    "at": "2026-12-18T18:30:00Z"
+  },
+  {
+    "kind": "test",
+    "chain": "bsc-testnet",
+    "ref": "reports/B/differential-1000.txt",
+    "what": "1,000-case differential fuzz between Noir receipt circuit and executable SPEC strictCheck: 0 disagreements.",
+    "at": "2026-12-18T19:10:00Z"
+  },
+  {
+    "kind": "audit",
+    "chain": "bsc-testnet",
+    "ref": "reports/D/mutation.md",
+    "what": "Mutation testing on QuietmarkRatings.sol: 12/12 critical security and invariant mutations killed (100%).",
+    "at": "2026-12-18T19:45:00Z"
+  },
+  {
+    "kind": "audit",
+    "chain": "bsc-testnet",
+    "ref": "reports/A/mutation.md",
+    "what": "Mutation testing on WitnessedLogClient.sol, Ed25519.sol, RFC6962.sol, and WitnessPayload.sol: all non-equivalent mutations killed.",
+    "at": "2026-12-18T18:55:00Z"
+  },
+  {
+    "kind": "audit",
+    "chain": "bsc-testnet",
+    "ref": "reports/D/static-analysis.md",
+    "what": "Slither 0.11.6 and forge lint static analysis on QuietmarkRatings.sol: 0 High, 0 real Medium findings.",
+    "at": "2026-12-18T19:45:00Z"
+  },
+  {
+    "kind": "audit",
+    "chain": "bsc-testnet",
+    "ref": "reports/A/static-analysis.md",
+    "what": "Slither 0.11.6 static analysis on WitnessedLogClient.sol and cryptographic libraries.",
+    "at": "2026-12-18T18:55:00Z"
+  },
+  {
+    "kind": "benchmark",
+    "chain": "bsc-testnet",
+    "ref": "reports/B/bench.md",
+    "what": "Noir UltraHonk receipt circuit benchmark: 177,292 gates (2^18 domain), 2.7-2.9s native bb proving (275 MiB peak RAM), 9,536 B proof.",
+    "at": "2026-12-18T19:15:00Z"
+  },
+  {
+    "kind": "benchmark",
+    "chain": "bsc-testnet",
+    "ref": "reports/D/verifier-choice.md",
+    "what": "Adopted single-contract bb 6.0.0 --optimized UltraHonk verifier: 745,973 verify gas (3.47x reduction vs 2,589,684 default) and 17,136 B runtime bytecode.",
+    "at": "2026-12-18T19:40:00Z"
+  },
+  {
+    "kind": "benchmark",
+    "chain": "bsc-testnet",
+    "ref": "reports/A/fork-gas-table.md",
+    "what": "BSC testnet Prague fork gas table: live C1 submitHead (17,024 -> 17,076) uses 396,449 gas; Ed25519 verifyPrepared uses 292,795 gas; depth-15 inclusion uses 17,860 gas.",
+    "at": "2026-12-18T18:55:00Z"
+  },
+  {
+    "kind": "test",
+    "chain": "bsc-testnet",
+    "ref": "reports/D/e2e-local.log",
+    "what": "One-command local chain-97 Anvil fork E2E test (29.6s): C3.submit used 1,508,072 gas and mirrored rating 94 (T1) to official ERC-8004 ReputationRegistry (fork tx 0x948e05d9...ce6).",
+    "at": "2026-12-18T19:45:00Z"
+  },
+  {
+    "kind": "test",
+    "chain": "bsc-testnet",
+    "ref": "reports/D/deploy-dryrun.log",
+    "what": "DeployQuietmark.s.sol local chain-97 Anvil fork dry-run deploying C1 (17,076 checkpoint), --optimized HonkVerifier, and C3 wired to official ERC-8004 (12,551,309 total gas).",
+    "at": "2026-12-18T19:45:00Z"
+  },
+  {
+    "kind": "test",
+    "chain": "near",
+    "ref": "services/relayer/test/attestation.test.ts",
+    "what": "Relayer Vitest suite (18/18 passing) verifying live Intel TDX v4 notary quote binding, fail-closed /tee/info & PCCS app_info checks, live C2SP tile consistency proofs, real Ed25519 equivocation freeze, and zero-secret REST API.",
+    "at": "2026-12-18T21:08:00Z"
+  },
+  {
+    "kind": "test",
+    "chain": "bsc-testnet",
+    "ref": "apps/web/test/web.test.ts",
+    "what": "Static Web Console & Explorer Vitest suite (8/8 passing) verifying Web Crypto SHA-256 commitments against fixtures/vectors.json, live 17,024 -> 17,076 RFC 6962 proofs, log-clock rules, XSS escaping, multi-payee isolation, C1 frozen/lag banners, and evidence.json ref integrity.",
+    "at": "2026-12-18T21:10:00Z"
+  },
+  {
+    "kind": "audit",
+    "chain": "bsc-testnet",
+    "ref": "docs/REDTEAM-REPORT.md",
+    "what": "Internal blind adversarial security review (not externally audited) and remediation report closing all 4 High, 4 Medium, and Low operational findings (plus QM-RT-11 closed on live production receipt) with regression tests across contracts (84/84), SDK/prover (150/150), relayer (18/18), and web (8/8).",
+    "at": "2026-12-18T15:50:00Z"
+  },
+  {
+    "kind": "proof",
+    "chain": "near",
+    "ref": "packages/prover/src/prove.mjs",
+    "what": "Live NEAR Intents Agent API confidential BSC USDT transfer (1.50 USDT, transparency log api.agentsonintents.com/log leaf_index 17202, receipt_sha256 0xb216dbeff3bd75a075dec394dcb62795884649402fead3703adc75deb9ca072d; correlation_id op_zAiwPkF2rlqH7zVgDZGWdLkw290k7WENuHcq40nc_40 and intent_hash EB5Bw18CspBSPZCkJ7aQBKQszNtNS1fNE6FyYaBRAkb3 voluntarily disclosed ONLY for this self-funded hackathon verification receipt so judges can audit leaf #17,202, whereas production users keep receipts private off-chain and reveal only the ZK nullifier and commitments) proved and verified 1/1 with Quietmark Noir UltraHonk circuit (9,536 B EVM proof, 6.66s prove / 2.53s verify, tier T1, closing QM-RT-11; principal recovered via BSC tx 0xf2783d87...6fb267f).",
+    "at": "2026-12-18T15:47:57Z"
+  },
+  {
+    "kind": "tx",
+    "chain": "bsc-testnet",
+    "ref": "https://testnet.bscscan.com/tx/0x72f347574e7c2e6081536089cae3e219cd0bc31ddfd822357473f20ec024062d",
+    "what": "Live BSC Testnet (Chain 97) deployment of C1 WitnessedLogClient at 0x991f9bb0CD8136f4681cee4f3344D032Af49cDee (block 149,224,317, 3,028,514 gas, Sourcify exact match 62525800, initial verified checkpoint size 17,076).",
+    "at": "2026-12-18T16:19:15Z"
+  },
+  {
+    "kind": "tx",
+    "chain": "bsc-testnet",
+    "ref": "https://testnet.bscscan.com/tx/0x676bb8e92d3c328acb092274c477deb6a6f2cd3ac0a6858cfe12ef7b82ed257d",
+    "what": "Live BSC Testnet (Chain 97) deployment of C2 HonkVerifier (--optimized single contract) at 0x8fEBeAB13E3B26b70cD12CbB59bcD29D6648Be5a (block 149,224,323, 3,751,506 gas, Sourcify exact match 62525802).",
+    "at": "2026-12-18T16:19:20Z"
+  },
+  {
+    "kind": "tx",
+    "chain": "bsc-testnet",
+    "ref": "https://testnet.bscscan.com/tx/0x702cf1d2f1140bbad14988d9e59f1cf9f2bb733b03a8ce77cff75f4b6858a6f3",
+    "what": "Live BSC Testnet (Chain 97) deployment of C3 QuietmarkRatings at 0x16d5d261e5A3901f0A58479497eE2380536712dF (block 149,224,330, 3,012,088 gas, Sourcify exact match 62525805) wired to live C1, C2, and official Chain-97 ERC-8004 IdentityRegistry (0x8004A818...BD9e) & ReputationRegistry (0x8004B663...8713).",
+    "at": "2026-12-18T16:19:25Z"
+  },
+  {
+    "kind": "tx",
+    "chain": "bsc-testnet",
+    "ref": "https://testnet.bscscan.com/tx/0x9e2d9c82bab55eb6470978f0e36e65c230410efea7d271fa193ca00285871c61",
+    "what": "Live BSC Testnet WitnessedLogClient.submitHead advancing C1 head #0 (17,076) -> head #1 (17,224, root 0x19cb8a6a...df27, block 149,224,563, 404,136 gas) via live Ed25519 witness signature + 10-hash RFC 6962 C2SP tile consistency proof; on-chain C1.verifyInclusion(head=1, leaf=17202, entry=0x60fa1ab6...74b0) returns true.",
+    "at": "2026-12-18T16:21:09Z"
+  }
+]

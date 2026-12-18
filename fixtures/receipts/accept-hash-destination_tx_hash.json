@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "33",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:02:13.250Z\",\"evidenceHash\":\"27bcaac9c66fdf46d2ef47da8c54cb23e444b49f4e83c8230160c2efea2925e8\",\"resourceId\":\"op_V-E1CBE8zkhn5mFVacY7vtbBmp-10rpwOlnuzRb9jkz\",\"salt\":\"sIZ+9SqwAo8rtOzd+1+32nwQb+dNrrMjsu6xoBZysIg=\"}",
+    "terms": "{\"amount\":\"40488\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"destination_tx_hash\":\"H21YigUHmQVDZGNetmataod1kqi2o3mWAR4Gha1it7Xp\",\"recipient\":\"9adb3a118d1748ef0f40768662564a61e22691729e2bb7c21977b48f56098e28\",\"reference\":\"sha256:9329c83f97e92c7928dbad25a69ba72949cb19e187a98338f53088d0fd0558be\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "9adb3a118d1748ef0f40768662564a61e22691729e2bb7c21977b48f56098e28",
+    "salt": "8a2ad5f72f3b3202deb2e3ce0c068b9c089a5e1d90c490f6d7fa6697a879cf4a",
+    "priceSalt": "1bbcce19deee708e0a131c97961a4d9db4390d8ff4c25eee6c4aed49958fb5b5",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "40488"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "6498",
+    "b": "26053",
+    "jobId": "3758ad2052ed80a3d95adf8ce4651d252ad1348f6b8fcfabc3d2e64826c97047",
+    "tier": 0
+  },
+  "public": {
+    "entry": "b304fc2c44ca1eed26c1f690dc0a52068c254b0c02c932ad6cf63e10ae1b428f",
+    "R": "9329c83f97e92c7928dbad25a69ba72949cb19e187a98338f53088d0fd0558be",
+    "Cp": "5f05d5526027f48ed338ee48e8e83f8068467529016aab5b89dacfd82ef68f37",
+    "Cprice": "a66eb48a6888e45335532e6c2e55408476faaae02a02cdec6ce2b7609865c7b0",
+    "nullifier": "f00a48d4ec62fb3cf5cdb6ebafbbc6d3d8a0fa5e70dabbc170d09e0d0a88c7a0",
+    "minUnits": "10000"
+  },
+  "expect": "accept",
+  "reason": "settlement hash given only as destination_tx_hash",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

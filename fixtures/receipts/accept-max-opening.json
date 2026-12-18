@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "26",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:00:00.000000000000000000000000000000000000000000Z\",\"evidenceHash\":\"405b7f064077a135db5cc6cb12cfb76797454133b26e4444e4c66e794c3a1010\",\"resourceId\":\"op_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\",\"salt\":\"4N+lU0NHcrgjiOsxZSq6bKvkFsnm7skvseGYhSmaUhI=\"}",
+    "terms": "{\"amount\":\"9000747\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"recipient\":\"c9cda440dc747d6b3643a655668de619aac8b56736de4f897c26e7eb208458c9\",\"reference\":\"sha256:6d65f9fc5c5916b2a0fcd25db031b06abdb0011ec56972a3548fbe20e0be3f7d\",\"transfer_intent_hash\":\"GCCUoL2a89P628Rpt8RsJqJLewn7XxL8Ug46RET1Vh52\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "c9cda440dc747d6b3643a655668de619aac8b56736de4f897c26e7eb208458c9",
+    "salt": "cc07956e2671a1be2f0f1793d898fc492ab372bcda88455a573dc38117501b82",
+    "priceSalt": "655672c9dc9751f82e8af6f0b79949be7737496bb7cac6d4386fb1dc34d583e3",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "9000747"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "5304",
+    "b": "26016",
+    "jobId": "c77686ebac04da6c4f383105d95da1a205899955085d1df1c156b0907b88794f",
+    "tier": 1
+  },
+  "public": {
+    "entry": "b76284084de1e3355cd3e988ff8836844632c93197a71f68939f5888a4e9854c",
+    "R": "6d65f9fc5c5916b2a0fcd25db031b06abdb0011ec56972a3548fbe20e0be3f7d",
+    "Cp": "793ad78b729d8c514db9f559665de8711b0a1574c92aee1772273e4be825c294",
+    "Cprice": "795a94399b5dd5b743c44cc650c0ba7b0bb1611611f981381165faca4b835da2",
+    "nullifier": "69029c4ee908929bb3c005ad7576c1a5a1348ec88513aa293954c2ab24111d0e",
+    "minUnits": "1000000"
+  },
+  "expect": "accept",
+  "reason": "valid receipt whose opening fields createdAt and resourceId are 64 characters each",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

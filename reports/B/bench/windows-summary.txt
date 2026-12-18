@@ -1,0 +1,5 @@
+gates exit=0 wall_s=1.50 peak_mem_mb=108
+prove_zk exit=0 wall_s=14.01 peak_mem_mb=220
+verify_zk exit=0 wall_s=0.86 peak_mem_mb=9
+prove_nozk exit=0 wall_s=4.97 peak_mem_mb=250
+verify_nozk exit=0 wall_s=0.85 peak_mem_mb=9

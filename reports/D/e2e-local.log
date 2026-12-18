@@ -1,0 +1,40 @@
+[1/8] Starting anvil chain-97 fork on port 8631 (https://bsc-testnet-rpc.publicnode.com)...
+      anvil ready (PID 3308)
+[2/8] Deploying C1 WitnessedLogClient, HonkVerifier, and C3 QuietmarkRatings...
+      C1 WitnessedLogClient : 0xfa17c6e3b26225fe30d624dff3bbf088f435d065 (deploy gas 3029297)
+      C2 HonkVerifier       : 0x70e1f1a1f2c170c67af596f5fdf8d1db52298a9b (deploy gas 3751506)
+      C3 QuietmarkRatings   : 0x0ab8c2a5343d99d8fbb1a4639fe0861c0d0176d2 (deploy gas 2873900)
+[3/8] Registering two identities on official ERC-8004 IdentityRegistry...
+      Payer A agentId=3320 (owner 0x6AA10d0AAbFC69101867da97C0315C4E4594F89d)
+      Payee B agentId=3321 (owner 0x0a18A8BFE3D5d3CEcE2ee4bA145eE6f4f4610F40, invoiceKey 0x3cAFE205B4DFa0d02adcC9692e46565732E1669B)
+[4/8] Issuing signed Quietmark invoice (simulated confidential transfer: 2.50 USDT, tier T1)...
+[5/8] Recording simulated payment in mock transparency log and relaying head to C1...
+      C1 head #1 accepted (size=1, root=0x83a0b630c1f1a90d..., gas 381231)
+[6/8] Generating UltraHonk ZK proof (native bb 6.0.0)...
+      proof generated in 4.7s (9536 bytes)
+[7/8] Building submission from tiles, signing PaidRating, and submitting to C3...
+      C3.submit tx 0x948e05d96090adeaa39b9604e1647816866f4108fb9e5a8fb6317f54078a4ce6 succeeded (gasUsed 1508072)
+[8/8] Reading primary rating from C3 and mirrored summary from official ERC-8004...
+
+=== E2E Result ===
+C3 primary rating[0]: {
+  a: '3320',
+  b: '3321',
+  jobId: '0x293965dc21fd3cc3ac7751842344fcc51d11a0487b3dce610b90d9bf72c6eb39',
+  tier: 1,
+  minTier: 1,
+  rating: 94,
+  headIndex: '1',
+  leafIndex: '0',
+  nullifier: '0xfcde57c2bbc0e23f141e9faf4beef2c26aca590b0eac2f1e946c9b2cd58b3d58',
+  mirrored: true
+}
+C3 payeeSummary(B): {
+  count: '1',
+  distinctPayers: '1',
+  ratingSum: '94',
+  tierCounts: [ '0', '1', '0', '0', '0' ]
+}
+ERC-8004 getSummary(B, [C3], 'quietmark-paid', 'T1'): { count: '1', summaryValue: '94', summaryValueDecimals: 0 }
+
+E2E PASSED in 29.6s

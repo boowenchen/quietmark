@@ -1,0 +1,242 @@
+v24.22.1
+2026-12-18T09:51:04Z
+✔ receipt/synthetic/accept-base-usdc-three-hashes.json (1059.0565ms)
+ℹ accept
+✔ receipt/synthetic/accept-bsc-usdc-t4-boundary.json (570.3792ms)
+ℹ accept
+✔ receipt/synthetic/accept-bsc-usdt-t2-boundary.json (624.9983ms)
+ℹ accept
+✔ receipt/synthetic/accept-higher-amount-lower-tier.json (594.4181ms)
+ℹ accept
+✔ receipt/synthetic/accept-max-length.json (559.4334ms)
+ℹ accept
+✔ receipt/synthetic/accept-minimal-lengths.json (523.039ms)
+ℹ accept
+✔ receipt/synthetic/accept-near-usdc-t1-boundary.json (712.5319ms)
+ℹ accept
+✔ receipt/synthetic/reject-amount-39-digits.json (271.7783ms)
+ℹ reject: amount: length
+✔ receipt/synthetic/reject-amount-leading-zero.json (312.6656ms)
+ℹ reject: amount: first digit
+✔ receipt/synthetic/reject-below-tier-18dec.json (394.0996ms)
+ℹ reject: tier: amount below tier
+✔ receipt/synthetic/reject-below-tier-6dec.json (212.5261ms)
+ℹ reject: tier: amount below tier
+✔ receipt/synthetic/reject-confidential-false.json (195.6308ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-confidential-string.json (254.2521ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-duplicate-key.json (173.542ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-empty-value.json (176.4415ms)
+ℹ reject: terms: empty value
+✔ receipt/synthetic/reject-escape.json (155.5903ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-evidence-mismatch.json (229.222ms)
+ℹ reject: evidence: hash
+✔ receipt/synthetic/reject-extra-key.json (169.7402ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-min-units-above-tier.json (259.4807ms)
+ℹ reject: tier: amount below tier
+✔ receipt/synthetic/reject-no-settlement-hash.json (187.7493ms)
+ℹ reject: settlement: no settlement hash
+✔ receipt/synthetic/reject-noncanonical-salt-base64.json (235.0639ms)
+ℹ reject: salt: not canonical
+✔ receipt/synthetic/reject-opening-escape.json (313.7222ms)
+ℹ reject: opening: createdAt byte
+✔ receipt/synthetic/reject-opening-extra-field.json (248.3977ms)
+ℹ reject: opening: structure
+✔ receipt/synthetic/reject-recipient-65-bytes.json (161.3512ms)
+ℹ reject: recipient: length
+✔ receipt/synthetic/reject-reference-uppercase.json (163.8738ms)
+ℹ reject: reference: R
+✔ receipt/synthetic/reject-resource-id-65-bytes.json (245.0721ms)
+ℹ reject: opening: resourceId length
+✔ receipt/synthetic/reject-type-not-transfer.json (237.4866ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-unicode-escape.json (281.0802ms)
+ℹ reject: terms: value byte
+✔ receipt/synthetic/reject-unsorted-keys.json (172.9981ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-whitespace.json (169.2361ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-wrong-Cp-recipient.json (352.965ms)
+ℹ reject: Cp: mismatch
+✔ receipt/synthetic/reject-wrong-Cp.json (308.5576ms)
+ℹ reject: Cp: mismatch
+✔ receipt/synthetic/reject-wrong-Cprice.json (306.4219ms)
+ℹ reject: Cprice: mismatch
+✔ receipt/synthetic/reject-wrong-R.json (203.2557ms)
+ℹ reject: reference: R
+✔ receipt/synthetic/reject-wrong-asset.json (171.8723ms)
+ℹ reject: asset: not in table
+✔ receipt/synthetic/reject-wrong-entry.json (315.5242ms)
+ℹ reject: entry: mismatch
+✔ receipt/synthetic/reject-wrong-nullifier.json (304.3623ms)
+ℹ reject: nullifier: mismatch
+✔ fixtures/receipts/accept-amount-38-digits-18dec.json (568.269ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset0-t0.json (588.1929ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset0-t2.json (620.1364ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset0-t4.json (584.3902ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset1-t0.json (597.8704ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset1-t2.json (713.2393ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset1-t4.json (613.4276ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset2-t0.json (712.6686ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset2-t2.json (712.3823ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset2-t4.json (969.3347ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset3-t0.json (867.6669ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset3-t2.json (579.6286ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset3-t4.json (572.37ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset4-t0.json (613.819ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset4-t2.json (574.165ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset4-t4.json (520.9204ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-6dec-t0.json (531.4624ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-6dec-t1.json (406.8476ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-6dec-t2.json (511.0305ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-6dec-t3.json (476.8772ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-6dec-t4.json (556.1826ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-t0.json (606.0338ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-t1.json (503.5139ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-t2.json (497.7233ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-t3.json (480.8436ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-t4.json (554.2711ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-hash-destination_tx_hash.json (623.659ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-hash-intent_hash.json (590.1817ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-hash-receipt_hash.json (527.0262ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-hash-settlement_tx_hash.json (480.8196ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-hash-transfer_intent_hash.json (533.9418ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-hash-tx_hash.json (516.2568ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-max-length.json (557.0628ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-max-opening.json (590.0505ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-min-length.json (550.5664ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-named-recipient.json (583.4536ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-two-hashes.json (534.3173ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/reject-amount-39-digits.json (210.9449ms)
+ℹ reject: amount: length sdk=accept
+✔ fixtures/receipts/reject-amount-leading-zero.json (178.546ms)
+ℹ reject: amount: first digit sdk=accept
+✔ fixtures/receipts/reject-amount-non-digit.json (208.6069ms)
+ℹ reject: amount: digit sdk=accept
+✔ fixtures/receipts/reject-asset-not-in-table.json (189.8341ms)
+ℹ reject: asset: not in table sdk=reject
+✔ fixtures/receipts/reject-below-tier-18dec.json (229.537ms)
+ℹ reject: tier: amount below tier sdk=accept
+✔ fixtures/receipts/reject-below-tier-by-one-unit.json (248.3211ms)
+ℹ reject: tier: amount below tier sdk=accept
+✔ fixtures/receipts/reject-confidential-false.json (217.1046ms)
+ℹ reject: terms: structure sdk=reject
+✔ fixtures/receipts/reject-confidential-string.json (199.1364ms)
+ℹ reject: terms: structure sdk=reject
+✔ fixtures/receipts/reject-createdAt-escape.json (274.5972ms)
+ℹ reject: opening: createdAt byte sdk=accept
+✔ fixtures/receipts/reject-duplicate-key.json (187.8042ms)
+ℹ reject: terms: structure sdk=accept
+✔ fixtures/receipts/reject-empty-value.json (159.6603ms)
+ℹ reject: terms: empty value sdk=reject
+✔ fixtures/receipts/reject-escape-in-value.json (167.8376ms)
+ℹ reject: asset: not in table sdk=accept
+✔ fixtures/receipts/reject-evidence-hash-mismatch.json (396.662ms)
+ℹ reject: evidence: hash sdk=reject
+✔ fixtures/receipts/reject-extra-key.json (288.2407ms)
+ℹ reject: terms: structure sdk=reject
+✔ fixtures/receipts/reject-leaf-index-beyond-head.json (679.614ms)
+ℹ envelope rule, outside the circuit (circuit accepts the content) sdk=reject
+✔ fixtures/receipts/reject-leaf-index-off-by-one.json (521.9428ms)
+ℹ envelope rule, outside the circuit (circuit accepts the content) sdk=reject
+✔ fixtures/receipts/reject-no-settlement-hash.json (205.9437ms)
+ℹ reject: settlement: no settlement hash sdk=reject
+✔ fixtures/receipts/reject-non-ascii-recipient.json (189.347ms)
+ℹ reject: terms: value byte sdk=accept
+✔ fixtures/receipts/reject-noncanonical-salt-base64.json (269.8202ms)
+ℹ reject: salt: not canonical sdk=reject
+✔ fixtures/receipts/reject-opening-extra-field.json (258.8729ms)
+ℹ reject: opening: structure sdk=reject
+✔ fixtures/receipts/reject-opening-wrong-prefix.json (255.4622ms)
+ℹ reject: opening: structure sdk=reject
+✔ fixtures/receipts/reject-reference-prefix.json (264.3484ms)
+ℹ reject: terms: structure sdk=reject
+✔ fixtures/receipts/reject-reference-uppercase.json (214.7357ms)
+ℹ reject: reference: R sdk=reject
+✔ fixtures/receipts/reject-resourceId-65-chars.json (300.4033ms)
+ℹ reject: opening: resourceId length sdk=accept
+✔ fixtures/receipts/reject-resourceId-empty.json (294.2761ms)
+ℹ reject: opening: resourceId length sdk=reject
+✔ fixtures/receipts/reject-type-withdraw.json (172.066ms)
+ℹ reject: terms: structure sdk=reject
+✔ fixtures/receipts/reject-unsorted-keys.json (183.9146ms)
+ℹ reject: terms: structure sdk=accept
+✔ fixtures/receipts/reject-version-2.json (498.0871ms)
+ℹ envelope rule, outside the circuit (circuit accepts the content) sdk=reject
+✔ fixtures/receipts/reject-whitespace-in-terms.json (207.1833ms)
+ℹ reject: terms: structure sdk=accept
+✔ fixtures/receipts/reject-wrong-Cp.json (322.9725ms)
+ℹ reject: Cp: mismatch sdk=accept
+✔ fixtures/receipts/reject-wrong-Cprice.json (285.1155ms)
+ℹ reject: Cprice: mismatch sdk=accept
+✔ fixtures/receipts/reject-wrong-R.json (219.1373ms)
+ℹ reject: reference: R sdk=reject
+✔ fixtures/receipts/reject-wrong-action.json (221.1681ms)
+ℹ reject: opening: structure sdk=reject
+✔ fixtures/receipts/reject-wrong-entry.json (344.2059ms)
+ℹ reject: entry: mismatch sdk=accept
+✔ fixtures/receipts/reject-wrong-nullifier.json (394.6533ms)
+ℹ reject: nullifier: mismatch sdk=accept
+✔ fixtures/receipts/reject-wrong-origin.json (747.8942ms)
+ℹ envelope rule, outside the circuit (circuit accepts the content) sdk=reject
+✔ hint tampering on accept-max-length: 28 variants all fail (6783.4434ms)
+ℹ 28 tampered hint sets rejected
+✔ hint tampering on accept-base-usdc-three-hashes: 22 variants all fail (6335.0302ms)
+ℹ 22 tampered hint sets rejected
+✔ hint tampering on accept-minimal-lengths: 18 variants all fail (4634.9645ms)
+ℹ 18 tampered hint sets rejected
+✔ quote inside a value, hints covering it: rejected by the quote count (331.6583ms)
+✔ extra pair smuggled inside a settlement-hash value: rejected by the quote count (368.0899ms)
+✔ circuit agrees with strictCheck on 200 mutated receipts (seed qm-diff) (75271.5569ms)
+ℹ {"bothAccept":79,"bothReject":110,"overSpecBound":11,"disagree":0}
+✔ encodings match fixtures/vectors.json (6.0654ms)
+ℹ tests 117
+ℹ suites 0
+ℹ pass 117
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 77776.3788
+exit 0

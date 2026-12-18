@@ -1,0 +1,7 @@
+Scheme is: ultra_honk, num threads: 12 (mem: 7.41 MiB)
+{"functions": [
+  {
+        "acir_opcodes": 35327,
+        "circuit_size": 169731
+  }
+]}gates exit=0 wall_s=1.50 peak_mem_mb=108

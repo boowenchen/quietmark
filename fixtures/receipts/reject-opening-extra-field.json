@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "67",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:04:30.065Z\",\"evidenceHash\":\"3dbd56ffed48243ca23ff414a4b99896443ae16c10356b432bfc8098e1aa5452\",\"extra\":\"1\",\"resourceId\":\"op_QsYAQqvguG3vPsXKg-b5wkvjU_TBe2iA8DaLsHGUwK3\",\"salt\":\"xvT7sTyCmolNLRMsnl8JgC6nSfb+JeqaMxgGqA6q+KE=\"}",
+    "terms": "{\"amount\":\"90713\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"receipt_hash\":\"9jTqr3iAfRhzeYbr6R5eci2WaYddECuMj15en4QBenQf\",\"recipient\":\"4e6b716dbc0c3daedf1c4b77dbd4e17349b9b61968a10a7bf210f9bffdd4df5c\",\"reference\":\"sha256:2c3ee9dfc0ed5972063a20354d49bc7c178f06a45c6033e964bda7733c671eca\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "4e6b716dbc0c3daedf1c4b77dbd4e17349b9b61968a10a7bf210f9bffdd4df5c",
+    "salt": "3c7fbbc4faef877543d67c4800e4937d4993a2cbe75d4629698ca56de5e076c6",
+    "priceSalt": "da5418bc395394e3def2e33c6ad50b665b614966df64996f7180b3e03c6c17ea",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "90713"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "1452",
+    "b": "22743",
+    "jobId": "b5125a0c03f7dd1188e9456ec61df783ade58a400ed5e59ae920a6c9d61aab46",
+    "tier": 0
+  },
+  "public": {
+    "entry": "ea09476e8bc89cd9927a74c9d177d81e961a9d669e20993b0fb3ca64be3cf9dc",
+    "R": "2c3ee9dfc0ed5972063a20354d49bc7c178f06a45c6033e964bda7733c671eca",
+    "Cp": "d3a22431d32116e3c6171c5b959cd3f4e79cb3d947369ddd56da07ab87a6e7b9",
+    "Cprice": "3bb7105e4b5234132d4fb71679bb23dbc36225a4c1591525fd4915d6f8e89175",
+    "nullifier": "a391ec8076fe094e29bd2114f5c1b7f0b23227d84d006008c05a3bfc6a4ace35",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.2: opening has exactly the five keys action, createdAt, evidenceHash, resourceId, salt",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: the opening is not a receipt's",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

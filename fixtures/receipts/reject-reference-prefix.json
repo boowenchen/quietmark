@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "56",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:03:45.119Z\",\"evidenceHash\":\"854ba5d5eab18ec8f36c6e6bc405152e079f1fad51273b7c86dcbffaa476284e\",\"resourceId\":\"op_ONSY94EZwbicNjAsTi1QCO4kouaV3_s99IzylQ5u6ly\",\"salt\":\"vr8URx7RCAsiU1Wm9Q+X3mme5l3WwuswzL+/Z+mmpG0=\"}",
+    "terms": "{\"amount\":\"30616\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"receipt_hash\":\"7S5nkkccyGSa1ouhfKs5XWhfj1L62mR9tSHa5aZ9T6MY\",\"recipient\":\"9d356028600a924da5c8e49cc409090f41ecad04366a9e5dc1e551fd19954f8d\",\"reference\":\"sha512:bbad6a6bfb6ac296c76a3c1824d97e08d220b061a772fe398c161e2c2cb597fa\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "9d356028600a924da5c8e49cc409090f41ecad04366a9e5dc1e551fd19954f8d",
+    "salt": "73b62caec15ebe5c4677ba375dc6369781e1c7e002e72a4d0fb6753108e15d7f",
+    "priceSalt": "1d8474af6147cd4e206c82695870117c3129415d3fbad8ec1b60d9957d5205bc",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "30616"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "3451",
+    "b": "24654",
+    "jobId": "6d8e3028a84f864c1a2ef29050ca81ce99361c58fb47f5964cf222c09db325c6",
+    "tier": 0
+  },
+  "public": {
+    "entry": "ba50947abe55ee9202a42e7fec3fa50c51fddc98dc40fb125af86f25bdc16840",
+    "R": "bbad6a6bfb6ac296c76a3c1824d97e08d220b061a772fe398c161e2c2cb597fa",
+    "Cp": "47cbceee32d99d068e3575acc079554a3b8c42393f4c7154e996cbc990fd55e2",
+    "Cprice": "98f7cfa5380a6ae9ffc386e79d9dda71ebd205de90b24b117b299209fc5bbf67",
+    "nullifier": "8dbd139c800ef5254c3d71c38f7f83a26e0c16a5a6f36694f780470889844321",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.8: reference starts with `sha256:`",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: the payment's reference is not the expected one",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

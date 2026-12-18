@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "other.example/log",
+    "leaf_index": "69",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:04:38.585Z\",\"evidenceHash\":\"9521320d9ae13d525e55712e798a1826bbc875d636391293b5a64e89198f4204\",\"resourceId\":\"op_n5suOwq9LVSRM15hy55qXGXf5q4-14Sj2emMeQ7i4xC\",\"salt\":\"OlmN2jRSMnwbCpungyi5/J2MfCxOWu+/pKMcVljeHUw=\"}",
+    "terms": "{\"amount\":\"80838\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"recipient\":\"a60669677c157ff623b1ae7d8581eb5b91698d96c96627836656baade4349a10\",\"reference\":\"sha256:11a3d1599aa445bc92a01924c8b5cc6ef8c6e863dc7cd4c43f5de37a78a9e83e\",\"tx_hash\":\"FbbwFPPC8CCx2zbbkWE5PL9d8HoSYzZLgwBswgAzvCXY\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "a60669677c157ff623b1ae7d8581eb5b91698d96c96627836656baade4349a10",
+    "salt": "1730e4b5a15754138e02ba9c2016b48eb11e94503f0c451a5d1390b6178bd86a",
+    "priceSalt": "8ecd9264051821e269bed923040d41531a3e3b24f6505cb72639f468943880b1",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "80838"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "3999",
+    "b": "25105",
+    "jobId": "0bfe8e97b676e43e40fe053580fd40eb25065420e1a73cc6465407471d976632",
+    "tier": 0
+  },
+  "public": {
+    "entry": "09411c4768d5c6229b0a0ee2c87501023fb73350a1e396bacbc96d32ee90bb7e",
+    "R": "11a3d1599aa445bc92a01924c8b5cc6ef8c6e863dc7cd4c43f5de37a78a9e83e",
+    "Cp": "3a635ba5da0b679dddf4f33ef33f2d0d6c52a7b68f8a3cfd4468351952d53e01",
+    "Cprice": "5af25bb61e9f16436dc733a3d2f252db09460381c41e20781a41f15b4847a54a",
+    "nullifier": "6fedabdc36b66e9d41fadab46b658d0382a1e47f8378f61a6288d608bda347ed",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "receipt origin is not the pinned log origin",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: receipt is for log other.example/log, not api.agentsonintents.com/log",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

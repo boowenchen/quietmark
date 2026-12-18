@@ -1,0 +1,202 @@
+'forge clean' running (wd: contracts)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: contracts)
+INFO:Detectors:
+Detector: divide-before-multiply
+Sha2Ext.sha2(bytes,uint64[8]) (src/lib/scl/external/sha512/Sha2Ext.sol#7-130) performs a multiplication on the result of a division:
+	- messageLength = (message.length / 128) * 128 (src/lib/scl/external/sha512/Sha2Ext.sol#96)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#divide-before-multiply
+INFO:Detectors:
+Detector: incorrect-equality
+WitnessedLogClient.submitHead(uint64,bytes32,bytes32,bytes,bytes32[]) (src/WitnessedLogClient.sol#81-109) uses a dangerous strict equality:
+	- size == latest.size (src/WitnessedLogClient.sol#93)
+WitnessedLogClient.submitHead(uint64,bytes32,bytes32,bytes,bytes32[]) (src/WitnessedLogClient.sol#81-109) uses a dangerous strict equality:
+	- latest.size == 0 (src/WitnessedLogClient.sol#98)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dangerous-strict-equalities
+INFO:Detectors:
+Detector: uninitialized-local
+Sha2Ext.sha2(bytes,uint64[8]).blocks (src/lib/scl/external/sha512/Sha2Ext.sol#95) is a local variable never initialized
+Sha2Ext.sha2(bytes,uint64[8]).w (src/lib/scl/external/sha512/Sha2Ext.sol#93) is a local variable never initialized
+Sha2Ext.sha2(bytes,uint64[8]).temp (src/lib/scl/external/sha512/Sha2Ext.sol#94) is a local variable never initialized
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#uninitialized-local-variables
+INFO:Detectors:
+Detector: write-after-write
+SCL_EIP6565.ecMulmuladd_edCompress(uint256[6],uint256,uint256).X (src/lib/scl/src/lib/libSCL_EIP6565.sol#72) is written in both
+	(X,Y,ZZ,ZZZ) = ecGenMulmuladdB4W_core(Q,u,v) (src/lib/scl/src/lib/libSCL_EIP6565.sol#72)
+	X = mulmod(uint256,uint256,uint256)(mulmod(uint256,uint256,uint256)(mulmod(uint256,uint256,uint256)(c,N,p),mulmod(uint256,uint256,uint256)(ZZZ,Np3,p),p),inv,p) (src/lib/scl/src/lib/libSCL_EIP6565.sol#78)
+SCL_EIP6565.ecMulmuladd_edCompress(uint256[6],uint256,uint256).Y (src/lib/scl/src/lib/libSCL_EIP6565.sol#72) is written in both
+	(X,Y,ZZ,ZZZ) = ecGenMulmuladdB4W_core(Q,u,v) (src/lib/scl/src/lib/libSCL_EIP6565.sol#72)
+	Y = mulmod(uint256,uint256,uint256)(mulmod(uint256,uint256,uint256)(addmod(uint256,uint256,uint256)(N,p - mulmod(uint256,uint256,uint256)(3,ZZ,p),p),Y3ZZ,p),inv,p) (src/lib/scl/src/lib/libSCL_EIP6565.sol#79)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#write-after-write
+INFO:Detectors:
+Detector: timestamp
+WitnessedLogClient.submitHead(uint64,bytes32,bytes32,bytes,bytes32[]) (src/WitnessedLogClient.sol#81-109) uses timestamp for comparisons
+	Dangerous comparisons:
+	- size < latest.size (src/WitnessedLogClient.sol#91)
+	- size == latest.size (src/WitnessedLogClient.sol#93)
+	- root != latest.root (src/WitnessedLogClient.sol#94)
+	- latest.size == 0 (src/WitnessedLogClient.sol#98)
+WitnessedLogClient.verifyInclusion(uint256,uint256,bytes32,bytes32[]) (src/WitnessedLogClient.sol#135-143) uses timestamp for comparisons
+	Dangerous comparisons:
+	- headIndex >= _heads.length (src/WitnessedLogClient.sol#140)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Detectors:
+Detector: assembly
+WitnessedLogClient.constructor(string,bytes32,uint64,bytes32) (src/WitnessedLogClient.sol#40-70) uses assembly
+	- INLINE ASM (src/WitnessedLogClient.sol#48-51)
+WitnessedLogClient._origin() (src/WitnessedLogClient.sol#171-181) uses assembly
+	- INLINE ASM (src/WitnessedLogClient.sol#176-180)
+Ed25519.verify(bytes32,bytes,bytes) (src/lib/Ed25519.sol#27-38) uses assembly
+	- INLINE ASM (src/lib/Ed25519.sol#33-36)
+Ed25519.expmod(uint256,uint256,uint256) (src/lib/Ed25519.sol#93-105) uses assembly
+	- INLINE ASM (src/lib/Ed25519.sol#94-104)
+RFC6962.leafHash(bytes32) (src/lib/RFC6962.sol#12-20) uses assembly
+	- INLINE ASM (src/lib/RFC6962.sol#13-19)
+RFC6962.nodeHash(bytes32,bytes32) (src/lib/RFC6962.sol#22-31) uses assembly
+	- INLINE ASM (src/lib/RFC6962.sol#23-30)
+WitnessPayload.message(bytes,bytes32,uint64,bytes32) (src/lib/WitnessPayload.sol#16-87) uses assembly
+	- INLINE ASM (src/lib/WitnessPayload.sol#22-86)
+WitnessPayload.message.asm_0.b64() (src/lib/WitnessPayload.sol#23-27) uses assembly
+	- INLINE ASM (src/lib/WitnessPayload.sol#23-27)
+LibBytes.rawAddress(bytes) (src/lib/scl/external/sha512/LibBytes.sol#36-41) uses assembly
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#37-39)
+LibBytes.contentAddress(bytes) (src/lib/scl/external/sha512/LibBytes.sol#46-51) uses assembly
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#47-49)
+LibBytes.memCopy(uint256,uint256,uint256) (src/lib/scl/external/sha512/LibBytes.sol#57-159) uses assembly
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#62-67)
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#90-121)
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#123-156)
+LibBytes.sliceDestructive(bytes,uint256,uint256) (src/lib/scl/external/sha512/LibBytes.sol#182-192) uses assembly
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#187-190)
+LibBytes.popLastByte(bytes) (src/lib/scl/external/sha512/LibBytes.sol#197-209) uses assembly
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#203-207)
+LibBytes.popLast20Bytes(bytes) (src/lib/scl/external/sha512/LibBytes.sol#214-226) uses assembly
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#220-224)
+LibBytes.readAddress(bytes,uint256) (src/lib/scl/external/sha512/LibBytes.sol#243-262) uses assembly
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#255-260)
+LibBytes.writeAddress(bytes,uint256,address) (src/lib/scl/external/sha512/LibBytes.sol#268-301) uses assembly
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#280-300)
+LibBytes.readBytes32(bytes,uint256) (src/lib/scl/external/sha512/LibBytes.sol#307-318) uses assembly
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#314-316)
+LibBytes.writeBytes32(bytes,uint256,bytes32) (src/lib/scl/external/sha512/LibBytes.sol#324-334) uses assembly
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#331-333)
+LibBytes.readBytes4(bytes,uint256) (src/lib/scl/external/sha512/LibBytes.sol#357-371) uses assembly
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#364-369)
+LibBytes.readBytes8(bytes,uint256) (src/lib/scl/external/sha512/LibBytes.sol#377-391) uses assembly
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#384-389)
+LibBytes.readBytes2(bytes,uint256) (src/lib/scl/external/sha512/LibBytes.sol#397-411) uses assembly
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#404-409)
+LibBytes.readBytesWithLength(bytes,uint256) (src/lib/scl/external/sha512/LibBytes.sol#419-433) uses assembly
+	- INLINE ASM (src/lib/scl/external/sha512/LibBytes.sol#429-431)
+SCL_sha512.sha512(bytes) (src/lib/scl/src/hash/SCL_sha512.sol#29-240) uses assembly
+	- INLINE ASM (src/lib/scl/src/hash/SCL_sha512.sol#30-239)
+SCL_EIP6565.ecPow128(uint256,uint256,uint256,uint256) (src/lib/scl/src/lib/libSCL_EIP6565.sol#34-58) uses assembly
+	- INLINE ASM (src/lib/scl/src/lib/libSCL_EIP6565.sol#35-53)
+SCL_EIP6565.ecPow128.asm_0.vecDbl() (src/lib/scl/src/lib/libSCL_EIP6565.sol#36-49) uses assembly
+	- INLINE ASM (src/lib/scl/src/lib/libSCL_EIP6565.sol#36-49)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#assembly-usage
+INFO:Detectors:
+Detector: pragma
+2 different versions of Solidity are used:
+	- Version constraint 0.8.30 is used by:
+		-0.8.30 (src/IWitnessedLogClient.sol#2)
+		-0.8.30 (src/WitnessedLogClient.sol#2)
+		-0.8.30 (src/lib/Ed25519.sol#2)
+		-0.8.30 (src/lib/RFC6962.sol#2)
+		-0.8.30 (src/lib/WitnessPayload.sol#2)
+	- Version constraint >=0.8.19<0.9.0 is used by:
+		->=0.8.19<0.9.0 (src/lib/scl/external/sha512/LibBytes.sol#25)
+		->=0.8.19<0.9.0 (src/lib/scl/external/sha512/Sha2Ext.sol#2)
+		->=0.8.19<0.9.0 (src/lib/scl/src/elliptic/SCL_ecOncurve.sol#13)
+		->=0.8.19<0.9.0 (src/lib/scl/src/elliptic/SCL_mulmuladdX_fullgenW.sol#16)
+		->=0.8.19<0.9.0 (src/lib/scl/src/fields/SCL_secp256r1.sol#14)
+		->=0.8.19<0.9.0 (src/lib/scl/src/fields/SCL_wei25519.sol#14)
+		->=0.8.19<0.9.0 (src/lib/scl/src/hash/SCL_sha512.sol#18)
+		->=0.8.19<0.9.0 (src/lib/scl/src/include/SCL_errcodes.sol#12)
+		->=0.8.19<0.9.0 (src/lib/scl/src/include/SCL_field.h.sol#13)
+		->=0.8.19<0.9.0 (src/lib/scl/src/include/SCL_mask.h.sol#13)
+		->=0.8.19<0.9.0 (src/lib/scl/src/lib/libSCL_EIP6565.sol#16)
+		->=0.8.19<0.9.0 (src/lib/scl/src/modular/SCL_modular.sol#13)
+		->=0.8.19<0.9.0 (src/lib/scl/src/modular/SCL_sqrtMod_5mod8.sol#12)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#different-pragma-directives-are-used
+INFO:Detectors:
+Detector: cyclomatic-complexity
+ecGenMulmuladdB4W_core(uint256[6],uint256,uint256) (src/lib/scl/src/elliptic/SCL_mulmuladdX_fullgenW.sol#46-476) has a high cyclomatic complexity (31).
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#cyclomatic-complexity
+INFO:Detectors:
+Detector: dead-code
+SqrtMod(uint256) (src/lib/scl/src/modular/SCL_sqrtMod_5mod8.sol#27-79) is never used and should be removed
+ecGenMulmuladdB4W_core.asm_0.addStd(uint256,uint256,uint256,uint256,uint256,uint256,uint256) (src/lib/scl/src/elliptic/SCL_mulmuladdX_fullgenW.sol#73-83) is never used and should be removed
+ecGenMulmuladdB4W_core.asm_0.dblStd(uint256,uint256,uint256,uint256) (src/lib/scl/src/elliptic/SCL_mulmuladdX_fullgenW.sol#63-71) is never used and should be removed
+ecGenMulmuladdB4W_core.asm_0.modInvP(uint256,uint256) (src/lib/scl/src/elliptic/SCL_mulmuladdX_fullgenW.sol#161-174) is never used and should be removed
+ecGenMulmuladdB4W_core.asm_0.sp2(uint256) (src/lib/scl/src/elliptic/SCL_mulmuladdX_fullgenW.sol#153-160) is never used and should be removed
+ecGenMulmuladdB4W_core.asm_0.stZ(uint256,uint256,uint256,uint256,uint256) (src/lib/scl/src/elliptic/SCL_mulmuladdX_fullgenW.sol#90-95) is never used and should be removed
+ec_isOnCurve(uint256,uint256,uint256,uint256,uint256) (src/lib/scl/src/elliptic/SCL_ecOncurve.sol#21-34) is never used and should be removed
+nModInv(uint256) (src/lib/scl/src/modular/SCL_modular.sol#50-68) is never used and should be removed
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dead-code
+INFO:Detectors:
+Detector: solc-version
+Version constraint >=0.8.19<0.9.0 is too complex.
+It is used by:
+	- >=0.8.19<0.9.0 (src/lib/scl/external/sha512/LibBytes.sol#25)
+	- >=0.8.19<0.9.0 (src/lib/scl/external/sha512/Sha2Ext.sol#2)
+	- >=0.8.19<0.9.0 (src/lib/scl/src/elliptic/SCL_ecOncurve.sol#13)
+	- >=0.8.19<0.9.0 (src/lib/scl/src/elliptic/SCL_mulmuladdX_fullgenW.sol#16)
+	- >=0.8.19<0.9.0 (src/lib/scl/src/fields/SCL_secp256r1.sol#14)
+	- >=0.8.19<0.9.0 (src/lib/scl/src/fields/SCL_wei25519.sol#14)
+	- >=0.8.19<0.9.0 (src/lib/scl/src/hash/SCL_sha512.sol#18)
+	- >=0.8.19<0.9.0 (src/lib/scl/src/include/SCL_errcodes.sol#12)
+	- >=0.8.19<0.9.0 (src/lib/scl/src/include/SCL_field.h.sol#13)
+	- >=0.8.19<0.9.0 (src/lib/scl/src/include/SCL_mask.h.sol#13)
+	- >=0.8.19<0.9.0 (src/lib/scl/src/lib/libSCL_EIP6565.sol#16)
+	- >=0.8.19<0.9.0 (src/lib/scl/src/modular/SCL_modular.sol#13)
+	- >=0.8.19<0.9.0 (src/lib/scl/src/modular/SCL_sqrtMod_5mod8.sol#12)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+INFO:Detectors:
+Detector: naming-convention
+Function IWitnessedLogClient.WITNESS_KEY() (src/IWitnessedLogClient.sol#19) is not in mixedCase
+Variable WitnessedLogClient.WITNESS_KEY (src/WitnessedLogClient.sol#24) is not in mixedCase
+Variable WitnessedLogClient.WITNESS_WX (src/WitnessedLogClient.sol#25) is not in mixedCase
+Variable WitnessedLogClient.WITNESS_WY (src/WitnessedLogClient.sol#26) is not in mixedCase
+Variable WitnessedLogClient.ORIGIN_0 (src/WitnessedLogClient.sol#27) is not in mixedCase
+Variable WitnessedLogClient.ORIGIN_1 (src/WitnessedLogClient.sol#28) is not in mixedCase
+Variable WitnessedLogClient.ORIGIN_LENGTH (src/WitnessedLogClient.sol#29) is not in mixedCase
+Contract SCL_sha512 (src/lib/scl/src/hash/SCL_sha512.sol#22-268) is not in CapWords
+Function SCL_sha512.Swap512(uint256[2]) (src/lib/scl/src/hash/SCL_sha512.sol#242-248) is not in mixedCase
+Function SCL_sha512.Swap256(uint256) (src/lib/scl/src/hash/SCL_sha512.sol#250-253) is not in mixedCase
+Function SCL_sha512.Swap128(uint128) (src/lib/scl/src/hash/SCL_sha512.sol#255-258) is not in mixedCase
+Function SCL_sha512.Swap64(uint64) (src/lib/scl/src/hash/SCL_sha512.sol#261-265) is not in mixedCase
+Contract SCL_EIP6565 (src/lib/scl/src/lib/libSCL_EIP6565.sol#32-232) is not in CapWords
+Parameter SCL_EIP6565.ecPow128(uint256,uint256,uint256,uint256).X (src/lib/scl/src/lib/libSCL_EIP6565.sol#34) is not in mixedCase
+Parameter SCL_EIP6565.ecPow128(uint256,uint256,uint256,uint256).Y (src/lib/scl/src/lib/libSCL_EIP6565.sol#34) is not in mixedCase
+Parameter SCL_EIP6565.ecPow128(uint256,uint256,uint256,uint256).ZZ (src/lib/scl/src/lib/libSCL_EIP6565.sol#34) is not in mixedCase
+Parameter SCL_EIP6565.ecPow128(uint256,uint256,uint256,uint256).ZZZ (src/lib/scl/src/lib/libSCL_EIP6565.sol#34) is not in mixedCase
+Function SCL_EIP6565.Swap64(uint64) (src/lib/scl/src/lib/libSCL_EIP6565.sol#62-66) is not in mixedCase
+Function SCL_EIP6565.ecMulmuladd_edCompress(uint256[6],uint256,uint256) (src/lib/scl/src/lib/libSCL_EIP6565.sol#71-81) is not in mixedCase
+Parameter SCL_EIP6565.ecMulmuladd_edCompress(uint256[6],uint256,uint256).Q (src/lib/scl/src/lib/libSCL_EIP6565.sol#71) is not in mixedCase
+Function SCL_EIP6565.Edwards2WeierStrass(uint256,uint256) (src/lib/scl/src/lib/libSCL_EIP6565.sol#83-89) is not in mixedCase
+Function SCL_EIP6565.WeierStrass2Edwards(uint256,uint256) (src/lib/scl/src/lib/libSCL_EIP6565.sol#93-105) is not in mixedCase
+Parameter SCL_EIP6565.WeierStrass2Edwards(uint256,uint256).X (src/lib/scl/src/lib/libSCL_EIP6565.sol#93) is not in mixedCase
+Parameter SCL_EIP6565.WeierStrass2Edwards(uint256,uint256).Y (src/lib/scl/src/lib/libSCL_EIP6565.sol#93) is not in mixedCase
+Function SCL_EIP6565.BasePointMultiply(uint256) (src/lib/scl/src/lib/libSCL_EIP6565.sol#108-113) is not in mixedCase
+Function SCL_EIP6565.BasePointMultiply_Edwards(uint256) (src/lib/scl/src/lib/libSCL_EIP6565.sol#116-124) is not in mixedCase
+Function SCL_EIP6565.SHA512_modq(bytes) (src/lib/scl/src/lib/libSCL_EIP6565.sol#127-136) is not in mixedCase
+Function SCL_EIP6565.Red512Modq(uint256[2]) (src/lib/scl/src/lib/libSCL_EIP6565.sol#139-144) is not in mixedCase
+Parameter SCL_EIP6565.edCompress(uint256[2]).Kpub (src/lib/scl/src/lib/libSCL_EIP6565.sol#147) is not in mixedCase
+Function SCL_EIP6565.HashInternal(uint256,uint256,string) (src/lib/scl/src/lib/libSCL_EIP6565.sol#156-166) is not in mixedCase
+Parameter SCL_EIP6565.HashInternal(uint256,uint256,string).KpubC (src/lib/scl/src/lib/libSCL_EIP6565.sol#156) is not in mixedCase
+Function SCL_EIP6565.Verify(string,uint256,uint256,uint256[5]) (src/lib/scl/src/lib/libSCL_EIP6565.sol#169-197) is not in mixedCase
+Function SCL_EIP6565.Verify_LE(string,uint256,uint256,uint256[5]) (src/lib/scl/src/lib/libSCL_EIP6565.sol#200-227) is not in mixedCase
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions
+INFO:Detectors:
+Detector: too-many-digits
+LibBytes.writeAddress(bytes,uint256,address) (src/lib/scl/external/sha512/LibBytes.sol#268-301) uses literals with too many digits:
+	- neighbors_writeAddress_asm_0 = mload(uint256)(b + index) & 0xffffffffffffffffffffffff0000000000000000000000000000000000000000 (src/lib/scl/external/sha512/LibBytes.sol#289-292)
+LibBytes.readBytes4(bytes,uint256) (src/lib/scl/external/sha512/LibBytes.sol#357-371) uses literals with too many digits:
+	- result = result & 0xFFFFFFFF00000000000000000000000000000000000000000000000000000000 (src/lib/scl/external/sha512/LibBytes.sol#368)
+LibBytes.readBytes8(bytes,uint256) (src/lib/scl/external/sha512/LibBytes.sol#377-391) uses literals with too many digits:
+	- result = result & 0xFFFFFFFFFFFFFFFF000000000000000000000000000000000000000000000000 (src/lib/scl/external/sha512/LibBytes.sol#388)
+LibBytes.readBytes2(bytes,uint256) (src/lib/scl/external/sha512/LibBytes.sol#397-411) uses literals with too many digits:
+	- result = result & 0xFFFF000000000000000000000000000000000000000000000000000000000000 (src/lib/scl/external/sha512/LibBytes.sol#408)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#too-many-digits
+INFO:Slither:. analyzed (9 contracts with 102 detectors), 83 result(s) found

@@ -1,0 +1,10 @@
+available_mb_before=3408
+gates exit=0 wall_s=2.19 peak_mem_mb=112
+prove_zk exit=0 wall_s=3.97 peak_mem_mb=275
+verify_zk exit=0 wall_s=0.66 peak_mem_mb=9
+prove_nozk exit=0 wall_s=3.53 peak_mem_mb=259
+verify_nozk exit=0 wall_s=0.54 peak_mem_mb=2
+js_prove_bbjs_wasm exit=0 wall_s=21.41 peak_mem_mb=672
+prove_zk_with_vk_run1 exit=0 wall_s=2.90 peak_mem_mb=273
+prove_zk_with_vk_run2 exit=0 wall_s=2.77 peak_mem_mb=271
+prove_zk_with_vk_run3 exit=0 wall_s=2.71 peak_mem_mb=272

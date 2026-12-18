@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "64",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:04:17.673Z\",\"evidenceHash\":\"7c3e4773be93ea96073960ba6e142710bdf4edf12874859ea7bd6b00194ef173\",\"resourceId\":\"op_y0EvhyiqH127Si12J6Z-npAK30cPZJPcZWIUtlM7Rfw\",\"salt\":\"5GVKqhDZpVd5bQiZ91uuf5S3HHBRy893D6EigcaLqjM=\"}",
+    "terms": "{\"amount\":\"90185\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"intent_hash\":\"HMREYtjUYtHg95gRitha1uoJUKvSTCwUAHHQMr6y1xce\",\"recipient\":\"café\",\"reference\":\"sha256:1ed9a72610225b1b02c7d8b4b073a270379d1bc90f69add607893fd7c08e96db\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "café",
+    "salt": "33cc854a666118cd421a0d5fea30eb55944e0fde3113ce7049978a4ce03caf70",
+    "priceSalt": "f918704631d8fad3b9b2959ec8a899bb60345d4a6f714dbea2158ceaa30606ec",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "90185"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "9312",
+    "b": "27206",
+    "jobId": "4b3395be70bfebdf851fe8065bbbe3c5d087883d8f23fbe4db845c6512a26e3b",
+    "tier": 0
+  },
+  "public": {
+    "entry": "dd4fdf1969e2bef19e775e99da182d665c68e50480421bec967981b29f1decb9",
+    "R": "1ed9a72610225b1b02c7d8b4b073a270379d1bc90f69add607893fd7c08e96db",
+    "Cp": "c1bd7a00df9d89f341af3f7da760531b34607f08a4598ad7994eb90358b042d1",
+    "Cprice": "bfd02847758c3a92ffd5e1dbd01084cd9fd83b0cc53d98e1592c0bdba1e8b323",
+    "nullifier": "a797afebba31cfe678736b8e44295ce665b43a4e1dee2c8cd4dd08968f0aa33e",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.4: string values printable ASCII; recipient contains a non-ASCII character",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

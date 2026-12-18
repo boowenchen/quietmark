@@ -1,0 +1,9 @@
+RelationsLib 0x37487bffb7e0515d735bf14fc102871ca5cfc0d6 deploy gas 1841605
+ZKTranscriptLib 0x9b38c517ca7df19f57546b9ba7e20b116dbb4b16 deploy gas 1372608
+HonkVerifier 0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0 deploy gas 4054768
+deploy gas total 7268981
+eth_call verify: true
+verify tx status 0x1 gasUsed 4043903 tx 0xdadf1eadf88ae792514bcf810246d97d386605603c43c5e2691a64fcb9ccb694
+calldata bytes 10020
+non-ZK proof eth_call: custom error 0x59895a53
+anvil hardfork Bpo1

@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 2,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "72",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:04:49.481Z\",\"evidenceHash\":\"937c4164a328046a2032491d1f2c7d2e225944ec83a3176eb3b2750022b23c98\",\"resourceId\":\"op_WpWYywM9PY7w-027jQEZC8zUdE0-nalVlaPgHyIEe45\",\"salt\":\"1YYFBjSf2WJRIvCBl1aXMsbooJOHqZc3g7SeSp1yHCw=\"}",
+    "terms": "{\"amount\":\"70712\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"recipient\":\"7738877f266f62f8e0941ee6ec2a2ddde0a45b6239984427ce15c01dcf4523a9\",\"reference\":\"sha256:0317fe64aff2d7fd8e9b24bba752633d4a74bed6635ab693d43a3d258a63489a\",\"settlement_tx_hash\":\"8VAi6T8eia2Yx1GAup6WzNoDh9UX88CvsoBEyqpsTJFp\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "7738877f266f62f8e0941ee6ec2a2ddde0a45b6239984427ce15c01dcf4523a9",
+    "salt": "f8f4df4a9c018715d757104c06a0b40721d435a8f38adcc0ba5ddec9b682000c",
+    "priceSalt": "5d43b352b976555cec1c7068705a113c276683da19af65321d391c2866054b04",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "70712"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "2530",
+    "b": "27368",
+    "jobId": "564a6af056f9121dcebf2d6f0f126fab58eef69f8108772c98c89dbb7134b430",
+    "tier": 0
+  },
+  "public": {
+    "entry": "f28c9380c2860bcb5af3461179ab353ba8730c5b954af2957e53a1efdc247b4e",
+    "R": "0317fe64aff2d7fd8e9b24bba752633d4a74bed6635ab693d43a3d258a63489a",
+    "Cp": "cb74aef4ac641c71ca82eb6825bb5d755c1d15d61d078a382761192c25242870",
+    "Cprice": "455c1b35aad4ee497a82a62b00b17bb94b282514d1e77b6d0cbe35556ee3e69d",
+    "nullifier": "7aca1c1aebf77805b056cb7597e100c06145228e56d941c858665387e035b8d5",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "receipt version must be 1",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: receipt version 2 is unknown",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

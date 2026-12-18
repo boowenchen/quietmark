@@ -1,0 +1,26 @@
+{
+  "name": "@quietmark/relayer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Lightweight head relayer, Intel TDX notary verifier, equivocation watcher, and read-only explorer API for Quietmark.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "start": "node --experimental-strip-types src/cli.ts"
+  },
+  "dependencies": {
+    "@noble/curves": "^2.5.1",
+    "@noble/hashes": "^2.5.1",
+    "viem": "^2.58.14"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

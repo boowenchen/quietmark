@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "23",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:01:34.915Z\",\"evidenceHash\":\"0151577e567aa33ae61bcb8b1c07408f5e97ee1163503b80e9b6c8a554de9db4\",\"resourceId\":\"op_NP_L41qwG4n_BdRwWwbr9l5VzI5RiQiB0iqpFW-6Yqr\",\"salt\":\"Gtdo9KUHAlduaSutL2SH+lTZYQoqhy64IlKa20EmZUk=\"}",
+    "terms": "{\"amount\":\"1000000000000000000000\",\"asset\":\"nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near\",\"confidential\":true,\"receipt_hash\":\"73EEG7cUMYXbcFjCTFEWiy141QMg9J6u6s8F1hxLcDcH\",\"recipient\":\"9ecf8cdad024a5cd51b1caaaf8c92c70aa95ab1d2a3bf9fc0e06d966bbe5995a\",\"reference\":\"sha256:6d3f2236b4234901a80af650626785d677dc89f7e37de97f4031708a118db28d\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "9ecf8cdad024a5cd51b1caaaf8c92c70aa95ab1d2a3bf9fc0e06d966bbe5995a",
+    "salt": "faf6b31d62ed73bbc8e146f28a5ce38c4fdf8a392bbc95119fe3ea8a3571d7d6",
+    "priceSalt": "96cd3c8924e9e4ecfd44ebbe56df308138dde02a15ddfba6161b411051da10cb",
+    "asset": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+    "amount": "1000000000000000000000"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "6761",
+    "b": "23722",
+    "jobId": "30b05c6a82740cb7fdd287283a71e376132daa4e177bc07554035f548f7af2ca",
+    "tier": 4
+  },
+  "public": {
+    "entry": "47c52df4755df530c09f71558bb94f529cd091700d33b8d0e30c40f34874a57a",
+    "R": "6d3f2236b4234901a80af650626785d677dc89f7e37de97f4031708a118db28d",
+    "Cp": "bb1c12ed010164cb5a25daac8f3b3c954737de1d47bd641053df7b3867ce7b9d",
+    "Cprice": "0cd43f3e13b753b3fd57e3e4f9f5ca5eaedc9507f902e07bb48f70e0ea80f1c2",
+    "nullifier": "c8fd4a0284cca43b72997806ad80c8891033cbf20044a90b68ef1d97c10b2aa5",
+    "minUnits": "1000000000"
+  },
+  "expect": "accept",
+  "reason": "amount equals the tier 4 threshold exactly (18-decimal asset)",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

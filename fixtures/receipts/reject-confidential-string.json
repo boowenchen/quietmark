@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "43",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:02:54.608Z\",\"evidenceHash\":\"4340e0150b578478e6995b83fe7158927ad097cb80e71a8ae6c1ff1caa1980a3\",\"resourceId\":\"op_2vuxshgNkzpVUJxjHl1ZYOT7gGPzzkX4XE88oFxj5ke\",\"salt\":\"sZBEUQr+2tJkfKJMRnO9RukmO/Mz8BLUJVnnJc3zAPQ=\"}",
+    "terms": "{\"amount\":\"20316\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":\"true\",\"recipient\":\"d3f1571e8d18164d65bda9e460f229e1563224dfad13244965ef0f01cc762d87\",\"reference\":\"sha256:a286bf2848812d4098eec789fc3e40891a3f2bd67a874c0c6cfc180597ec817e\",\"tx_hash\":\"Dn1MJo488t4coHgyHGiesQueabr8pYTpqzpXfKSBfoL6\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "d3f1571e8d18164d65bda9e460f229e1563224dfad13244965ef0f01cc762d87",
+    "salt": "3c0b280c30e20557a7b649ea25ed14216b61967c1b079087309c9dc17ec4cf22",
+    "priceSalt": "7514a8204aacbb7b3190ff75c21b89449257cd1ebde19ba4da492b25c43d8f51",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "20316"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "8931",
+    "b": "21111",
+    "jobId": "d46fa1bd98e7cc42a9eb0216ed89a821e5b88e32a69356504e33c3439d4db8ca",
+    "tier": 0
+  },
+  "public": {
+    "entry": "a59d54f99684479d82ff125c9dfc67312bd41c145783793ecad23110c41100bc",
+    "R": "a286bf2848812d4098eec789fc3e40891a3f2bd67a874c0c6cfc180597ec817e",
+    "Cp": "2f221a4391aa624796c3e79de3be1c5ead86a09ce4a8c36ccaf7d04266595dfa",
+    "Cprice": "c5f05a171b97197f4561fa56fb394799a821c74d10e585bae0d2d059aeba34a0",
+    "nullifier": "cac503a6c925e0811fe3f60a5cad548b0cb1e5e2f929ddd81d38a937d84abb55",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.4: `confidential` is the literal true, not the string \"true\"",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: the transfer's confidential is not a boolean",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

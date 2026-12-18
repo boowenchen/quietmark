@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "12",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:00:50.294Z\",\"evidenceHash\":\"8c31beb54a2f7eeb03cdfbe7b78e06722b26c1f786df42c07bceadc313d4c81b\",\"resourceId\":\"op_miCh-Z3d3ywKrgaqm2JfnA_N6NaOsilT-2UvivDGXKa\",\"salt\":\"kdBLZSaxHNnist5dfDUHdZI7I+eDupb+NZkE6tOSn3s=\"}",
+    "terms": "{\"amount\":\"80252\",\"asset\":\"nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near\",\"confidential\":true,\"destination_tx_hash\":\"8A16GizPJPN41x67CoEvyuE6yD237FbS8oU4ZHp6JZ7b\",\"recipient\":\"fe2f2411912bac8d69f6bc49425aebb50319cf44427c39e0ebf65dadd65760ac\",\"reference\":\"sha256:44e3d1677566721405beb39cbf7b14d91230c76a503c3007a0c5ab79c4f529c0\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "fe2f2411912bac8d69f6bc49425aebb50319cf44427c39e0ebf65dadd65760ac",
+    "salt": "dbb83a152fe12ed98a6045e0bc6194b2ebf2e77a812d05b03a8c1fd34c8056ce",
+    "priceSalt": "75a0bd807fd50c560348eb1f7d50c94474a26eba802c62d37ce348dff11bd509",
+    "asset": "nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near",
+    "amount": "80252"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "5683",
+    "b": "22168",
+    "jobId": "20320c6fd74ff3a7159c9833fe06b9604859f61c04bc3434f7dd5a169518edd9",
+    "tier": 0
+  },
+  "public": {
+    "entry": "f7e0c03ce7472f075e2cb819b35f89d3e078186eef9e3fe233ef3b9940a5d9b3",
+    "R": "44e3d1677566721405beb39cbf7b14d91230c76a503c3007a0c5ab79c4f529c0",
+    "Cp": "1db6ae877a1d1566ebae85a1d0dee443475fd3c9a10e6809e8650de398ab848c",
+    "Cprice": "d63281e19a70e282d844aafdcbff81832434f24da030ef0cef1966ce37e92a14",
+    "nullifier": "959e196f44e4dc27656a998416f6cce0f4b7794921250a6861a9c2c05f420cea",
+    "minUnits": "10000"
+  },
+  "expect": "accept",
+  "reason": "valid transfer, asset 4 (6 decimals), tier 0",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

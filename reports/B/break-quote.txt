@@ -1,0 +1,271 @@
+# Deliberate break: in a copy of circuits/receipt/src/main.nr, the line
+#   assert(quotes == 22 + 4 * present_hashes, "terms: quote inside a value");
+# was removed; the copy was compiled and the suite below was run with QM_CIRCUIT pointing at it.
+# Expected: the two quote-count tests fail. Main circuit unchanged.
+
+✔ receipt/synthetic/accept-base-usdc-three-hashes.json (1040.2603ms)
+ℹ accept
+✔ receipt/synthetic/accept-bsc-usdc-t4-boundary.json (736.9945ms)
+ℹ accept
+✔ receipt/synthetic/accept-bsc-usdt-t2-boundary.json (615.772ms)
+ℹ accept
+✔ receipt/synthetic/accept-higher-amount-lower-tier.json (586.7631ms)
+ℹ accept
+✔ receipt/synthetic/accept-max-length.json (487.8342ms)
+ℹ accept
+✔ receipt/synthetic/accept-minimal-lengths.json (553.7294ms)
+ℹ accept
+✔ receipt/synthetic/accept-near-usdc-t1-boundary.json (476.9872ms)
+ℹ accept
+✔ receipt/synthetic/reject-amount-39-digits.json (212.4174ms)
+ℹ reject: amount: length
+✔ receipt/synthetic/reject-amount-leading-zero.json (203.1512ms)
+ℹ reject: amount: first digit
+✔ receipt/synthetic/reject-below-tier-18dec.json (227.8753ms)
+ℹ reject: tier: amount below tier
+✔ receipt/synthetic/reject-below-tier-6dec.json (268.6237ms)
+ℹ reject: tier: amount below tier
+✔ receipt/synthetic/reject-confidential-false.json (224.0063ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-confidential-string.json (192.0278ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-duplicate-key.json (174.2753ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-empty-value.json (180.8795ms)
+ℹ reject: terms: empty value
+✔ receipt/synthetic/reject-escape.json (174.2306ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-evidence-mismatch.json (268.6708ms)
+ℹ reject: evidence: hash
+✔ receipt/synthetic/reject-extra-key.json (191.004ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-min-units-above-tier.json (247.6086ms)
+ℹ reject: tier: amount below tier
+✔ receipt/synthetic/reject-no-settlement-hash.json (170.5083ms)
+ℹ reject: settlement: no settlement hash
+✔ receipt/synthetic/reject-noncanonical-salt-base64.json (254.996ms)
+ℹ reject: salt: not canonical
+✔ receipt/synthetic/reject-opening-escape.json (215.1582ms)
+ℹ reject: opening: createdAt byte
+✔ receipt/synthetic/reject-opening-extra-field.json (217.1199ms)
+ℹ reject: opening: structure
+✔ receipt/synthetic/reject-recipient-65-bytes.json (209.0591ms)
+ℹ reject: recipient: length
+✔ receipt/synthetic/reject-reference-uppercase.json (169.2196ms)
+ℹ reject: reference: R
+✔ receipt/synthetic/reject-resource-id-65-bytes.json (249.2811ms)
+ℹ reject: opening: resourceId length
+✔ receipt/synthetic/reject-type-not-transfer.json (196.0109ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-unicode-escape.json (307.6546ms)
+ℹ reject: terms: value byte
+✔ receipt/synthetic/reject-unsorted-keys.json (211.1137ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-whitespace.json (155.2277ms)
+ℹ reject: terms: structure
+✔ receipt/synthetic/reject-wrong-Cp-recipient.json (236.8407ms)
+ℹ reject: Cp: mismatch
+✔ receipt/synthetic/reject-wrong-Cp.json (291.7261ms)
+ℹ reject: Cp: mismatch
+✔ receipt/synthetic/reject-wrong-Cprice.json (269.2522ms)
+ℹ reject: Cprice: mismatch
+✔ receipt/synthetic/reject-wrong-R.json (175.9042ms)
+ℹ reject: reference: R
+✔ receipt/synthetic/reject-wrong-asset.json (179.9127ms)
+ℹ reject: asset: not in table
+✔ receipt/synthetic/reject-wrong-entry.json (334.9989ms)
+ℹ reject: entry: mismatch
+✔ receipt/synthetic/reject-wrong-nullifier.json (372.795ms)
+ℹ reject: nullifier: mismatch
+✔ fixtures/receipts/accept-amount-38-digits-18dec.json (600.4899ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset0-t0.json (678.8508ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset0-t2.json (538.5829ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset0-t4.json (481.6076ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset1-t0.json (556.5528ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset1-t2.json (542.8025ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset1-t4.json (491.8648ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset2-t0.json (558.9496ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset2-t2.json (563.554ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset2-t4.json (646.3864ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset3-t0.json (536.8708ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset3-t2.json (491.6019ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset3-t4.json (513.9342ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset4-t0.json (558.3598ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset4-t2.json (802.4342ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-asset4-t4.json (755.6477ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-6dec-t0.json (661.4735ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-6dec-t1.json (558.31ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-6dec-t2.json (537.1066ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-6dec-t3.json (502.384ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-6dec-t4.json (537.1444ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-t0.json (564.8159ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-t1.json (452.3963ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-t2.json (515.724ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-t3.json (530.2869ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-exact-threshold-t4.json (480.1677ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-hash-destination_tx_hash.json (588.5855ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-hash-intent_hash.json (523.8285ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-hash-receipt_hash.json (492.11ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-hash-settlement_tx_hash.json (550.7186ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-hash-transfer_intent_hash.json (508.2264ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-hash-tx_hash.json (560.4042ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-max-length.json (558.9631ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-max-opening.json (546.7785ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-min-length.json (470.2874ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-named-recipient.json (542.8729ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/accept-two-hashes.json (502.1355ms)
+ℹ accept sdk=accept
+✔ fixtures/receipts/reject-amount-39-digits.json (189.4663ms)
+ℹ reject: amount: length sdk=accept
+✔ fixtures/receipts/reject-amount-leading-zero.json (194.9738ms)
+ℹ reject: amount: first digit sdk=accept
+✔ fixtures/receipts/reject-amount-non-digit.json (148.2368ms)
+ℹ reject: amount: digit sdk=accept
+✔ fixtures/receipts/reject-asset-not-in-table.json (213.1163ms)
+ℹ reject: asset: not in table sdk=reject
+✔ fixtures/receipts/reject-below-tier-18dec.json (245.3735ms)
+ℹ reject: tier: amount below tier sdk=accept
+✔ fixtures/receipts/reject-below-tier-by-one-unit.json (300.6081ms)
+ℹ reject: tier: amount below tier sdk=accept
+✔ fixtures/receipts/reject-confidential-false.json (189.4797ms)
+ℹ reject: terms: structure sdk=reject
+✔ fixtures/receipts/reject-confidential-string.json (221.9662ms)
+ℹ reject: terms: structure sdk=reject
+✔ fixtures/receipts/reject-createdAt-escape.json (352.877ms)
+ℹ reject: opening: createdAt byte sdk=accept
+✔ fixtures/receipts/reject-duplicate-key.json (209.7509ms)
+ℹ reject: terms: structure sdk=accept
+✔ fixtures/receipts/reject-empty-value.json (185.7239ms)
+ℹ reject: terms: empty value sdk=reject
+✔ fixtures/receipts/reject-escape-in-value.json (192.0011ms)
+ℹ reject: asset: not in table sdk=accept
+✔ fixtures/receipts/reject-evidence-hash-mismatch.json (319.1575ms)
+ℹ reject: evidence: hash sdk=reject
+✔ fixtures/receipts/reject-extra-key.json (172.3748ms)
+ℹ reject: terms: structure sdk=reject
+✔ fixtures/receipts/reject-leaf-index-beyond-head.json (615.0141ms)
+ℹ envelope rule, outside the circuit (circuit accepts the content) sdk=reject
+✔ fixtures/receipts/reject-leaf-index-off-by-one.json (685.0391ms)
+ℹ envelope rule, outside the circuit (circuit accepts the content) sdk=reject
+✔ fixtures/receipts/reject-no-settlement-hash.json (251.5561ms)
+ℹ reject: settlement: no settlement hash sdk=reject
+✔ fixtures/receipts/reject-non-ascii-recipient.json (296.1461ms)
+ℹ reject: terms: value byte sdk=accept
+✔ fixtures/receipts/reject-noncanonical-salt-base64.json (321.8689ms)
+ℹ reject: salt: not canonical sdk=reject
+✔ fixtures/receipts/reject-opening-extra-field.json (319.9638ms)
+ℹ reject: opening: structure sdk=reject
+✔ fixtures/receipts/reject-opening-wrong-prefix.json (332.0772ms)
+ℹ reject: opening: structure sdk=reject
+✔ fixtures/receipts/reject-reference-prefix.json (194.2467ms)
+ℹ reject: terms: structure sdk=reject
+✔ fixtures/receipts/reject-reference-uppercase.json (265.7445ms)
+ℹ reject: reference: R sdk=reject
+✔ fixtures/receipts/reject-resourceId-65-chars.json (308.8068ms)
+ℹ reject: opening: resourceId length sdk=accept
+✔ fixtures/receipts/reject-resourceId-empty.json (305.8846ms)
+ℹ reject: opening: resourceId length sdk=reject
+✔ fixtures/receipts/reject-type-withdraw.json (206.8684ms)
+ℹ reject: terms: structure sdk=reject
+✔ fixtures/receipts/reject-unsorted-keys.json (176.1913ms)
+ℹ reject: terms: structure sdk=accept
+✔ fixtures/receipts/reject-version-2.json (687.9716ms)
+ℹ envelope rule, outside the circuit (circuit accepts the content) sdk=reject
+✔ fixtures/receipts/reject-whitespace-in-terms.json (316.0241ms)
+ℹ reject: terms: structure sdk=accept
+✔ fixtures/receipts/reject-wrong-Cp.json (292.8734ms)
+ℹ reject: Cp: mismatch sdk=accept
+✔ fixtures/receipts/reject-wrong-Cprice.json (341.9422ms)
+ℹ reject: Cprice: mismatch sdk=accept
+✔ fixtures/receipts/reject-wrong-R.json (250.6821ms)
+ℹ reject: reference: R sdk=reject
+✔ fixtures/receipts/reject-wrong-action.json (278.2229ms)
+ℹ reject: opening: structure sdk=reject
+✔ fixtures/receipts/reject-wrong-entry.json (279.39ms)
+ℹ reject: entry: mismatch sdk=accept
+✔ fixtures/receipts/reject-wrong-nullifier.json (290.2708ms)
+ℹ reject: nullifier: mismatch sdk=accept
+✔ fixtures/receipts/reject-wrong-origin.json (483.6791ms)
+ℹ envelope rule, outside the circuit (circuit accepts the content) sdk=reject
+✔ hint tampering on accept-max-length: 28 variants all fail (6455.4849ms)
+ℹ 28 tampered hint sets rejected
+✔ hint tampering on accept-base-usdc-three-hashes: 22 variants all fail (5668.9984ms)
+ℹ 22 tampered hint sets rejected
+✔ hint tampering on accept-minimal-lengths: 18 variants all fail (4520.0346ms)
+ℹ 18 tampered hint sets rejected
+✖ quote inside a value, hints covering it: rejected by the quote count (681.0924ms)
+✖ extra pair smuggled inside a settlement-hash value: rejected by the quote count (592.1809ms)
+ℹ tests 115
+ℹ suites 0
+ℹ pass 113
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 61246.4899
+
+✖ failing tests:
+
+test at test\circuit.test.mjs:133:1
+✖ quote inside a value, hints covering it: rejected by the quote count (681.0924ms)
+  AssertionError [ERR_ASSERTION]: Missing expected rejection.
+      at async TestContext.<anonymous> (<repo>/packages/prover/test/circuit.test.mjs:142:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: /terms: quote inside a value/,
+    operator: 'rejects',
+    diff: 'simple'
+  }
+
+test at test\circuit.test.mjs:148:1
+✖ extra pair smuggled inside a settlement-hash value: rejected by the quote count (592.1809ms)
+  AssertionError [ERR_ASSERTION]: Missing expected rejection.
+      at async TestContext.<anonymous> (<repo>/packages/prover/test/circuit.test.mjs:156:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: /terms: quote inside a value/,
+    operator: 'rejects',
+    diff: 'simple'
+  }

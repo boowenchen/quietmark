@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "51",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:03:26.249Z\",\"evidenceHash\":\"150d56f5b2f7b26181a89ecaf085a4a0d2c3840de0ca3cb652f41aae4d1fbecc\",\"resourceId\":\"op_JPf3Njsuf_-DIfiZRlLF0nzu2wa8tIUhggMnM1lLngk\",\"salt\":\"1Ck9koCTwMbZk3QRofiwgcgkYEsOLkdjOnQHVA92G14=\"}",
+    "terms": "{\"amount\":\"999999999999999999\",\"asset\":\"nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near\",\"confidential\":true,\"receipt_hash\":\"82AZodWXzSBZ5z28q63bHLUo3XKczDudrTqb6jf2XuRj\",\"recipient\":\"5cfe89255a7d845205d423ea3ebb60fa9bf20a9473a25de31691b8345be57411\",\"reference\":\"sha256:0ba2e641d2d9b9c7d40c4818d516ab71b8f98ad8bca12a182b6b72242e611eab\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "5cfe89255a7d845205d423ea3ebb60fa9bf20a9473a25de31691b8345be57411",
+    "salt": "77536d5e89e9f9a0a1ea8cf5f33d8d661fc1c46c98ee8894f0c9a22add629a8f",
+    "priceSalt": "c65a7b649ab58a596d816683d00bd6e43f179c7806b8b9b325324fb40df171a7",
+    "asset": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+    "amount": "999999999999999999"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "1260",
+    "b": "20010",
+    "jobId": "cd794c2ef63f8b2555d43d9ac6c2e0b00ab42c5f1fb4de0a17729cc2de3c27aa",
+    "tier": 1
+  },
+  "public": {
+    "entry": "465e8700fcf44266babbef596bfcebd6511c1a5424deb3304b7a8f876da28016",
+    "R": "0ba2e641d2d9b9c7d40c4818d516ab71b8f98ad8bca12a182b6b72242e611eab",
+    "Cp": "f1ee809b3ee1f01c20efab854976310b2cbb261eab15edea9cf5308810fd0d7a",
+    "Cprice": "cc5a3b04141b23c3dfe0ede66a552902a553f7229177608968cb5829121dcad5",
+    "nullifier": "2fdec115f923aa8f57b5db8dd44fa422bdf50ef9b75de0a84f32fea990080222",
+    "minUnits": "1000000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.6: threshold scaled by 10^12 for 18 decimals; one atomic unit short",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

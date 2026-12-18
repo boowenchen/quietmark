@@ -1,0 +1,35 @@
+forge Version: 1.8.6
+| Contract        | Runtime Size (B) | Initcode Size (B) | Runtime Margin (B) | Initcode Margin (B) |
+| HonkVerifier    | 18,512           | 18,840            | 6,064              | 30,312              |
+| RelationsLib    | 8,254            | 8,306             | 16,322             | 40,846              |
+| ZKTranscriptLib | 6,089            | 6,141             | 18,487             | 43,011              |
+Compiling 1 files with Solc 0.8.32
+Solc 0.8.32 finished in 2.21s
+Compiler run successful!
+Ran 9 tests for test/verifier/HonkVerifier.t.sol:HonkVerifierTest
+[PASS] test_PackMatchesProverLayout() (gas: 4497)
+[PASS] test_RejectsEachTamperedPublicInput() (gas: 5354797)
+[PASS] test_RejectsNonZkProof() (gas: 19504)
+[PASS] test_RejectsOtherTiers() (gas: 1960686)
+[PASS] test_RejectsTamperedProof() (gas: 1056720448)
+[PASS] test_RejectsTruncatedProof() (gas: 1785150)
+[PASS] test_RejectsUnreducedLimb() (gas: 490230)
+[PASS] test_RejectsWrongInputCount() (gas: 441625)
+[PASS] test_VerifiesRealProof() (gas: 2599299)
+Logs:
+  verify gas (in-test, excluding calldata and tx base) 2589684
+  proof bytes 9536
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 128.35ms (319.71ms CPU time)
+| src/verifier/HonkVerifier.sol:HonkVerifier Contract |                 |          |        |            |         |
++==================================================================================================================+
+| Deployment Cost                                     | Deployment Size |          |        |            |         |
+|-----------------------------------------------------+-----------------+----------+--------+------------+---------|
+|                                                   0 |           18840 |          |        |            |         |
+|-----------------------------------------------------+-----------------+----------+--------+------------+---------|
+|                                                     |                 |          |        |            |         |
+|-----------------------------------------------------+-----------------+----------+--------+------------+---------|
+| Function Name                                       | Min             | Avg      | Median | Max        | # Calls |
+|-----------------------------------------------------+-----------------+----------+--------+------------+---------|
+| verify                                              |            2676 | 39529502 | 478170 | 1054601204 |      27 |
+╰-----------------------------------------------------+-----------------+----------+--------+------------+---------╯
+Ran 1 test suite in 160.86ms (128.35ms CPU time): 9 tests passed, 0 failed, 0 skipped (9 total tests)

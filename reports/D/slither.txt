@@ -1,0 +1,39 @@
+'forge config --json' running
+'solc-0.8.30 --version' running
+'solc-0.8.30 forge-std/=lib/forge-std/src/ @openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/ @solidity/=src/lib/scl/src/ erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/ halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/ openzeppelin-contracts/=lib/openzeppelin-contracts/ src/QuietmarkRatings.sol --combined-json abi,ast,bin,bin-runtime,srcmap,srcmap-runtime,userdoc,devdoc,hashes --optimize --optimize-runs 200 --evm-version prague --allow-paths .,./src' running
+slither : INFO:Detectors:
+At line:3 char:1
++ slither src/QuietmarkRatings.sol --compile-force-framework solc --sol ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO:Detectors::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Detector: unused-return
+QuietmarkRatings._checkRevocationCutoff(uint64,uint256,uint256) (src/QuietmarkRatings.sol#369-383) ignores return value
+ by (None,None,None,latestAcceptedAt) = logClient.latestHead() (src/QuietmarkRatings.sol#371)
+QuietmarkRatings._checkRevocationCutoff(uint64,uint256,uint256) (src/QuietmarkRatings.sol#369-383) ignores return value
+ by (cutoffSize,None,cutoffAcceptedAt) = logClient.head(cutoffHeadIndex) (src/QuietmarkRatings.sol#376)
+QuietmarkRatings._checkRevocationCutoff(uint64,uint256,uint256) (src/QuietmarkRatings.sol#369-383) ignores return value
+ by (None,None,prevAcceptedAt) = logClient.head(cutoffHeadIndex - 1) (src/QuietmarkRatings.sol#379)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#unused-return
+INFO:Detectors:
+Detector: reentrancy-benign
+Reentrancy in QuietmarkRatings._mirrorRating(uint256,uint256,uint8,uint8,bytes32) (src/QuietmarkRatings.sol#329-353):
+	External calls:
+	- reputation.giveFeedback{gas: mirrorBudget}(b,int128(uint128(rating)),0,quietmark-paid,tierTag(tier),,,bytes32(0)) (s
+rc/QuietmarkRatings.sol#336-349)
+	State variables written after the call(s):
+	- _ratings[ratingId].mirrored = true (src/QuietmarkRatings.sol#346)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#reentrancy-vulnerabilities-3
+INFO:Detectors:
+Detector: timestamp
+QuietmarkRatings._verifyRatingSignature(IQuietmarkRatings.Submission,bytes32,bytes) (src/QuietmarkRatings.sol#285-294) 
+uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp > s.deadline (src/QuietmarkRatings.sol#286)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Detectors:
+Detector: naming-convention
+Function IWitnessedLogClient.WITNESS_KEY() (src/IWitnessedLogClient.sol#19) is not in mixedCase
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions
+INFO:Slither:src/QuietmarkRatings.sol analyzed (10 contracts with 102 detectors), 6 result(s) found

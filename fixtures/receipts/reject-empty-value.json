@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "40",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:02:41.939Z\",\"evidenceHash\":\"457827e0ce7bb7c406f6270f59c0b10ac54680f69e324c510b72be9c184e2893\",\"resourceId\":\"op_xlo-DMvTrhj-KEgwKBn6XKqvIRR3IvOI5DBy7a2_3lg\",\"salt\":\"yOFVPR8yc05wsN4K46MfPdPniGv282LwgVNhNMSBsDw=\"}",
+    "terms": "{\"amount\":\"40433\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"intent_hash\":\"6jwWbMjGJVAX2sbjyDpDS4kVksBsPzoHrKA28fDUpJnB\",\"recipient\":\"152747c4d8b03c2e7bb85a0d98e33c29a12940f5d3c1662ba3986d622d0e99a7\",\"reference\":\"sha256:740226a1de4f65e8da82df7d0b459339c3bfaaefcb5668ebaf14804850ae1ef1\",\"tx_hash\":\"\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "152747c4d8b03c2e7bb85a0d98e33c29a12940f5d3c1662ba3986d622d0e99a7",
+    "salt": "d9b6346955b9065913fc9e0e5ff867374b9245e4c22039da9cc04bed4209d12a",
+    "priceSalt": "7a0892c4fb2362568567f109b5bd0911578835b4de7f12c24e6da5745f141e4a",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "40433"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "2734",
+    "b": "21188",
+    "jobId": "9b7ee0b001182b5f715a46013f7987ee3a0d3df1ab0b3c49eb27d1afc36aaf2e",
+    "tier": 0
+  },
+  "public": {
+    "entry": "3220df13c5a4a7da3879136648c3abfeccf4c078b5fa8d90a4547dffaf3a344f",
+    "R": "740226a1de4f65e8da82df7d0b459339c3bfaaefcb5668ebaf14804850ae1ef1",
+    "Cp": "d4fcfb1b7c896420926c25ed197fb6abe6aa514a1ac7f785646ec865fc8b35c2",
+    "Cprice": "b434a7edfdf213f849a2ebe57ebff436837cec553c813cdd15af428b41219fd3",
+    "nullifier": "d2a8b552604d421ac0c52e28aef74ed25291c3386114a645767c64814a6a9281",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.4: string values non-empty; `tx_hash` is empty",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: the transfer's tx_hash is not allowed",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

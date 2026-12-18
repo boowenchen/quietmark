@@ -1,0 +1,16 @@
+{
+  "name": "@quietmark/circuit-tools",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compiler and native prover for the receipt circuit on any OS (nargo has no Windows build).",
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "@noir-lang/noir_wasm": "1.0.0"
+  },
+  "optionalDependencies": {
+    "@aztec-foundation/bb-darwin-arm64": "6.0.0",
+    "@aztec-foundation/bb-linux-x64": "6.0.0",
+    "@aztec-foundation/bb-win32-x64": "6.0.0"
+  }
+}

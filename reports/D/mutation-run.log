@@ -1,0 +1,918 @@
+
+================ M1: Nullifier single-use check removed (exit=1) ================
+Compiling 54 files with Solc 0.8.30
+Solc 0.8.30 finished in 12.37s
+Compiler run successful!
+
+Ran 1 test for test/ratings/QuietmarkRatingsFork.t.sol:QuietmarkRatingsForkTest
+[SKIP: skipped] setUp() (gas: 0)
+Suite result: ok. 0 passed; 0 failed; 1 skipped; finished in 1.14ms (0.00ns CPU time)
+
+Ran 23 tests for test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[PASS] test_assetAndTierTables() (gas: 71930)
+[PASS] test_boundsAndMalleabilityAndKeyManagement() (gas: 16956676)
+[PASS] test_eip712AndReferenceMatchCrossLanguageVectors() (gas: 398661)
+[PASS] test_equivocationFreezes() (gas: 25936771)
+[PASS] test_jobSingleUse() (gas: 29249021)
+[PASS] test_mirrorOutOfGasKeepsRating() (gas: 43038596)
+[PASS] test_noAmountOnChain() (gas: 30742212)
+[PASS] test_noInvoiceRejected() (gas: 14134507)
+[PASS] test_notEarliestHeadRejected() (gas: 31723845)
+[FAIL: Error != expected error: custom error 0x9fc3a218 != NullifierUsed()] test_nullifierSingleUse() (gas: 15581240)
+[PASS] test_operatorApprovalOnlyBlocksMirror() (gas: 15155677)
+[PASS] test_priceMismatchRejected() (gas: 14134425)
+[PASS] test_revocationDoesNotVoidPaidInvoices() (gas: 31934329)
+[PASS] test_revokedKeyAfterCutoffRejected() (gas: 30889597)
+[PASS] test_revokedKeyAtCutoffRejected() (gas: 30889760)
+[PASS] test_revokedKeyBeforeCutoffAccepted() (gas: 31959593)
+[PASS] test_revokedKeyBeforeGraceHeadArrivesAccepted() (gas: 15207752)
+[PASS] test_sameOwnerRejected() (gas: 14175051)
+[PASS] test_selfRatingRejected() (gas: 28908663)
+[FAIL: Error != expected error: JobUsed() != NullifierUsed()] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 18048851)
+[PASS] test_wocRealProofsEndToEnd() (gas: 10715708)
+[PASS] test_wrongPayeeRejected() (gas: 14213941)
+[PASS] test_zeroWalletAfterTransfer() (gas: 17271076)
+Suite result: FAILED. 21 passed; 2 failed; 0 skipped; finished in 351.87ms (2.23s CPU time)
+
+Ran 1 test for test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[PASS]
+QuietmarkRatingsInvariantTest invariants:
+[PASS] invariant_mirrorFailureNeverRevertsStoredRating
+[PASS] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-------------------------+------------------+-------+---------+----------╮
+| Contract                | Selector         | Calls | Reverts | Discards |
++=========================================================================+
+| QuietmarkRatingsHandler | freezeLogClient  | 552   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitBadChecks  | 493   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitValid      | 510   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | toggleMirrorMode | 493   | 0       | 0        |
+╰-------------------------+------------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 3.58s (3.52s CPU time)
+
+Ran 3 test suites in 3.60s (3.94s CPU time): 22 tests passed, 2 failed, 1 skipped (25 total tests)
+
+Failing tests:
+Encountered 2 failing tests in test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[FAIL: Error != expected error: custom error 0x9fc3a218 != NullifierUsed()] test_nullifierSingleUse() (gas: 15581240)
+[FAIL: Error != expected error: JobUsed() != NullifierUsed()] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 18048851)
+
+Encountered a total of 2 failing tests, 22 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 2 failed tests
+Tip: Run `forge test --debug --match-test <TEST_NAME>` to inspect one failing test in the debugger
+
+
+================ M2: Job single-use check removed (exit=null) ================
+Compiling 2 files with Solc 0.8.30
+Solc 0.8.30 finished in 5.26s
+Compiler run successful!
+
+Ran 1 test for test/ratings/QuietmarkRatingsFork.t.sol:QuietmarkRatingsForkTest
+[SKIP: skipped] setUp() (gas: 0)
+Suite result: ok. 0 passed; 0 failed; 1 skipped; finished in 1.19ms (0.00ns CPU time)
+
+Ran 23 tests for test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[PASS] test_assetAndTierTables() (gas: 71930)
+[PASS] test_boundsAndMalleabilityAndKeyManagement() (gas: 16956526)
+[PASS] test_eip712AndReferenceMatchCrossLanguageVectors() (gas: 398661)
+[PASS] test_equivocationFreezes() (gas: 25936771)
+[FAIL: next call did not revert as expected] test_jobSingleUse() (gas: 30166581)
+[PASS] test_mirrorOutOfGasKeepsRating() (gas: 43038521)
+[PASS] test_noAmountOnChain() (gas: 30742137)
+[PASS] test_noInvoiceRejected() (gas: 14134507)
+[PASS] test_notEarliestHeadRejected() (gas: 31723845)
+[PASS] test_nullifierSingleUse() (gas: 15578495)
+[PASS] test_operatorApprovalOnlyBlocksMirror() (gas: 15155602)
+[PASS] test_priceMismatchRejected() (gas: 14134425)
+[PASS] test_revocationDoesNotVoidPaidInvoices() (gas: 31934254)
+[PASS] test_revokedKeyAfterCutoffRejected() (gas: 30889597)
+[PASS] test_revokedKeyAtCutoffRejected() (gas: 30889760)
+[PASS] test_revokedKeyBeforeCutoffAccepted() (gas: 31959518)
+[PASS] test_revokedKeyBeforeGraceHeadArrivesAccepted() (gas: 15207677)
+[PASS] test_sameOwnerRejected() (gas: 14175051)
+[PASS] test_selfRatingRejected() (gas: 28908588)
+[PASS] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 18048816)
+[PASS] test_wocRealProofsEndToEnd() (gas: 10715258)
+[PASS] test_wrongPayeeRejected() (gas: 14213941)
+[PASS] test_zeroWalletAfterTransfer() (gas: 17270851)
+Suite result: FAILED. 22 passed; 1 failed; 0 skipped; finished in 514.98ms (3.29s CPU time)
+
+{"timestamp":1797593539,"event":"failure","invariant":"invariant_noRatingWithoutEveryCheck","target":"test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest","reason":"invalid submission stored a rating: 1 != 0"}
+{"timestamp":1797593539,"event":"failure","invariant":"invariant_nullifierAndJobSingleUse","target":"test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest","reason":"duplicate (b, jobId) stored"}
+
+================ M3: Self-rating (a == b) check removed (exit=1) ================
+Compiling 2 files with Solc 0.8.30
+Solc 0.8.30 finished in 6.04s
+Compiler run successful!
+
+Ran 1 test for test/ratings/QuietmarkRatingsFork.t.sol:QuietmarkRatingsForkTest
+[SKIP: skipped] setUp() (gas: 0)
+Suite result: ok. 0 passed; 0 failed; 1 skipped; finished in 1.03ms (0.00ns CPU time)
+
+Ran 23 tests for test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[PASS] test_assetAndTierTables() (gas: 71930)
+[PASS] test_boundsAndMalleabilityAndKeyManagement() (gas: 16957012)
+[PASS] test_eip712AndReferenceMatchCrossLanguageVectors() (gas: 398661)
+[PASS] test_equivocationFreezes() (gas: 25936771)
+[PASS] test_jobSingleUse() (gas: 29249189)
+[PASS] test_mirrorOutOfGasKeepsRating() (gas: 43038764)
+[PASS] test_noAmountOnChain() (gas: 30742380)
+[PASS] test_noInvoiceRejected() (gas: 14134507)
+[PASS] test_notEarliestHeadRejected() (gas: 31723845)
+[PASS] test_nullifierSingleUse() (gas: 15578738)
+[PASS] test_operatorApprovalOnlyBlocksMirror() (gas: 15155845)
+[PASS] test_priceMismatchRejected() (gas: 14134425)
+[PASS] test_revocationDoesNotVoidPaidInvoices() (gas: 31934497)
+[PASS] test_revokedKeyAfterCutoffRejected() (gas: 30889597)
+[PASS] test_revokedKeyAtCutoffRejected() (gas: 30889760)
+[PASS] test_revokedKeyBeforeCutoffAccepted() (gas: 31959761)
+[PASS] test_revokedKeyBeforeGraceHeadArrivesAccepted() (gas: 15207920)
+[PASS] test_sameOwnerRejected() (gas: 14175051)
+[FAIL: Error != expected error: SameOwner() != SelfRating()] test_selfRatingRejected() (gas: 14134342)
+[PASS] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 18049545)
+[PASS] test_wocRealProofsEndToEnd() (gas: 10716716)
+[PASS] test_wrongPayeeRejected() (gas: 14213941)
+[PASS] test_zeroWalletAfterTransfer() (gas: 17271580)
+Suite result: FAILED. 22 passed; 1 failed; 0 skipped; finished in 331.91ms (2.10s CPU time)
+
+Ran 1 test for test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[PASS]
+QuietmarkRatingsInvariantTest invariants:
+[PASS] invariant_mirrorFailureNeverRevertsStoredRating
+[PASS] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-------------------------+------------------+-------+---------+----------╮
+| Contract                | Selector         | Calls | Reverts | Discards |
++=========================================================================+
+| QuietmarkRatingsHandler | freezeLogClient  | 552   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitBadChecks  | 493   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitValid      | 510   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | toggleMirrorMode | 493   | 0       | 0        |
+╰-------------------------+------------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 3.62s (3.54s CPU time)
+
+Ran 3 test suites in 3.62s (3.95s CPU time): 23 tests passed, 1 failed, 1 skipped (25 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[FAIL: Error != expected error: SameOwner() != SelfRating()] test_selfRatingRejected() (gas: 14134342)
+
+Encountered a total of 1 failing tests, 23 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 1 failed test
+Tip: Run `forge test --debug --match-test <TEST_NAME>` to inspect one failing test in the debugger
+
+
+================ M4: Same-owner check removed (exit=1) ================
+Compiling 2 files with Solc 0.8.30
+Solc 0.8.30 finished in 6.07s
+Compiler run successful!
+
+Ran 1 test for test/ratings/QuietmarkRatingsFork.t.sol:QuietmarkRatingsForkTest
+[SKIP: skipped] setUp() (gas: 0)
+Suite result: ok. 0 passed; 0 failed; 1 skipped; finished in 1.50ms (0.00ns CPU time)
+
+Ran 23 tests for test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[PASS] test_assetAndTierTables() (gas: 71930)
+[PASS] test_boundsAndMalleabilityAndKeyManagement() (gas: 16940226)
+[PASS] test_eip712AndReferenceMatchCrossLanguageVectors() (gas: 398661)
+[PASS] test_equivocationFreezes() (gas: 25936771)
+[PASS] test_jobSingleUse() (gas: 29247296)
+[PASS] test_mirrorOutOfGasKeepsRating() (gas: 43036871)
+[PASS] test_noAmountOnChain() (gas: 30740487)
+[PASS] test_noInvoiceRejected() (gas: 14134507)
+[PASS] test_notEarliestHeadRejected() (gas: 31723845)
+[PASS] test_nullifierSingleUse() (gas: 15576845)
+[PASS] test_operatorApprovalOnlyBlocksMirror() (gas: 15153952)
+[PASS] test_priceMismatchRejected() (gas: 14134425)
+[PASS] test_revocationDoesNotVoidPaidInvoices() (gas: 31932604)
+[PASS] test_revokedKeyAfterCutoffRejected() (gas: 30889597)
+[PASS] test_revokedKeyAtCutoffRejected() (gas: 30889760)
+[PASS] test_revokedKeyBeforeCutoffAccepted() (gas: 31957868)
+[PASS] test_revokedKeyBeforeGraceHeadArrivesAccepted() (gas: 15206027)
+[FAIL: Error != expected error: RatingSignerAuthorizedForPayee() != SameOwner()] test_sameOwnerRejected() (gas: 14783081)
+[PASS] test_selfRatingRejected() (gas: 28906938)
+[PASS] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 18039866)
+[PASS] test_wocRealProofsEndToEnd() (gas: 10705358)
+[PASS] test_wrongPayeeRejected() (gas: 14213941)
+[PASS] test_zeroWalletAfterTransfer() (gas: 17257401)
+Suite result: FAILED. 22 passed; 1 failed; 0 skipped; finished in 477.59ms (2.97s CPU time)
+
+Ran 1 test for test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[PASS]
+QuietmarkRatingsInvariantTest invariants:
+[PASS] invariant_mirrorFailureNeverRevertsStoredRating
+[PASS] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-------------------------+------------------+-------+---------+----------╮
+| Contract                | Selector         | Calls | Reverts | Discards |
++=========================================================================+
+| QuietmarkRatingsHandler | freezeLogClient  | 552   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitBadChecks  | 493   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitValid      | 510   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | toggleMirrorMode | 493   | 0       | 0        |
+╰-------------------------+------------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 3.85s (3.75s CPU time)
+
+Ran 3 test suites in 3.89s (4.33s CPU time): 23 tests passed, 1 failed, 1 skipped (25 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[FAIL: Error != expected error: RatingSignerAuthorizedForPayee() != SameOwner()] test_sameOwnerRejected() (gas: 14783081)
+
+Encountered a total of 1 failing tests, 23 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 1 failed test
+Tip: Run `forge test --debug --match-test <TEST_NAME>` to inspect one failing test in the debugger
+
+
+================ M5: C1 frozen() check removed (exit=1) ================
+Compiling 2 files with Solc 0.8.30
+Solc 0.8.30 finished in 6.39s
+Compiler run successful!
+
+Ran 1 test for test/ratings/QuietmarkRatingsFork.t.sol:QuietmarkRatingsForkTest
+[SKIP: skipped] setUp() (gas: 0)
+Suite result: ok. 0 passed; 0 failed; 1 skipped; finished in 960.70µs (0.00ns CPU time)
+
+Ran 23 tests for test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[PASS] test_assetAndTierTables() (gas: 71930)
+[PASS] test_boundsAndMalleabilityAndKeyManagement() (gas: 16951688)
+[PASS] test_eip712AndReferenceMatchCrossLanguageVectors() (gas: 398661)
+[FAIL: next call did not revert as expected] test_equivocationFreezes() (gas: 26948810)
+[PASS] test_jobSingleUse() (gas: 29246527)
+[PASS] test_mirrorOutOfGasKeepsRating() (gas: 43036102)
+[PASS] test_noAmountOnChain() (gas: 30739718)
+[PASS] test_noInvoiceRejected() (gas: 14134507)
+[PASS] test_notEarliestHeadRejected() (gas: 31723845)
+[PASS] test_nullifierSingleUse() (gas: 15576076)
+[PASS] test_operatorApprovalOnlyBlocksMirror() (gas: 15153183)
+[PASS] test_priceMismatchRejected() (gas: 14134425)
+[PASS] test_revocationDoesNotVoidPaidInvoices() (gas: 31931835)
+[PASS] test_revokedKeyAfterCutoffRejected() (gas: 30889597)
+[PASS] test_revokedKeyAtCutoffRejected() (gas: 30889760)
+[PASS] test_revokedKeyBeforeCutoffAccepted() (gas: 31957099)
+[PASS] test_revokedKeyBeforeGraceHeadArrivesAccepted() (gas: 15205258)
+[PASS] test_sameOwnerRejected() (gas: 14175051)
+[PASS] test_selfRatingRejected() (gas: 28906169)
+[PASS] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 18041559)
+[PASS] test_wocRealProofsEndToEnd() (gas: 10700744)
+[PASS] test_wrongPayeeRejected() (gas: 14213941)
+[PASS] test_zeroWalletAfterTransfer() (gas: 17263594)
+Suite result: FAILED. 22 passed; 1 failed; 0 skipped; finished in 579.69ms (3.07s CPU time)
+
+Ran 1 test for test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[FAIL: invalid submission stored a rating: 1 != 0] invariant_noRatingWithoutEveryCheck
+	[Sequence] (original: 19, shrunk: 2)
+		sender=0x3d6eC61EB5Ad71023f3cc1f47A5458CF29007A03 addr=[test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsHandler]0x2a07706473244BC757E10F2a9E86fB532828afe3 calldata=freezeLogClient() args=[]
+		sender=0x8004B663056A597Dffe9eCcC1965A193B7388713 addr=[test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsHandler]0x2a07706473244BC757E10F2a9E86fB532828afe3 calldata=submitValid(uint8,uint8) args=[8, 128]
+
+QuietmarkRatingsInvariantTest invariants: 1/3 invariants broken
+[PASS] invariant_mirrorFailureNeverRevertsStoredRating
+[FAIL: invalid submission stored a rating: 1 != 0] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-------------------------+------------------+-------+---------+----------╮
+| Contract                | Selector         | Calls | Reverts | Discards |
++=========================================================================+
+| QuietmarkRatingsHandler | freezeLogClient  | 552   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitBadChecks  | 493   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitValid      | 510   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | toggleMirrorMode | 493   | 0       | 0        |
+╰-------------------------+------------------+-------+---------+----------╯
+
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 75.01s (74.93s CPU time)
+
+Ran 3 test suites in 75.02s (75.59s CPU time): 22 tests passed, 2 failed, 1 skipped (25 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[FAIL: invalid submission stored a rating: 1 != 0] invariant_noRatingWithoutEveryCheck
+	[Sequence] (original: 19, shrunk: 2)
+		sender=0x3d6eC61EB5Ad71023f3cc1f47A5458CF29007A03 addr=[test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsHandler]0x2a07706473244BC757E10F2a9E86fB532828afe3 calldata=freezeLogClient() args=[]
+		sender=0x8004B663056A597Dffe9eCcC1965A193B7388713 addr=[test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsHandler]0x2a07706473244BC757E10F2a9E86fB532828afe3 calldata=submitValid(uint8,uint8) args=[8, 128]
+
+QuietmarkRatingsInvariantTest invariants: 1/3 invariants broken
+[PASS] invariant_mirrorFailureNeverRevertsStoredRating
+[FAIL: invalid submission stored a rating: 1 != 0] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+Encountered 1 failing test in test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[FAIL: next call did not revert as expected] test_equivocationFreezes() (gas: 26948810)
+
+Encountered a total of 2 failing tests, 22 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 2 failed tests
+
+Fuzz seed: 0x5157 (use `--fuzz-seed` to reproduce)
+
+{"timestamp":1797593684,"event":"failure","invariant":"invariant_noRatingWithoutEveryCheck","target":"test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest","reason":"invalid submission stored a rating: 1 != 0"}
+
+================ M6: C1 verifyInclusion check removed (exit=0) ================
+Compiling 2 files with Solc 0.8.30
+Solc 0.8.30 finished in 6.36s
+Compiler run successful!
+
+Ran 1 test for test/ratings/QuietmarkRatingsFork.t.sol:QuietmarkRatingsForkTest
+[SKIP: skipped] setUp() (gas: 0)
+Suite result: ok. 0 passed; 0 failed; 1 skipped; finished in 814.80µs (0.00ns CPU time)
+
+Ran 23 tests for test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[PASS] test_assetAndTierTables() (gas: 71930)
+[PASS] test_boundsAndMalleabilityAndKeyManagement() (gas: 16935178)
+[PASS] test_eip712AndReferenceMatchCrossLanguageVectors() (gas: 398661)
+[PASS] test_equivocationFreezes() (gas: 25936771)
+[PASS] test_jobSingleUse() (gas: 29238272)
+[PASS] test_mirrorOutOfGasKeepsRating() (gas: 43027847)
+[PASS] test_noAmountOnChain() (gas: 30731463)
+[PASS] test_noInvoiceRejected() (gas: 14134507)
+[PASS] test_notEarliestHeadRejected() (gas: 31723845)
+[PASS] test_nullifierSingleUse() (gas: 15567821)
+[PASS] test_operatorApprovalOnlyBlocksMirror() (gas: 15144928)
+[PASS] test_priceMismatchRejected() (gas: 14134425)
+[PASS] test_revocationDoesNotVoidPaidInvoices() (gas: 31929580)
+[PASS] test_revokedKeyAfterCutoffRejected() (gas: 30889597)
+[PASS] test_revokedKeyAtCutoffRejected() (gas: 30889760)
+[PASS] test_revokedKeyBeforeCutoffAccepted() (gas: 31954817)
+[PASS] test_revokedKeyBeforeGraceHeadArrivesAccepted() (gas: 15203003)
+[PASS] test_sameOwnerRejected() (gas: 14175051)
+[PASS] test_selfRatingRejected() (gas: 28897914)
+[PASS] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 18016794)
+[PASS] test_wocRealProofsEndToEnd() (gas: 10635317)
+[PASS] test_wrongPayeeRejected() (gas: 14213941)
+[PASS] test_zeroWalletAfterTransfer() (gas: 17238829)
+Suite result: ok. 23 passed; 0 failed; 0 skipped; finished in 474.33ms (3.39s CPU time)
+
+Ran 1 test for test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[PASS]
+QuietmarkRatingsInvariantTest invariants:
+[PASS] invariant_mirrorFailureNeverRevertsStoredRating
+[PASS] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-------------------------+------------------+-------+---------+----------╮
+| Contract                | Selector         | Calls | Reverts | Discards |
++=========================================================================+
+| QuietmarkRatingsHandler | freezeLogClient  | 552   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitBadChecks  | 493   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitValid      | 510   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | toggleMirrorMode | 493   | 0       | 0        |
+╰-------------------------+------------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 3.78s (3.71s CPU time)
+
+Ran 3 test suites in 3.81s (4.25s CPU time): 24 tests passed, 0 failed, 1 skipped (25 total tests)
+
+
+================ M7: Revoked invoice key cutoff check removed (exit=1) ================
+Compiling 2 files with Solc 0.8.30
+Solc 0.8.30 finished in 6.07s
+Compiler run successful!
+
+Ran 1 test for test/ratings/QuietmarkRatingsFork.t.sol:QuietmarkRatingsForkTest
+[SKIP: skipped] setUp() (gas: 0)
+Suite result: ok. 0 passed; 0 failed; 1 skipped; finished in 1.20ms (0.00ns CPU time)
+
+Ran 23 tests for test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[PASS] test_assetAndTierTables() (gas: 71930)
+[PASS] test_boundsAndMalleabilityAndKeyManagement() (gas: 16957040)
+[PASS] test_eip712AndReferenceMatchCrossLanguageVectors() (gas: 398661)
+[PASS] test_equivocationFreezes() (gas: 25936772)
+[PASS] test_jobSingleUse() (gas: 29249209)
+[PASS] test_mirrorOutOfGasKeepsRating() (gas: 43038785)
+[PASS] test_noAmountOnChain() (gas: 30742399)
+[PASS] test_noInvoiceRejected() (gas: 14134508)
+[FAIL: next call did not revert as expected] test_notEarliestHeadRejected() (gas: 31924307)
+[PASS] test_nullifierSingleUse() (gas: 15578758)
+[PASS] test_operatorApprovalOnlyBlocksMirror() (gas: 15155864)
+[PASS] test_priceMismatchRejected() (gas: 14134426)
+[PASS] test_revocationDoesNotVoidPaidInvoices() (gas: 31920788)
+[FAIL: next call did not revert as expected] test_revokedKeyAfterCutoffRejected() (gas: 31924107)
+[FAIL: next call did not revert as expected] test_revokedKeyAtCutoffRejected() (gas: 31924329)
+[PASS] test_revokedKeyBeforeCutoffAccepted() (gas: 31946052)
+[PASS] test_revokedKeyBeforeGraceHeadArrivesAccepted() (gas: 15206087)
+[PASS] test_sameOwnerRejected() (gas: 14175052)
+[PASS] test_selfRatingRejected() (gas: 28908851)
+[PASS] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 18049600)
+[PASS] test_wocRealProofsEndToEnd() (gas: 10716830)
+[PASS] test_wrongPayeeRejected() (gas: 14213942)
+[PASS] test_zeroWalletAfterTransfer() (gas: 17271635)
+Suite result: FAILED. 20 passed; 3 failed; 0 skipped; finished in 590.25ms (3.24s CPU time)
+
+Ran 1 test for test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[PASS]
+QuietmarkRatingsInvariantTest invariants:
+[PASS] invariant_mirrorFailureNeverRevertsStoredRating
+[PASS] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-------------------------+------------------+-------+---------+----------╮
+| Contract                | Selector         | Calls | Reverts | Discards |
++=========================================================================+
+| QuietmarkRatingsHandler | freezeLogClient  | 552   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitBadChecks  | 493   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitValid      | 510   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | toggleMirrorMode | 493   | 0       | 0        |
+╰-------------------------+------------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 4.23s (4.16s CPU time)
+
+Ran 3 test suites in 4.25s (4.82s CPU time): 21 tests passed, 3 failed, 1 skipped (25 total tests)
+
+Failing tests:
+Encountered 3 failing tests in test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[FAIL: next call did not revert as expected] test_notEarliestHeadRejected() (gas: 31924307)
+[FAIL: next call did not revert as expected] test_revokedKeyAfterCutoffRejected() (gas: 31924107)
+[FAIL: next call did not revert as expected] test_revokedKeyAtCutoffRejected() (gas: 31924329)
+
+Encountered a total of 3 failing tests, 21 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 3 failed tests
+Tip: Run `forge test --debug --match-test <TEST_NAME>` to inspect one failing test in the debugger
+
+
+================ M8: Non-earliest cutoff head check removed (exit=1) ================
+Compiling 2 files with Solc 0.8.30
+Solc 0.8.30 finished in 6.54s
+Compiler run successful with warnings:
+Warning (2072): Unused local variable.
+   --> src/QuietmarkRatings.sol:379:18:
+    |
+379 |             (, , uint64 prevAcceptedAt) = logClient.head(cutoffHeadIndex - 1);
+    |                  ^^^^^^^^^^^^^^^^^^^^^
+
+
+Ran 1 test for test/ratings/QuietmarkRatingsFork.t.sol:QuietmarkRatingsForkTest
+[SKIP: skipped] setUp() (gas: 0)
+Suite result: ok. 0 passed; 0 failed; 1 skipped; finished in 1.77ms (0.00ns CPU time)
+
+Ran 23 tests for test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[PASS] test_assetAndTierTables() (gas: 71930)
+[PASS] test_boundsAndMalleabilityAndKeyManagement() (gas: 16957082)
+[PASS] test_eip712AndReferenceMatchCrossLanguageVectors() (gas: 398661)
+[PASS] test_equivocationFreezes() (gas: 25936771)
+[PASS] test_jobSingleUse() (gas: 29249224)
+[PASS] test_mirrorOutOfGasKeepsRating() (gas: 43038799)
+[PASS] test_noAmountOnChain() (gas: 30742415)
+[PASS] test_noInvoiceRejected() (gas: 14134507)
+[FAIL: next call did not revert as expected] test_notEarliestHeadRejected() (gas: 31938007)
+[PASS] test_nullifierSingleUse() (gas: 15578773)
+[PASS] test_operatorApprovalOnlyBlocksMirror() (gas: 15155880)
+[PASS] test_priceMismatchRejected() (gas: 14134425)
+[PASS] test_revocationDoesNotVoidPaidInvoices() (gas: 31934488)
+[PASS] test_revokedKeyAfterCutoffRejected() (gas: 30889597)
+[PASS] test_revokedKeyAtCutoffRejected() (gas: 30889760)
+[PASS] test_revokedKeyBeforeCutoffAccepted() (gas: 31959752)
+[PASS] test_revokedKeyBeforeGraceHeadArrivesAccepted() (gas: 15207955)
+[PASS] test_sameOwnerRejected() (gas: 14175051)
+[PASS] test_selfRatingRejected() (gas: 28908866)
+[PASS] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 18049650)
+[PASS] test_wocRealProofsEndToEnd() (gas: 10716926)
+[PASS] test_wrongPayeeRejected() (gas: 14213941)
+[PASS] test_zeroWalletAfterTransfer() (gas: 17271685)
+Suite result: FAILED. 22 passed; 1 failed; 0 skipped; finished in 614.35ms (3.05s CPU time)
+
+Ran 1 test for test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[PASS]
+QuietmarkRatingsInvariantTest invariants:
+[PASS] invariant_mirrorFailureNeverRevertsStoredRating
+[PASS] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-------------------------+------------------+-------+---------+----------╮
+| Contract                | Selector         | Calls | Reverts | Discards |
++=========================================================================+
+| QuietmarkRatingsHandler | freezeLogClient  | 552   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitBadChecks  | 493   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitValid      | 510   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | toggleMirrorMode | 493   | 0       | 0        |
+╰-------------------------+------------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 4.79s (4.72s CPU time)
+
+Ran 3 test suites in 4.80s (5.41s CPU time): 23 tests passed, 1 failed, 1 skipped (25 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[FAIL: next call did not revert as expected] test_notEarliestHeadRejected() (gas: 31938007)
+
+Encountered a total of 1 failing tests, 23 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 1 failed test
+Tip: Run `forge test --debug --match-test <TEST_NAME>` to inspect one failing test in the debugger
+
+
+================ M9: ZK proof verification skipped (exit=1) ================
+Compiling 2 files with Solc 0.8.30
+Solc 0.8.30 finished in 6.27s
+Compiler run successful with warnings:
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/QuietmarkRatings.sol:278:57:
+    |
+278 |     function _verifyReceiptProof(Submission calldata s, bytes calldata proof) internal view {
+    |                                                         ^^^^^^^^^^^^^^^^^^^^
+
+
+Ran 1 test for test/ratings/QuietmarkRatingsFork.t.sol:QuietmarkRatingsForkTest
+[SKIP: skipped] setUp() (gas: 0)
+Suite result: ok. 0 passed; 0 failed; 1 skipped; finished in 805.40µs (0.00ns CPU time)
+
+Ran 23 tests for test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[PASS] test_assetAndTierTables() (gas: 71930)
+[PASS] test_boundsAndMalleabilityAndKeyManagement() (gas: 15762251)
+[PASS] test_eip712AndReferenceMatchCrossLanguageVectors() (gas: 398661)
+[PASS] test_equivocationFreezes() (gas: 25936771)
+[PASS] test_jobSingleUse() (gas: 28505826)
+[FAIL: Case B call failed] test_mirrorOutOfGasKeepsRating() (gas: 29118850)
+[PASS] test_noAmountOnChain() (gas: 29999017)
+[PASS] test_noInvoiceRejected() (gas: 14134507)
+[PASS] test_notEarliestHeadRejected() (gas: 31723845)
+[PASS] test_nullifierSingleUse() (gas: 14835375)
+[PASS] test_operatorApprovalOnlyBlocksMirror() (gas: 14412482)
+[FAIL: next call did not revert as expected] test_priceMismatchRejected() (gas: 14405795)
+[PASS] test_revocationDoesNotVoidPaidInvoices() (gas: 31191122)
+[PASS] test_revokedKeyAfterCutoffRejected() (gas: 30889597)
+[PASS] test_revokedKeyAtCutoffRejected() (gas: 30889760)
+[PASS] test_revokedKeyBeforeCutoffAccepted() (gas: 31216386)
+[PASS] test_revokedKeyBeforeGraceHeadArrivesAccepted() (gas: 14464552)
+[PASS] test_sameOwnerRejected() (gas: 14175051)
+[PASS] test_selfRatingRejected() (gas: 28301379)
+[PASS] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 16082908)
+[PASS] test_wocRealProofsEndToEnd() (gas: 6256538)
+[FAIL: next call did not revert as expected] test_wrongPayeeRejected() (gas: 14485329)
+[PASS] test_zeroWalletAfterTransfer() (gas: 15312870)
+Suite result: FAILED. 20 passed; 3 failed; 0 skipped; finished in 447.48ms (2.16s CPU time)
+
+Ran 1 test for test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[FAIL: invalid submission stored a rating: 1 != 0] invariant_noRatingWithoutEveryCheck
+	[Sequence] (original: 6, shrunk: 1)
+		sender=0x2205Bd82708143026FFD9B50Efb435e471097abA addr=[test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsHandler]0x2a07706473244BC757E10F2a9E86fB532828afe3 calldata=submitBadChecks(uint8,uint8) args=[160, 65]
+
+QuietmarkRatingsInvariantTest invariants: 1/3 invariants broken
+[PASS] invariant_mirrorFailureNeverRevertsStoredRating
+[FAIL: invalid submission stored a rating: 1 != 0] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-------------------------+------------------+-------+---------+----------╮
+| Contract                | Selector         | Calls | Reverts | Discards |
++=========================================================================+
+| QuietmarkRatingsHandler | freezeLogClient  | 552   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitBadChecks  | 493   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitValid      | 510   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | toggleMirrorMode | 493   | 0       | 0        |
+╰-------------------------+------------------+-------+---------+----------╯
+
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 2.35s (2.27s CPU time)
+
+Ran 3 test suites in 2.36s (2.80s CPU time): 20 tests passed, 4 failed, 1 skipped (25 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[FAIL: invalid submission stored a rating: 1 != 0] invariant_noRatingWithoutEveryCheck
+	[Sequence] (original: 6, shrunk: 1)
+		sender=0x2205Bd82708143026FFD9B50Efb435e471097abA addr=[test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsHandler]0x2a07706473244BC757E10F2a9E86fB532828afe3 calldata=submitBadChecks(uint8,uint8) args=[160, 65]
+
+QuietmarkRatingsInvariantTest invariants: 1/3 invariants broken
+[PASS] invariant_mirrorFailureNeverRevertsStoredRating
+[FAIL: invalid submission stored a rating: 1 != 0] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+Encountered 3 failing tests in test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[FAIL: Case B call failed] test_mirrorOutOfGasKeepsRating() (gas: 29118850)
+[FAIL: next call did not revert as expected] test_priceMismatchRejected() (gas: 14405795)
+[FAIL: next call did not revert as expected] test_wrongPayeeRejected() (gas: 14485329)
+
+Encountered a total of 4 failing tests, 20 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 4 failed tests
+
+Fuzz seed: 0x5157 (use `--fuzz-seed` to reproduce)
+
+{"timestamp":1797593812,"event":"failure","invariant":"invariant_noRatingWithoutEveryCheck","target":"test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest","reason":"invalid submission stored a rating: 1 != 0"}
+
+================ M10: Rating signer payee-exclusion check removed (exit=1) ================
+Compiling 2 files with Solc 0.8.30
+Solc 0.8.30 finished in 6.50s
+Compiler run successful!
+
+Ran 1 test for test/ratings/QuietmarkRatingsFork.t.sol:QuietmarkRatingsForkTest
+[SKIP: skipped] setUp() (gas: 0)
+Suite result: ok. 0 passed; 0 failed; 1 skipped; finished in 1.04ms (0.00ns CPU time)
+
+Ran 23 tests for test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[PASS] test_assetAndTierTables() (gas: 71930)
+[PASS] test_boundsAndMalleabilityAndKeyManagement() (gas: 16957082)
+[PASS] test_eip712AndReferenceMatchCrossLanguageVectors() (gas: 398661)
+[PASS] test_equivocationFreezes() (gas: 25936771)
+[PASS] test_jobSingleUse() (gas: 29242162)
+[PASS] test_mirrorOutOfGasKeepsRating() (gas: 43029737)
+[PASS] test_noAmountOnChain() (gas: 30735353)
+[PASS] test_noInvoiceRejected() (gas: 14134507)
+[PASS] test_notEarliestHeadRejected() (gas: 31723845)
+[PASS] test_nullifierSingleUse() (gas: 15571711)
+[PASS] test_operatorApprovalOnlyBlocksMirror() (gas: 15148818)
+[PASS] test_priceMismatchRejected() (gas: 14134425)
+[PASS] test_revocationDoesNotVoidPaidInvoices() (gas: 31927470)
+[PASS] test_revokedKeyAfterCutoffRejected() (gas: 30889597)
+[PASS] test_revokedKeyAtCutoffRejected() (gas: 30889760)
+[PASS] test_revokedKeyBeforeCutoffAccepted() (gas: 31952734)
+[PASS] test_revokedKeyBeforeGraceHeadArrivesAccepted() (gas: 15200893)
+[PASS] test_sameOwnerRejected() (gas: 14175051)
+[FAIL: next call did not revert as expected] test_selfRatingRejected() (gas: 29309059)
+[PASS] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 18042588)
+[PASS] test_wocRealProofsEndToEnd() (gas: 10674554)
+[PASS] test_wrongPayeeRejected() (gas: 14213941)
+[PASS] test_zeroWalletAfterTransfer() (gas: 17264623)
+Suite result: FAILED. 22 passed; 1 failed; 0 skipped; finished in 479.17ms (2.78s CPU time)
+
+Ran 1 test for test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[PASS]
+QuietmarkRatingsInvariantTest invariants:
+[PASS] invariant_mirrorFailureNeverRevertsStoredRating
+[PASS] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-------------------------+------------------+-------+---------+----------╮
+| Contract                | Selector         | Calls | Reverts | Discards |
++=========================================================================+
+| QuietmarkRatingsHandler | freezeLogClient  | 552   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitBadChecks  | 493   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitValid      | 510   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | toggleMirrorMode | 493   | 0       | 0        |
+╰-------------------------+------------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 3.89s (3.81s CPU time)
+
+Ran 3 test suites in 3.90s (4.37s CPU time): 23 tests passed, 1 failed, 1 skipped (25 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[FAIL: next call did not revert as expected] test_selfRatingRejected() (gas: 29309059)
+
+Encountered a total of 1 failing tests, 23 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 1 failed test
+Tip: Run `forge test --debug --match-test <TEST_NAME>` to inspect one failing test in the debugger
+
+
+================ M11: Tier >= minTier check removed (exit=1) ================
+Compiling 2 files with Solc 0.8.30
+Solc 0.8.30 finished in 6.30s
+Compiler run successful!
+
+Ran 1 test for test/ratings/QuietmarkRatingsFork.t.sol:QuietmarkRatingsForkTest
+[SKIP: skipped] setUp() (gas: 0)
+Suite result: ok. 0 passed; 0 failed; 1 skipped; finished in 914.20µs (0.00ns CPU time)
+
+Ran 23 tests for test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[PASS] test_assetAndTierTables() (gas: 71930)
+[FAIL: next call did not revert as expected] test_boundsAndMalleabilityAndKeyManagement() (gas: 15468627)
+[PASS] test_eip712AndReferenceMatchCrossLanguageVectors() (gas: 398661)
+[PASS] test_equivocationFreezes() (gas: 25936771)
+[PASS] test_jobSingleUse() (gas: 29248876)
+[PASS] test_mirrorOutOfGasKeepsRating() (gas: 43038451)
+[PASS] test_noAmountOnChain() (gas: 30742067)
+[PASS] test_noInvoiceRejected() (gas: 14134507)
+[PASS] test_notEarliestHeadRejected() (gas: 31723845)
+[PASS] test_nullifierSingleUse() (gas: 15578425)
+[PASS] test_operatorApprovalOnlyBlocksMirror() (gas: 15155532)
+[PASS] test_priceMismatchRejected() (gas: 14134425)
+[PASS] test_revocationDoesNotVoidPaidInvoices() (gas: 31934184)
+[PASS] test_revokedKeyAfterCutoffRejected() (gas: 30889597)
+[PASS] test_revokedKeyAtCutoffRejected() (gas: 30889760)
+[PASS] test_revokedKeyBeforeCutoffAccepted() (gas: 31959448)
+[PASS] test_revokedKeyBeforeGraceHeadArrivesAccepted() (gas: 15207607)
+[PASS] test_sameOwnerRejected() (gas: 14175051)
+[PASS] test_selfRatingRejected() (gas: 28908518)
+[PASS] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 18048606)
+[PASS] test_wocRealProofsEndToEnd() (gas: 10714838)
+[PASS] test_wrongPayeeRejected() (gas: 14213941)
+[PASS] test_zeroWalletAfterTransfer() (gas: 17270641)
+Suite result: FAILED. 22 passed; 1 failed; 0 skipped; finished in 438.53ms (2.61s CPU time)
+
+Ran 1 test for test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[PASS]
+QuietmarkRatingsInvariantTest invariants:
+[PASS] invariant_mirrorFailureNeverRevertsStoredRating
+[PASS] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-------------------------+------------------+-------+---------+----------╮
+| Contract                | Selector         | Calls | Reverts | Discards |
++=========================================================================+
+| QuietmarkRatingsHandler | freezeLogClient  | 552   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitBadChecks  | 493   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitValid      | 510   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | toggleMirrorMode | 493   | 0       | 0        |
+╰-------------------------+------------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 4.46s (4.38s CPU time)
+
+Ran 3 test suites in 4.48s (4.89s CPU time): 23 tests passed, 1 failed, 1 skipped (25 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[FAIL: next call did not revert as expected] test_boundsAndMalleabilityAndKeyManagement() (gas: 15468627)
+
+Encountered a total of 1 failing tests, 23 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 1 failed test
+Tip: Run `forge test --debug --match-test <TEST_NAME>` to inspect one failing test in the debugger
+
+
+================ M12: Mirror try/catch removed (mirror failure reverts stored rating) (exit=1) ================
+Compiling 2 files with Solc 0.8.30
+Solc 0.8.30 finished in 7.01s
+Compiler run successful!
+
+Ran 1 test for test/ratings/QuietmarkRatingsFork.t.sol:QuietmarkRatingsForkTest
+[SKIP: skipped] setUp() (gas: 0)
+Suite result: ok. 0 passed; 0 failed; 1 skipped; finished in 871.10µs (0.00ns CPU time)
+
+Ran 23 tests for test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[PASS] test_assetAndTierTables() (gas: 71930)
+[PASS] test_boundsAndMalleabilityAndKeyManagement() (gas: 16957082)
+[PASS] test_eip712AndReferenceMatchCrossLanguageVectors() (gas: 398661)
+[PASS] test_equivocationFreezes() (gas: 25936771)
+[PASS] test_jobSingleUse() (gas: 29249206)
+[FAIL: assertion failed] test_mirrorOutOfGasKeepsRating() (gas: 15453144)
+[PASS] test_noAmountOnChain() (gas: 30742397)
+[PASS] test_noInvoiceRejected() (gas: 14134507)
+[PASS] test_notEarliestHeadRejected() (gas: 31723845)
+[PASS] test_nullifierSingleUse() (gas: 15578755)
+[FAIL: SelfFeedbackNotAllowed()] test_operatorApprovalOnlyBlocksMirror() (gas: 15112119)
+[PASS] test_priceMismatchRejected() (gas: 14134425)
+[PASS] test_revocationDoesNotVoidPaidInvoices() (gas: 31934514)
+[PASS] test_revokedKeyAfterCutoffRejected() (gas: 30889597)
+[PASS] test_revokedKeyAtCutoffRejected() (gas: 30889760)
+[PASS] test_revokedKeyBeforeCutoffAccepted() (gas: 31959778)
+[PASS] test_revokedKeyBeforeGraceHeadArrivesAccepted() (gas: 15207937)
+[PASS] test_sameOwnerRejected() (gas: 14175051)
+[PASS] test_selfRatingRejected() (gas: 28908866)
+[PASS] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 18049632)
+[PASS] test_wocRealProofsEndToEnd() (gas: 10716818)
+[PASS] test_wrongPayeeRejected() (gas: 14213941)
+[PASS] test_zeroWalletAfterTransfer() (gas: 17271667)
+Suite result: FAILED. 21 passed; 2 failed; 0 skipped; finished in 522.10ms (2.83s CPU time)
+
+Ran 1 test for test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[FAIL: mirror failure reverted a valid rating: 1 != 0] invariant_mirrorFailureNeverRevertsStoredRating
+	[Sequence] (original: 4, shrunk: 2)
+		sender=0x8004A818BFB912233c491871b3d84c89A494BD9e addr=[test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsHandler]0x2a07706473244BC757E10F2a9E86fB532828afe3 calldata=toggleMirrorMode(uint8) args=[174]
+		sender=0x2d2504f9b4D38C96fa5511F86839F44c5f0135dd addr=[test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsHandler]0x2a07706473244BC757E10F2a9E86fB532828afe3 calldata=submitValid(uint8,uint8) args=[177, 254]
+
+QuietmarkRatingsInvariantTest invariants: 1/3 invariants broken
+[FAIL: mirror failure reverted a valid rating: 1 != 0] invariant_mirrorFailureNeverRevertsStoredRating
+[PASS] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-------------------------+------------------+-------+---------+----------╮
+| Contract                | Selector         | Calls | Reverts | Discards |
++=========================================================================+
+| QuietmarkRatingsHandler | freezeLogClient  | 552   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitBadChecks  | 493   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitValid      | 510   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | toggleMirrorMode | 493   | 0       | 0        |
+╰-------------------------+------------------+-------+---------+----------╯
+
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 50.02s (49.93s CPU time)
+
+Ran 3 test suites in 50.05s (50.55s CPU time): 21 tests passed, 3 failed, 1 skipped (25 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[FAIL: mirror failure reverted a valid rating: 1 != 0] invariant_mirrorFailureNeverRevertsStoredRating
+	[Sequence] (original: 4, shrunk: 2)
+		sender=0x8004A818BFB912233c491871b3d84c89A494BD9e addr=[test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsHandler]0x2a07706473244BC757E10F2a9E86fB532828afe3 calldata=toggleMirrorMode(uint8) args=[174]
+		sender=0x2d2504f9b4D38C96fa5511F86839F44c5f0135dd addr=[test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsHandler]0x2a07706473244BC757E10F2a9E86fB532828afe3 calldata=submitValid(uint8,uint8) args=[177, 254]
+
+QuietmarkRatingsInvariantTest invariants: 1/3 invariants broken
+[FAIL: mirror failure reverted a valid rating: 1 != 0] invariant_mirrorFailureNeverRevertsStoredRating
+[PASS] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+Encountered 2 failing tests in test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[FAIL: assertion failed] test_mirrorOutOfGasKeepsRating() (gas: 15453144)
+[FAIL: SelfFeedbackNotAllowed()] test_operatorApprovalOnlyBlocksMirror() (gas: 15112119)
+
+Encountered a total of 3 failing tests, 21 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 3 failed tests
+
+Fuzz seed: 0x5157 (use `--fuzz-seed` to reproduce)
+
+{"timestamp":1797593856,"event":"failure","invariant":"invariant_mirrorFailureNeverRevertsStoredRating","target":"test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest","reason":"mirror failure reverted a valid rating: 1 != 0"}
+
+================ RESTORED (exit=0) ================
+Compiling 2 files with Solc 0.8.30
+Solc 0.8.30 finished in 6.52s
+Compiler run successful!
+
+Ran 1 test for test/ratings/QuietmarkRatingsFork.t.sol:QuietmarkRatingsForkTest
+[SKIP: skipped] setUp() (gas: 0)
+Suite result: ok. 0 passed; 0 failed; 1 skipped; finished in 1.03ms (0.00ns CPU time)
+
+Ran 23 tests for test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[PASS] test_assetAndTierTables() (gas: 71930)
+[PASS] test_boundsAndMalleabilityAndKeyManagement() (gas: 16957082)
+[PASS] test_eip712AndReferenceMatchCrossLanguageVectors() (gas: 398661)
+[PASS] test_equivocationFreezes() (gas: 25936771)
+[PASS] test_jobSingleUse() (gas: 29249224)
+[PASS] test_mirrorOutOfGasKeepsRating() (gas: 43038799)
+[PASS] test_noAmountOnChain() (gas: 30742415)
+[PASS] test_noInvoiceRejected() (gas: 14134507)
+[PASS] test_notEarliestHeadRejected() (gas: 31723845)
+[PASS] test_nullifierSingleUse() (gas: 15578773)
+[PASS] test_operatorApprovalOnlyBlocksMirror() (gas: 15155880)
+[PASS] test_priceMismatchRejected() (gas: 14134425)
+[PASS] test_revocationDoesNotVoidPaidInvoices() (gas: 31934532)
+[PASS] test_revokedKeyAfterCutoffRejected() (gas: 30889597)
+[PASS] test_revokedKeyAtCutoffRejected() (gas: 30889760)
+[PASS] test_revokedKeyBeforeCutoffAccepted() (gas: 31959796)
+[PASS] test_revokedKeyBeforeGraceHeadArrivesAccepted() (gas: 15207955)
+[PASS] test_sameOwnerRejected() (gas: 14175051)
+[PASS] test_selfRatingRejected() (gas: 28908866)
+[PASS] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 18049650)
+[PASS] test_wocRealProofsEndToEnd() (gas: 10716926)
+[PASS] test_wrongPayeeRejected() (gas: 14213941)
+[PASS] test_zeroWalletAfterTransfer() (gas: 17271685)
+Suite result: ok. 23 passed; 0 failed; 0 skipped; finished in 417.53ms (2.69s CPU time)
+
+Ran 1 test for test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[PASS]
+QuietmarkRatingsInvariantTest invariants:
+[PASS] invariant_mirrorFailureNeverRevertsStoredRating
+[PASS] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-------------------------+------------------+-------+---------+----------╮
+| Contract                | Selector         | Calls | Reverts | Discards |
++=========================================================================+
+| QuietmarkRatingsHandler | freezeLogClient  | 552   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitBadChecks  | 493   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitValid      | 510   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | toggleMirrorMode | 493   | 0       | 0        |
+╰-------------------------+------------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 4.61s (4.53s CPU time)
+
+Ran 3 test suites in 4.64s (5.03s CPU time): 24 tests passed, 0 failed, 1 skipped (25 total tests)
+

@@ -1,0 +1,11 @@
+{
+  "origin": "api.agentsonintents.com/log",
+  "size": 300,
+  "root": "25e14dea7a718e4a8374a34a372e05c1e281a0079dabd5da4835ccbaf00b26e5",
+  "nonce": "81c1155119fcd11b189f82da407abcd931b106b0256d10421dc156b1ad645be0",
+  "payload": "{\"nonce\":\"81c1155119fcd11b189f82da407abcd931b106b0256d10421dc156b1ad645be0\",\"checkpoint\":\"api.agentsonintents.com/log\\n300\\nJeFN6npxjkqDdKNKNy4FweKBoAedq9XaSDXMuvALJuU=\\n\"}",
+  "witnessSig": "c7a3ab0a50c7feee86853feb5a5ba60b7409fa82e44956273b5ebb7e43144a28a17809288a47ea38128e1043013b503b79f9d70e5af6b719e1819e6d96b1ba03",
+  "witnessKey": "acc07f7509a7ec348ed05e3291bb125504dc02ff7c063e58facf63af7bf85bf8",
+  "expect": "accept",
+  "reason": "valid head of the 300-leaf log (second-level tile present)"
+}

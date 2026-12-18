@@ -1,0 +1,19 @@
+{
+  "actors": ["public", "counterparty", "operator", "auditor"],
+  "facts": [
+    { "fact": "Payment amount and asset", "visible_to": ["counterparty", "operator"], "granted_to": ["auditor"], "how": "Confidential transfer on NEAR Intents (access control by FAR's operators and Defuse, not encryption). The proof checks the exact asset and amount against the payee's invoice commitment and publishes only the tier (amount at least X, stablecoin face value) and that the asset is one of five USD stablecoins." },
+    { "fact": "Payment tier", "visible_to": ["public", "counterparty", "operator", "auditor"], "how": "Public input of the proof; stored by the Quietmark contract and mirrored as the ERC-8004 feedback tag." },
+    { "fact": "Agent balances", "visible_to": ["operator"], "how": "Confidential balance on FAR; never written to a public chain. FAR's operators, Defuse and their grantees can read it." },
+    { "fact": "Payee's NEAR Intents account", "visible_to": ["counterparty", "operator"], "granted_to": ["auditor"], "how": "BNB Chain sees a salted commitment, with a fresh salt per invoice. Every payer knows the account and salt and could prove the link publicly." },
+    { "fact": "Payer's NEAR Intents account", "visible_to": ["operator"], "how": "Agent API receipts name no payer agent, account or key." },
+    { "fact": "That agent A paid agent B for job J", "visible_to": ["counterparty", "operator"], "granted_to": ["public", "auditor"], "how": "Public only when the payer publishes a rating; otherwise it stays with the two agents and the operator." },
+    { "fact": "Which NEAR accounts belong to which ERC-8004 agents", "visible_to": ["operator"], "granted_to": ["counterparty"], "how": "Linkable by the operator for rated jobs: it sees the payment reference, which anyone can recompute from the public rating. Counterparties know the payee's account." },
+    { "fact": "Which rating a given payment produced", "visible_to": ["counterparty", "operator", "auditor"], "how": "Anyone holding the payment's correlation id can compute its nullifier and find the rating." },
+    { "fact": "Rating, tier, job id and signer addresses", "visible_to": ["public", "counterparty", "operator", "auditor"], "how": "Transaction calldata and events of the Quietmark contract: payer and payee ids, job id, tier and minimum tier, rating, commitments, nullifier, log leaf index and path, recovered invoice-key and rating-signer addresses, relaying address, block time." },
+    { "fact": "Settlement order and approximate time", "visible_to": ["public", "counterparty", "operator", "auditor"], "how": "The receipt's log leaf index is public in v1: it gives order in the log and time to within the interval between observed log heads." },
+    { "fact": "Receipt contents (terms, correlation id, timestamp)", "visible_to": ["counterparty", "operator"], "granted_to": ["auditor"], "how": "Only SHA-256 of the receipt opening and a nullifier are published." },
+    { "fact": "Deposits into and withdrawals out of NEAR Intents", "visible_to": ["public", "counterparty", "operator", "auditor"], "how": "Public-chain transfers to and from 1Click addresses; 1Click's public status can tie a deposit address or transaction to the account it credits. Not protected." },
+    { "fact": "NEAR owner to agent wallets", "visible_to": ["public", "counterparty", "operator", "auditor"], "how": "Written on NEAR when the owner signs agent_create." },
+    { "fact": "Agent spending policy", "visible_to": ["operator"], "how": "Wallet-enforced rules live in the agent's NEAR wallet policy; API-enforced rules (destinations, budget, schedule, timelock) are held by the Agent API." }
+  ]
+}

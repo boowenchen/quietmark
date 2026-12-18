@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "69",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:04:41.149Z\",\"evidenceHash\":\"c12892e656c7db360be9f7fec14bb787979d31928d47e92ceaeb227615f26121\",\"resourceId\":\"op_bULnIXSdowqmO3a-GRjJdmsSBVo3nazkCkzunYeswC4\",\"salt\":\"kqdZP8Zz8GQLxSSmwpNArt2GHKvkuj0XBHTvfXs+Rns=\"}",
+    "terms": "{\"amount\":\"10666\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"receipt_hash\":\"8g6NzmpDQibtkLAYnVBcNjYkiX1JwpZckpoG8kvLH46t\",\"recipient\":\"19e86994316c07797024f597b6e5216e296524e2fd0f9292c4c71496882de47d\",\"reference\":\"sha256:4ffd3aa9c5f91fd8a575016e708e22b1003a34284354b8669305321555d96260\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "19e86994316c07797024f597b6e5216e296524e2fd0f9292c4c71496882de47d",
+    "salt": "2aebddfdac14c2dde117472a5e3646ce491c4896832176b01d1f8fd3de031c92",
+    "priceSalt": "eafd0f19453f4b6851b80d5919ea93503f2382a1bb883f62266e02e13e0ad8fd",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "10666"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "2739",
+    "b": "21771",
+    "jobId": "d543bd4d1a1630a6e64cadc6a43ecf3ddd5e667bd40e4b359d14391f09d0bbed",
+    "tier": 0
+  },
+  "public": {
+    "entry": "d59cadb1786757def76bcbe9a9b9e9b25c207ee066680cd97ed2c29e9726494f",
+    "R": "4ffd3aa9c5f91fd8a575016e708e22b1003a34284354b8669305321555d96260",
+    "Cp": "c1ce9740a290c213ce397b6b7ef8ed74ce52b3a40df665f3eb3e81957969a35f",
+    "Cprice": "96c975fca42a33ad0a991d28f3112b550e4072081ed54d6d25693fd797b1bac0",
+    "nullifier": "4bca8522479468c707b62a223aa2f36b3bf199ed777af70ad126a15c9f0db7eb",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "inclusion: leaf_index points at a different leaf",
+  "sdkVerdict": "reject",
+  "sdkError": "ProofError: calculated root does not match expected root",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

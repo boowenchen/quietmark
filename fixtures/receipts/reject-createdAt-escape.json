@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "61",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:00:00.000Z\\\"x\",\"evidenceHash\":\"a443b4a7fec07bce058a8cb2020fd1ac3fbcd94a890f0052ca9a6d9f20c1e47f\",\"resourceId\":\"op_HzqEpA7AG_DrYYcEIGvUbYoirhxkjHeMmjjzbkutVd4\",\"salt\":\"2+PyUMPOkqXc/bbnv+WcVjcWBd+DGp9rEHmSngAbQtU=\"}",
+    "terms": "{\"amount\":\"70042\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"destination_tx_hash\":\"E15wU6x3fFknTFi8k5QqvrGh1oR9DM9cpX8LqWZnLaTW\",\"recipient\":\"99bc25697445e0aeef15c9a47ea9f880041f118020ea2b6862cdc3cabc9c8e92\",\"reference\":\"sha256:410ae4c82dc0cb34e66917102823adc3e3b49f9e07b9d4f6fc475c89f5febfb8\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "99bc25697445e0aeef15c9a47ea9f880041f118020ea2b6862cdc3cabc9c8e92",
+    "salt": "7cbb2059a01771cfc0eb4a911e651a3447c38e4cc6f883470a37bd60cc8a2eea",
+    "priceSalt": "43571771ad8044744c3bba90d18b6c963c833d023d9a56b0e3e2b8c78864dc57",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "70042"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "5343",
+    "b": "24495",
+    "jobId": "5a020ae0cf9e705fcd844530098ca4b8abf7efb9d3387f2c7999b8ab27cc5bed",
+    "tier": 0
+  },
+  "public": {
+    "entry": "d041448de2982badf6edb06b13fb8309c6463e81d8f0933e3ec0739d3f028095",
+    "R": "410ae4c82dc0cb34e66917102823adc3e3b49f9e07b9d4f6fc475c89f5febfb8",
+    "Cp": "6da9f65cffb282775832484050f35f3be78e035c32fc155916de6e7e5a7c507c",
+    "Cprice": "8d74ffd595d0e22eb61e59f7ddd8cdeab36b64fef0b1814c053e99ccb84a7b5d",
+    "nullifier": "73253642adc1ccdc99bd7642ed0316a5809f741f5067383c5784c60826b2742c",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.2: createdAt printable ASCII without quote or backslash",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

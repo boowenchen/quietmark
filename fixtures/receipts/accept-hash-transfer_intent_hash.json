@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "31",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:02:04.977Z\",\"evidenceHash\":\"6a2a93dea42523a400dc872a4f86de9a3043402118c3b9b6c2c3bbb9d3536817\",\"resourceId\":\"op_myof5YywmdyrbIIeznskafF75QeVjjuyZFt0zTTWXSo\",\"salt\":\"FmNzsXEP1BbhkFoTy7UwiXHvOKVoGX185soPZoCfVt4=\"}",
+    "terms": "{\"amount\":\"40112\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"recipient\":\"5884c13eb4a1d0995c23a95fe7b3ec8acc3edd7184b4d8a2e4b383b240959473\",\"reference\":\"sha256:58031d361a45bfeb6d2cc3ba1e1a40f5abae78fc678b5aa5fc72d517055ae4d2\",\"transfer_intent_hash\":\"75iuTsJzFfz1grYsrvCMaiJ8TV3AXDjy24RezK2FW7MN\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "5884c13eb4a1d0995c23a95fe7b3ec8acc3edd7184b4d8a2e4b383b240959473",
+    "salt": "4d38a1114931e4b941f356cbd8e3cf7d722fd208c4a9765c24643b1f1c93ef8b",
+    "priceSalt": "8f5d67fb4efa832fa13c453adab5c47fec28098ccb876d38e0315a890c66d0c7",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "40112"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "6634",
+    "b": "20753",
+    "jobId": "798ed87d02c44770e5246196bef21347f9700e49b446859b17383432c423d3c0",
+    "tier": 0
+  },
+  "public": {
+    "entry": "d6e6ac06d7b48d14c64cd668bb1252e4b3d71c7eb439765a82e154c4bf034d7f",
+    "R": "58031d361a45bfeb6d2cc3ba1e1a40f5abae78fc678b5aa5fc72d517055ae4d2",
+    "Cp": "6ec62f84f40325e4ecca0f9d5599d522342d36c0fe3fcc667483e63a9f3ff6ca",
+    "Cprice": "4bd1df26b3118c6d747ded6311eda9c5b2b89472828d47953454bf18618b4a94",
+    "nullifier": "2ad0c2eddd169fef82db5987b368b0acc87a8803167abd512d9edb44184b4bef",
+    "minUnits": "10000"
+  },
+  "expect": "accept",
+  "reason": "settlement hash given only as transfer_intent_hash",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

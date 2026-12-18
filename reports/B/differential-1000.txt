@@ -1,0 +1,11 @@
+✔ circuit agrees with strictCheck on 1000 mutated receipts (seed qm-diff-1000) (367091.815ms)
+ℹ {"bothAccept":351,"bothReject":601,"overSpecBound":48,"disagree":0}
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 369363.3168
+exit 0

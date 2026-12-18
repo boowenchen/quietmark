@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "54",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:03:38.537Z\",\"evidenceHash\":\"98a91e33c2543c306d7504c9456dd7ddeca40f1b3614bfe3d77457ec37067d7d\",\"resourceId\":\"op_d5wwZ-YsedXg3OptGC8q3GWEVBwAB21eN1tzH56cmvd\",\"salt\":\"7VelGuxCUeBpNpitDtAI7CRbJQVi8GFoGzqrYvUF4vE=\"}",
+    "terms": "{\"amount\":\"40965\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"receipt_hash\":\"6LRoRTidBJZknYnv7dyMVQBqMuqeJZBvPsRkWCpZYUeN\",\"recipient\":\"1581aca1599665715fa01edd514f298c30015bb4767f2ce76f3f4af113bb3d95\",\"reference\":\"sha256:7f39d3ac0caaadb28f85dba910b67eae5843695c9af27c3a61df3617833c9a9d\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "1581aca1599665715fa01edd514f298c30015bb4767f2ce76f3f4af113bb3d95",
+    "salt": "1375fbbd252327e49e9a4490b9e3d60ca3513154d5a0e235a0fd641ca34dc6af",
+    "priceSalt": "9e6e7246eb45e506e51f39ed6743157e0ce52311ec855d7f24cc68d245fb5136",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "40965"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "7934",
+    "b": "27363",
+    "jobId": "d8e90736c979d94910f6b28b6371387ea961c6c79e17a9ec9c192eaeb24200dc",
+    "tier": 0
+  },
+  "public": {
+    "entry": "341f3da9e1b60be136ae67aeeb15177280787fc14ab3af80a923044ec9f4970c",
+    "R": "b8dfca24b390411e24e9dfea2e23802369852360c432e97548f6999e09b40008",
+    "Cp": "626699b561bf0ab53684e9081315dc340a0fc1e3e87aa7176901acb3f03e903f",
+    "Cprice": "49145e486c6be1f52d472da2db94bdc20fb46016950ad8b2cd154a056e8901d6",
+    "nullifier": "21b34bae9bdc7304b9b50619161f3390683e2b814ba6dfa9e83b6ab0c45113b7",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.8: terms.reference must equal sha256:hex(R); paid with another job's reference",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: the payment's reference is not the expected one",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

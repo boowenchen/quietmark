@@ -1,0 +1,35 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "mock.quietmark.test/log",
+    "leaf_index": "7",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T12:34:56.789Z\",\"evidenceHash\":\"d467b60c98dd1530fcc47eb08477aaf801acf28da93565bc35c04e44a7748b84\",\"resourceId\":\"op_Xmtsw9koESf5Zb2J7xbdEu\",\"salt\":\"uvbN0Ev8ZgmYEnPs7D/yv2XYxFeVoftFhevCxZe+4tx=\"}",
+    "terms": "{\"amount\":\"1000000\",\"asset\":\"nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1\",\"confidential\":true,\"intent_hash\":\"r7ctKYNpk5zktbcLUTLxMtyfiNNMyCE5r7C3LzwvSWCo\",\"recipient\":\"vxz47onndcvm.near\",\"reference\":\"sha256:d8fa2f403697271ef02ba9a3dd5247433c67988673b0090c32fd818387cc7449\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "vxz47onndcvm.near",
+    "salt": "96f6ad05e34aeda0a2d37904a3d69a8fac137a0f8d7dcc9fa9fd2cedceef481a",
+    "priceSalt": "5ed10c65068e8effc586f1dac1f17af92a2f5b2ed4cf1d2d8b7f2b987377da5c",
+    "asset": "nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1",
+    "amount": "1000000"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "41",
+    "b": "42",
+    "jobId": "7e2e9a4779452014f32517a5c116b1bc3bafbd638394f62d96a3994b34e57f79",
+    "tier": 1
+  },
+  "public": {
+    "entry": "b4d8448c64dab907c61a08d449148534fd0d6b9c1602b78d311024824b4f9d2e",
+    "R": "d8fa2f403697271ef02ba9a3dd5247433c67988673b0090c32fd818387cc7449",
+    "Cp": "7909d52a0f2016a727e33fc5626a63662e2953b60b22ceee04bbafe2e3fe7383",
+    "Cprice": "e295c63b6165feef90c81108cf47066be4d349ad0002b513c9c7fc303b35d7e1",
+    "nullifier": "6ff163f1ac256fa940c33b5c0b851e871994d82649c28e5a198d304e376cdebc",
+    "minUnits": "1000000"
+  },
+  "expect": "reject",
+  "reason": "non-canonical salt base64 (low bits of the last character set)",
+  "expectError": "salt"
+}

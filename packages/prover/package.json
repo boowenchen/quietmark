@@ -1,0 +1,22 @@
+{
+  "name": "@quietmark/prover",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local prover for the Quietmark receipt circuit: builds the witness from a receipt and proves it with Barretenberg.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "qm-prove": "bin/qm-prove.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@aztec-foundation/bb.js": "6.0.0",
+    "@noble/hashes": "2.5.1",
+    "@noir-lang/noir_js": "1.0.0"
+  }
+}

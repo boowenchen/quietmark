@@ -1,0 +1,613 @@
+{
+  "note": "Cross-language vectors for SDK encodings, public-input packing and EIP-712 digests. Test keys are the public anvil keys 1 (invoice) and 2 (rating). `typeStrings` and typehashes are for Solidity cross-checks.",
+  "tiers": {
+    "minUnits": [
+      "10000",
+      "1000000",
+      "10000000",
+      "100000000",
+      "1000000000"
+    ],
+    "faceValues": [
+      "0.01",
+      "1",
+      "10",
+      "100",
+      "1000"
+    ]
+  },
+  "assets": [
+    {
+      "index": 0,
+      "id": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+      "decimals": 18
+    },
+    {
+      "index": 1,
+      "id": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+      "decimals": 18
+    },
+    {
+      "index": 2,
+      "id": "nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1",
+      "decimals": 6
+    },
+    {
+      "index": 3,
+      "id": "nep141:usdt.tether-token.near",
+      "decimals": 6
+    },
+    {
+      "index": 4,
+      "id": "nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near",
+      "decimals": 6
+    }
+  ],
+  "refTag": "0xd9d886a0936497f9c440e0f1208807aa8c887b6b203907dd827d6f3f17cebf53",
+  "reference": [
+    {
+      "chainId": 97,
+      "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+      "a": "1",
+      "b": "2",
+      "jobId": "0000000000000000000000000000000000000000000000000000000000000000",
+      "abiEncoded": "0xd9d886a0936497f9c440e0f1208807aa8c887b6b203907dd827d6f3f17cebf5300000000000000000000000000000000000000000000000000000000000000610000000000000000000000008004a818bfb912233c491871b3d84c89a494bd9e000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000",
+      "R": "07ed42cf66151c0ab5b431f71e9011c32a35bfa65697023eceb40c38e9d83ef3",
+      "reference": "sha256:07ed42cf66151c0ab5b431f71e9011c32a35bfa65697023eceb40c38e9d83ef3"
+    },
+    {
+      "chainId": 97,
+      "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+      "a": "425255",
+      "b": "3319",
+      "jobId": "abababababababababababababababababababababababababababababababab",
+      "abiEncoded": "0xd9d886a0936497f9c440e0f1208807aa8c887b6b203907dd827d6f3f17cebf5300000000000000000000000000000000000000000000000000000000000000610000000000000000000000008004a818bfb912233c491871b3d84c89a494bd9e0000000000000000000000000000000000000000000000000000000000067d270000000000000000000000000000000000000000000000000000000000000cf7abababababababababababababababababababababababababababababababab",
+      "R": "9d8f87b4c9db8965c0cba2eaa93e8fb4dc5657812faa7c63b82c837d08f4c380",
+      "reference": "sha256:9d8f87b4c9db8965c0cba2eaa93e8fb4dc5657812faa7c63b82c837d08f4c380"
+    },
+    {
+      "chainId": 56,
+      "identityRegistry": "0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
+      "a": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "b": "0",
+      "jobId": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "abiEncoded": "0xd9d886a0936497f9c440e0f1208807aa8c887b6b203907dd827d6f3f17cebf5300000000000000000000000000000000000000000000000000000000000000380000000000000000000000008004a169fb4a3325136eb29fa0ceb6d2e539a432ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "R": "ebdb20b9fa7a8bc070aa933c53d2899966213d761a42252c057b11e62073e81b",
+      "reference": "sha256:ebdb20b9fa7a8bc070aa933c53d2899966213d761a42252c057b11e62073e81b"
+    },
+    {
+      "chainId": 31337,
+      "identityRegistry": "0x0000000000000000000000000000000000000001",
+      "a": "340282366920938463463374607431768211456",
+      "b": "7",
+      "jobId": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "abiEncoded": "0xd9d886a0936497f9c440e0f1208807aa8c887b6b203907dd827d6f3f17cebf530000000000000000000000000000000000000000000000000000000000007a690000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000070123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "R": "df0de50da2b11e6db48019827648ba030bfe35aba55da3b4c92987ed659d4741",
+      "reference": "sha256:df0de50da2b11e6db48019827648ba030bfe35aba55da3b4c92987ed659d4741"
+    }
+  ],
+  "payee": [
+    {
+      "recipient": "ab",
+      "salt": "0000000000000000000000000000000000000000000000000000000000000000",
+      "Cp": "bf77a9eaecdf0f79fff2cc0eb7b6a4c53788203300c30a7b12e5e214fba5c61c"
+    },
+    {
+      "recipient": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "salt": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "Cp": "ee0a762230b8102363e765d85e74d6044f0b05cc1905f7380eb231c3645ccacd"
+    },
+    {
+      "recipient": "853082fea1d215ef4bd3df7009662cde56e3a4741504f7d8b685fc026e414ad9",
+      "salt": "e48564ab8b36445ae07b4c241475531c85306f6f55a00af3751149c7ec98b61c",
+      "Cp": "3e101e6fefc2393a45e8d290a88c1e103d979bda78ee64d936f954d39c4a5af8"
+    }
+  ],
+  "price": [
+    {
+      "asset": "nep141:usdt.tether-token.near",
+      "amount": "1",
+      "priceSalt": "0000000000000000000000000000000000000000000000000000000000000000",
+      "Cprice": "8716d7b73af7e0924821f79c43a8f2ccb876daa1d396038a1ae0e04a0d73d593"
+    },
+    {
+      "asset": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+      "amount": "99999999999999999999999999999999999999",
+      "priceSalt": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "Cprice": "73657a88c82fdba5ff5046ac26ad1d70dda54b4efed535aacbf15e37149a7041"
+    },
+    {
+      "asset": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+      "amount": "90000000000000792",
+      "priceSalt": "48cd130adf1bd56e271d1d840c65a7410d83a66471983ebc9d8a2643825a1f04",
+      "Cprice": "bf7b079c025a6ee624315f137fa1d4604e2d2fe04141d76d22e4eaff138eaf7d"
+    }
+  ],
+  "nullifier": [
+    {
+      "resourceId": "op_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "nullifier": "75ab00ad461a9ede3eb6b81570b4a739a9939c5fc1d0b40ee57267b2af3b0cfe"
+    },
+    {
+      "resourceId": "a",
+      "nullifier": "4a17150bdebd9f087880e817b7b877710f980e4d709d8b8563330e4f9e00b1ae"
+    },
+    {
+      "resourceId": "op_F1Ba37k-uNxHpxvC3ym6A_Yy5T2YxorXXMsy1t1lg8B",
+      "nullifier": "da9478508177f7e3118f44ae4345d3cb9c13c9ecbbeb64fb376643afd785bcc3"
+    }
+  ],
+  "entry": [
+    {
+      "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:00:00.918Z\",\"evidenceHash\":\"79228a8fd4e517c3c91e649d0cc61ac5c9400e7cb3c2b896d06211e8f214471b\",\"resourceId\":\"op_F1Ba37k-uNxHpxvC3ym6A_Yy5T2YxorXXMsy1t1lg8B\",\"salt\":\"2eUHoS4OWG22+N7Hz81ci564AByRqgcP6Maw48nUU0I=\"}",
+      "entry": "ce8a20cd727998b4d0efc35f0e6ee3bb3d80916039f90873cfe004f37463bba9",
+      "leaf": "e5d0f193e1ec6cf7f688a0c1ef3fa6b2ad3522fe284bf3e4e1d7b845ea3b2a08"
+    },
+    {
+      "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:00:05.306Z\",\"evidenceHash\":\"c7e1aa8f9888e2da6cc92c7aa0870bebed46c3a318102d746448ce7a3061d6b2\",\"resourceId\":\"op_VuVDq2cXyXxQjJOSA_5NxB10G305uUxSNovnpDy97ho\",\"salt\":\"tVBMc2hwVUbSA3CFLowzHxB096uSltN1AcrvXAOIcBs=\"}",
+      "entry": "f185188da058bd5a57659eab97a43b6e2ee607cb93aa047eaa0a5ed57844ada8",
+      "leaf": "c4cae27d162c584872453a377e9a0e329cad2a42d787d1f9184d10c5ee2403e9"
+    },
+    {
+      "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:00:09.534Z\",\"evidenceHash\":\"9e89cfa7dc9626a6efec6abd7ffc673da52eeac89c6c1fc9d95b50e53e4dbaba\",\"resourceId\":\"op_XKY7uF561sd2tCmCiQ1ufWQ6aLkBZBEWMBG2Wp1Z-nS\",\"salt\":\"8puP7P4gNyrNA+Fa88kuifXLceB+pkDtplx88HC8BNs=\"}",
+      "entry": "29bfe846a856a3ae5acf890fc61ad63560ae85c8ea0e16d7f0a98210172cb516",
+      "leaf": "59f19f6bd1c5d43aa340a17b05210c784db974b8281a16c13ef6d3fbe4ad137b"
+    }
+  ],
+  "node": [
+    {
+      "left": "e5d0f193e1ec6cf7f688a0c1ef3fa6b2ad3522fe284bf3e4e1d7b845ea3b2a08",
+      "right": "c4cae27d162c584872453a377e9a0e329cad2a42d787d1f9184d10c5ee2403e9",
+      "node": "67f95c0473f965bb8442146c15369da229df842de2a617ab8bf474f2584b0b3e"
+    }
+  ],
+  "limbs": {
+    "value": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "hi": "000102030405060708090a0b0c0d0e0f",
+    "lo": "101112131415161718191a1b1c1d1e1f"
+  },
+  "publicInputs": [
+    {
+      "public": {
+        "entry": "ce8a20cd727998b4d0efc35f0e6ee3bb3d80916039f90873cfe004f37463bba9",
+        "R": "4cd65b73a365a104c65d8aed53adf05e2ab66d49d5b770ed1e20013677202847",
+        "Cp": "3e101e6fefc2393a45e8d290a88c1e103d979bda78ee64d936f954d39c4a5af8",
+        "Cprice": "bf7b079c025a6ee624315f137fa1d4604e2d2fe04141d76d22e4eaff138eaf7d",
+        "nullifier": "da9478508177f7e3118f44ae4345d3cb9c13c9ecbbeb64fb376643afd785bcc3",
+        "minUnits": "10000"
+      },
+      "order": [
+        "entry_hi",
+        "entry_lo",
+        "R_hi",
+        "R_lo",
+        "Cp_hi",
+        "Cp_lo",
+        "Cprice_hi",
+        "Cprice_lo",
+        "nullifier_hi",
+        "nullifier_lo",
+        "minUnits"
+      ],
+      "fieldsDecimal": [
+        "274538169412479400587545740210644902843",
+        "81750470314010165049359136358781926313",
+        "102134334068461599393347040853942464606",
+        "56774790483664540659756441443399379015",
+        "82495829829217209201691614011571576336",
+        "81870105651173023104764374404477639416",
+        "254521354045707590358946261359573193824",
+        "103914408070413403292168063756111097725",
+        "290542603283648853176335467558790878155",
+        "207462316503093996525048834023303265475",
+        "10000"
+      ],
+      "fieldsBytes32": [
+        "0x00000000000000000000000000000000ce8a20cd727998b4d0efc35f0e6ee3bb",
+        "0x000000000000000000000000000000003d80916039f90873cfe004f37463bba9",
+        "0x000000000000000000000000000000004cd65b73a365a104c65d8aed53adf05e",
+        "0x000000000000000000000000000000002ab66d49d5b770ed1e20013677202847",
+        "0x000000000000000000000000000000003e101e6fefc2393a45e8d290a88c1e10",
+        "0x000000000000000000000000000000003d979bda78ee64d936f954d39c4a5af8",
+        "0x00000000000000000000000000000000bf7b079c025a6ee624315f137fa1d460",
+        "0x000000000000000000000000000000004e2d2fe04141d76d22e4eaff138eaf7d",
+        "0x00000000000000000000000000000000da9478508177f7e3118f44ae4345d3cb",
+        "0x000000000000000000000000000000009c13c9ecbbeb64fb376643afd785bcc3",
+        "0x0000000000000000000000000000000000000000000000000000000000002710"
+      ]
+    },
+    {
+      "public": {
+        "entry": "8880f5685194da3e949318c0f8fa5bb242a7df90f5e6eb8055f9e2492f04b979",
+        "R": "b7932334e6dd73179ef12d371eee485afe71c5b14ec6bf763a5787748a9e4f6f",
+        "Cp": "ea38510189c92cb7dde4839e533ca0074314d66ac5403dbb80075ed66a7e1fe1",
+        "Cprice": "8f90f9707b61ff99157eab6c3ea7e0412c9cb671922623c370616e69a2e096b1",
+        "nullifier": "cede57e6dafab8def11292fac79bf11e0dc7c903116f4b4736922f01d276e771",
+        "minUnits": "10000000"
+      },
+      "order": [
+        "entry_hi",
+        "entry_lo",
+        "R_hi",
+        "R_lo",
+        "Cp_hi",
+        "Cp_lo",
+        "Cprice_hi",
+        "Cprice_lo",
+        "nullifier_hi",
+        "nullifier_lo",
+        "minUnits"
+      ],
+      "fieldsDecimal": [
+        "181444598879971050241243882326895254450",
+        "88600695759479772670427866488423889273",
+        "244012704942494071325918895610753075290",
+        "338214650156839853874718829511064833903",
+        "311331762634796974517392513146680025095",
+        "89166470549646677716998550867503095777",
+        "190832353376602624907176075757433118785",
+        "59299730521028879736807180308267964081",
+        "274975439894171134151780577501236687134",
+        "18317308027462949998452678304302819185",
+        "10000000"
+      ],
+      "fieldsBytes32": [
+        "0x000000000000000000000000000000008880f5685194da3e949318c0f8fa5bb2",
+        "0x0000000000000000000000000000000042a7df90f5e6eb8055f9e2492f04b979",
+        "0x00000000000000000000000000000000b7932334e6dd73179ef12d371eee485a",
+        "0x00000000000000000000000000000000fe71c5b14ec6bf763a5787748a9e4f6f",
+        "0x00000000000000000000000000000000ea38510189c92cb7dde4839e533ca007",
+        "0x000000000000000000000000000000004314d66ac5403dbb80075ed66a7e1fe1",
+        "0x000000000000000000000000000000008f90f9707b61ff99157eab6c3ea7e041",
+        "0x000000000000000000000000000000002c9cb671922623c370616e69a2e096b1",
+        "0x00000000000000000000000000000000cede57e6dafab8def11292fac79bf11e",
+        "0x000000000000000000000000000000000dc7c903116f4b4736922f01d276e771",
+        "0x0000000000000000000000000000000000000000000000000000000000989680"
+      ]
+    },
+    {
+      "public": {
+        "entry": "7e362210075c8c8fe93fe132d5a7acd1c7b704ec25c9ca92d48a9ae90ffbd07e",
+        "R": "5f980544027a49b85142cf7ab577604bc24cee94c41955da011531882216ec82",
+        "Cp": "6590f8d311cfa3b856f4e78b910da63658906a5f9fb15506d746ade3602fe5b8",
+        "Cprice": "2d1e89c83da19dc6df65e2c1bfc899d3d3b3d9612ef5ceba22bc05d1030d7de9",
+        "nullifier": "7cb87fb186de898232a558457d1ba1cc5123c2bc0822d87b48cab4e329aa5f7f",
+        "minUnits": "1000000000"
+      },
+      "order": [
+        "entry_hi",
+        "entry_lo",
+        "R_hi",
+        "R_lo",
+        "Cp_hi",
+        "Cp_lo",
+        "Cprice_hi",
+        "Cprice_lo",
+        "nullifier_hi",
+        "nullifier_lo",
+        "minUnits"
+      ],
+      "fieldsDecimal": [
+        "167763802371115685092997517699109596369",
+        "265466661325489796216645759934886826110",
+        "127065995522394178056170686800813580363",
+        "258269684743465737944883024922974547074",
+        "135004765082141780423659875006226998838",
+        "117721911888217535885229863383260456376",
+        "59973823270899429977393495467717335507",
+        "281400937230844213143013199743577587177",
+        "165782244030444427524602271895601783244",
+        "107853147733502571639757335062398001023",
+        "1000000000"
+      ],
+      "fieldsBytes32": [
+        "0x000000000000000000000000000000007e362210075c8c8fe93fe132d5a7acd1",
+        "0x00000000000000000000000000000000c7b704ec25c9ca92d48a9ae90ffbd07e",
+        "0x000000000000000000000000000000005f980544027a49b85142cf7ab577604b",
+        "0x00000000000000000000000000000000c24cee94c41955da011531882216ec82",
+        "0x000000000000000000000000000000006590f8d311cfa3b856f4e78b910da636",
+        "0x0000000000000000000000000000000058906a5f9fb15506d746ade3602fe5b8",
+        "0x000000000000000000000000000000002d1e89c83da19dc6df65e2c1bfc899d3",
+        "0x00000000000000000000000000000000d3b3d9612ef5ceba22bc05d1030d7de9",
+        "0x000000000000000000000000000000007cb87fb186de898232a558457d1ba1cc",
+        "0x000000000000000000000000000000005123c2bc0822d87b48cab4e329aa5f7f",
+        "0x000000000000000000000000000000000000000000000000000000003b9aca00"
+      ]
+    },
+    {
+      "public": {
+        "entry": "f2f8b972dc763c211661c42d2b5a86c13b640e17e3120bc7e6d53a0a03cdef44",
+        "R": "919da942a9a7c978337c9a1bda0618fe13982be67275c579729b74bfdaeda256",
+        "Cp": "2a6db1580a5e7fd9c6c2ebedac749bc3f4a3d14dcc55ef5fd753bc0b438efba6",
+        "Cprice": "66633831e0c41e97e96137824b029f22b4a42584ac2a48a5628bb8ac99853a68",
+        "nullifier": "2252a753cd137802afe06795530f43996e95280e45bd0c5dc0c41e1794d92796",
+        "minUnits": "100000000"
+      },
+      "order": [
+        "entry_hi",
+        "entry_lo",
+        "R_hi",
+        "R_lo",
+        "Cp_hi",
+        "Cp_lo",
+        "Cprice_hi",
+        "Cprice_lo",
+        "nullifier_hi",
+        "nullifier_lo",
+        "minUnits"
+      ],
+      "fieldsDecimal": [
+        "322964625946883120039514541396038682305",
+        "78943967283420621743408406875910041412",
+        "193556683004390321267144554891662727422",
+        "26045451443924698674374576230384902742",
+        "56397133142334003357462750967614446531",
+        "325182220546875157801219675533574339494",
+        "136096432725735870797804509863327473442",
+        "240113336886639895483358197956013800040",
+        "45622914000896257394662852993846559641",
+        "146989544195423867658002732967666460566",
+        "100000000"
+      ],
+      "fieldsBytes32": [
+        "0x00000000000000000000000000000000f2f8b972dc763c211661c42d2b5a86c1",
+        "0x000000000000000000000000000000003b640e17e3120bc7e6d53a0a03cdef44",
+        "0x00000000000000000000000000000000919da942a9a7c978337c9a1bda0618fe",
+        "0x0000000000000000000000000000000013982be67275c579729b74bfdaeda256",
+        "0x000000000000000000000000000000002a6db1580a5e7fd9c6c2ebedac749bc3",
+        "0x00000000000000000000000000000000f4a3d14dcc55ef5fd753bc0b438efba6",
+        "0x0000000000000000000000000000000066633831e0c41e97e96137824b029f22",
+        "0x00000000000000000000000000000000b4a42584ac2a48a5628bb8ac99853a68",
+        "0x000000000000000000000000000000002252a753cd137802afe06795530f4399",
+        "0x000000000000000000000000000000006e95280e45bd0c5dc0c41e1794d92796",
+        "0x0000000000000000000000000000000000000000000000000000000005f5e100"
+      ]
+    },
+    {
+      "public": {
+        "entry": "881227b8fbd9f6b7bcbcf44af1ff4097a918ec2ffc5acc4867548e934853be26",
+        "R": "d03dc516de52acccd1f7ab2a894e64ec0f7d7e8418bfc7387062ef571f520988",
+        "Cp": "ffd713b9dcb450c3e069cfc27bce9eb0993281d3177d47f9786c14be0f8234d9",
+        "Cprice": "28ad71f7e1434188c389eb69470cde1d7950a7942700b339e33f0bd512efce78",
+        "nullifier": "1d075a8471dbc0e50cc1bbb2e0197cd6a4b14d4ac8fb45adc6a42b8ac97a51d2",
+        "minUnits": "1000000000"
+      },
+      "order": [
+        "entry_hi",
+        "entry_lo",
+        "R_hi",
+        "R_lo",
+        "Cp_hi",
+        "Cp_lo",
+        "Cprice_hi",
+        "Cprice_lo",
+        "nullifier_hi",
+        "nullifier_lo",
+        "minUnits"
+      ],
+      "fieldsDecimal": [
+        "180869274440102870111538912066818490519",
+        "224768936862745708845590129053403430438",
+        "276800150678150240865068772618171999468",
+        "20590023093477589399794130893149440392",
+        "340069882841035760262076323572812258992",
+        "203634131353269642354248583187112539353",
+        "54069698739279948474322802836740300317",
+        "161255370138900230526197980363848928888",
+        "38585793865991556424736758405279612118",
+        "218913995523311146274537823412705448402",
+        "1000000000"
+      ],
+      "fieldsBytes32": [
+        "0x00000000000000000000000000000000881227b8fbd9f6b7bcbcf44af1ff4097",
+        "0x00000000000000000000000000000000a918ec2ffc5acc4867548e934853be26",
+        "0x00000000000000000000000000000000d03dc516de52acccd1f7ab2a894e64ec",
+        "0x000000000000000000000000000000000f7d7e8418bfc7387062ef571f520988",
+        "0x00000000000000000000000000000000ffd713b9dcb450c3e069cfc27bce9eb0",
+        "0x00000000000000000000000000000000993281d3177d47f9786c14be0f8234d9",
+        "0x0000000000000000000000000000000028ad71f7e1434188c389eb69470cde1d",
+        "0x000000000000000000000000000000007950a7942700b339e33f0bd512efce78",
+        "0x000000000000000000000000000000001d075a8471dbc0e50cc1bbb2e0197cd6",
+        "0x00000000000000000000000000000000a4b14d4ac8fb45adc6a42b8ac97a51d2",
+        "0x000000000000000000000000000000000000000000000000000000003b9aca00"
+      ]
+    },
+    {
+      "public": {
+        "entry": "50799e5aa6631cf6a0b8de61aea5a8f366264d8aa16a684c70ad6a6aa681445c",
+        "R": "427702ce0ffdf856597c012db67f1b8c6638f564d3673cf33fb95e89910c648c",
+        "Cp": "405e5cfa31e27234a341d18ba6bfa1ae954c589ba27f1f58e1821e98a17778c7",
+        "Cprice": "57379888283e7ad176c219ae65399ca6c6adce2645116388d6fd694e53bfa51f",
+        "nullifier": "46c73eba42e3e252d4cf9409b3abed8795876cbc22920bc9b51c09580a88f566",
+        "minUnits": "10000"
+      },
+      "order": [
+        "entry_hi",
+        "entry_lo",
+        "R_hi",
+        "R_lo",
+        "Cp_hi",
+        "Cp_lo",
+        "Cprice_hi",
+        "Cprice_lo",
+        "nullifier_hi",
+        "nullifier_lo",
+        "minUnits"
+      ],
+      "fieldsDecimal": [
+        "106969719385422319285301065095053682931",
+        "135780135579667375887475448368267871324",
+        "88346987938740083460679236491677735820",
+        "135877001372734659729937358010066953356",
+        "85560553439099576219941387678840234414",
+        "198451383115901676223478194590660917447",
+        "115931505674251887242362505985275829414",
+        "264089591730363883255978646124611216671",
+        "94080499046327701450131216085998628231",
+        "198758136853685463025086777547435865446",
+        "10000"
+      ],
+      "fieldsBytes32": [
+        "0x0000000000000000000000000000000050799e5aa6631cf6a0b8de61aea5a8f3",
+        "0x0000000000000000000000000000000066264d8aa16a684c70ad6a6aa681445c",
+        "0x00000000000000000000000000000000427702ce0ffdf856597c012db67f1b8c",
+        "0x000000000000000000000000000000006638f564d3673cf33fb95e89910c648c",
+        "0x00000000000000000000000000000000405e5cfa31e27234a341d18ba6bfa1ae",
+        "0x00000000000000000000000000000000954c589ba27f1f58e1821e98a17778c7",
+        "0x0000000000000000000000000000000057379888283e7ad176c219ae65399ca6",
+        "0x00000000000000000000000000000000c6adce2645116388d6fd694e53bfa51f",
+        "0x0000000000000000000000000000000046c73eba42e3e252d4cf9409b3abed87",
+        "0x0000000000000000000000000000000095876cbc22920bc9b51c09580a88f566",
+        "0x0000000000000000000000000000000000000000000000000000000000002710"
+      ]
+    }
+  ],
+  "eip712": {
+    "typeStrings": {
+      "Invoice": "Invoice(uint256 a,uint256 b,bytes32 jobId,bytes32 Cp,bytes32 Cprice,uint8 minTier,address identityRegistry)",
+      "PaidRating": "PaidRating(uint256 a,uint256 b,bytes32 jobId,bytes32 invoiceDigest,bytes32 nullifier,uint8 tier,uint8 rating,uint64 deadline)"
+    },
+    "typehashes": {
+      "Invoice": "0xa7d8cc3a822749592a55fc93615cf7f8b8bcc399836a4f8a3e5dcf97cc97cb67",
+      "PaidRating": "0x25f77fd5b6c33f51f3e9eada8de50686be15fa56d2ec2c67846fa56c69e4d9fa"
+    },
+    "domains": {
+      "invoice": "EIP712Domain(string name,string version,uint256 chainId) with name \"Quietmark Invoice\", version \"1\"",
+      "rating": "EIP712Domain(string name,string version,uint256 chainId,address verifyingContract) with name \"Quietmark\", version \"1\""
+    },
+    "invoiceDigestDefinition": "PaidRating.invoiceDigest is the full EIP-712 digest of the Invoice (keccak256(0x1901 || domainSeparator || structHash))",
+    "invoiceKey": {
+      "address": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "privateKey": "0x59c6995e998f97a5a0044966f0945389dc9e86dae88c7a8412f4603b6b78690d"
+    },
+    "ratingKey": {
+      "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+      "privateKey": "0x5de4111afa1a4b94908f83103eb1f1706367c2e68ca870fc3fb9a804cdab365a"
+    },
+    "cases": [
+      {
+        "label": "typical",
+        "chainId": 97,
+        "invoice": {
+          "message": {
+            "a": "2501",
+            "b": "27825",
+            "jobId": "0x0a51186a3f7894b4e120af0da4832b89225d769665623497ba7970e4ea91204f",
+            "Cp": "0xa14720ca2dc46fc41540787d8cf344203f209ab38a0a9f3d8acf2d99f6f81be9",
+            "Cprice": "0x9b170eeec1d60b9ca59d4ae68d61843b00a7457f78576d351db9363b72af2850",
+            "minTier": 1,
+            "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e"
+          },
+          "domainSeparator": "0x8e8e627dbc5809b6185279ae7759c1a4ca12adf02012695e3fc0ed76404bf3ab",
+          "structHash": "0xbae431e3ee9d53b73e02ccd77673eb8f0ccf9f851811202c0893b8cada071a51",
+          "digest": "0x8103bb5b3c5d2a3fcb2257d56048ea16f65db93b5339a97e9a2647b829dde1f7",
+          "digestViaViem": "0x8103bb5b3c5d2a3fcb2257d56048ea16f65db93b5339a97e9a2647b829dde1f7",
+          "signer": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+          "signature": "0x4f9fe825abd9c1dc946a011cc5a42423e054617c83a28608025a9a99dfae14b80d6e7fcaad92c3250f8934983a4c9d083e81ff049ec3885f33182101f6fea31b1c"
+        },
+        "rating": {
+          "verifyingContract": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+          "message": {
+            "a": "2501",
+            "b": "27825",
+            "jobId": "0x0a51186a3f7894b4e120af0da4832b89225d769665623497ba7970e4ea91204f",
+            "invoiceDigest": "0x8103bb5b3c5d2a3fcb2257d56048ea16f65db93b5339a97e9a2647b829dde1f7",
+            "nullifier": "0xef3e0030bcd92a615ca80ec50161994cff8fab67f69d8784a762547d7a45f5da",
+            "tier": 2,
+            "rating": 87,
+            "deadline": "1800000000"
+          },
+          "domainSeparator": "0xa900a8da6ffcc2a8699259fd814665215882b29e9a3e8252cf99cfa08c2df763",
+          "structHash": "0xe59e6fd2cfde16c4334884096e168f2426708279f18634d994dc26da3abe4f34",
+          "digest": "0x892baf30d593f8ea75fb726ea9e701574d1cccd887c7852227802cbcb37f49dd",
+          "signer": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+          "signature": "0x070785e8fc056453538f921682eb34fa81457fe017b7961e7c38708af9ed8fef7ed012d7c5df3e16831e8bb1b2bd2263795335f37f6a7e61823e9d98650dd7461b"
+        }
+      },
+      {
+        "label": "boundary-max",
+        "chainId": 97,
+        "invoice": {
+          "message": {
+            "a": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+            "b": "115792089237316195423570985008687907853269984665640564039457584007913129639934",
+            "jobId": "0xcb87aa5b4df2a227b441bab86fc0f6708f4e6365e4e460cd71d84ac656d6ceab",
+            "Cp": "0xc828d7286216378f61fc74d79a9e9e27b6172c1a187f987c62a1d61de9b12309",
+            "Cprice": "0x19f392840b55c7e290e17bc5968f0ead269c8c9350c7ab434c4b494e4324ba09",
+            "minTier": 4,
+            "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e"
+          },
+          "domainSeparator": "0x8e8e627dbc5809b6185279ae7759c1a4ca12adf02012695e3fc0ed76404bf3ab",
+          "structHash": "0x0bd8b7c07d7bbd9bd35445c9d7cad29714f63cd8438a68d327bb42cb2b4b79bc",
+          "digest": "0x9fe9e419c4190ac51195026c887cb5df67b71deace4538ed491225f8cdd733e9",
+          "digestViaViem": "0x9fe9e419c4190ac51195026c887cb5df67b71deace4538ed491225f8cdd733e9",
+          "signer": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+          "signature": "0x6c7e512f6d3e748a243b98b5eb50df858f4bca8611b1cc8ac8205603f7b6338d307743e660924c1ec854359636111f118f230a1e60e0d48e4f91193c40c8998b1b"
+        },
+        "rating": {
+          "verifyingContract": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+          "message": {
+            "a": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+            "b": "115792089237316195423570985008687907853269984665640564039457584007913129639934",
+            "jobId": "0xcb87aa5b4df2a227b441bab86fc0f6708f4e6365e4e460cd71d84ac656d6ceab",
+            "invoiceDigest": "0x9fe9e419c4190ac51195026c887cb5df67b71deace4538ed491225f8cdd733e9",
+            "nullifier": "0xb2c45f3735ca2d0d59230f433b602144764b82ac201490f72d22a7ac9b9c97c8",
+            "tier": 4,
+            "rating": 100,
+            "deadline": "18446744073709551615"
+          },
+          "domainSeparator": "0xa900a8da6ffcc2a8699259fd814665215882b29e9a3e8252cf99cfa08c2df763",
+          "structHash": "0x77195c11c4d808ace133532e458c1bd836d6051bd6c43a036807c1e66ba09587",
+          "digest": "0xa59251e7addb47b9a07c7fd847c36803120de45dc04e32b98d6bde62d0beaf7b",
+          "signer": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+          "signature": "0x0314e99326bd4a73bc187b4169e46e4332f164ccb5ddcecf892115f56d95ed0f50cb1af1aff4810d67c14c3b38d757f35f91a8b610618a2fbef061f140230ccc1b"
+        }
+      },
+      {
+        "label": "boundary-min",
+        "chainId": 97,
+        "invoice": {
+          "message": {
+            "a": "0",
+            "b": "1",
+            "jobId": "0xa3019e486b0bb32cb0c7e6208b3390d30446394e8c259a85fea87728b3cd2a96",
+            "Cp": "0xa8dd551d9e3d77961ae79621f4295828e602d3e69bdde1ad132950362e374937",
+            "Cprice": "0x38b4652df3b16c3b047515c5b39352d842224a14c030ff174073801b35bc12f5",
+            "minTier": 0,
+            "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e"
+          },
+          "domainSeparator": "0x8e8e627dbc5809b6185279ae7759c1a4ca12adf02012695e3fc0ed76404bf3ab",
+          "structHash": "0xb164fb12ca32baef47d2f8226458dfa1118c847cf680cd7c95b79988bf2e0db7",
+          "digest": "0x2674e4b0881ff22161a2e2180cfda5148fbd6ea93c04d4e49950127a975addf6",
+          "digestViaViem": "0x2674e4b0881ff22161a2e2180cfda5148fbd6ea93c04d4e49950127a975addf6",
+          "signer": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+          "signature": "0xcea2ecc66adf126ad1062d8cc3607214ca760d8d93a380597827a0bdc53a60ea3d8e1b17bb8967be00c875b890317d9d07da7353f8ddb5eecf3a29087c0b8d7b1c"
+        },
+        "rating": {
+          "verifyingContract": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+          "message": {
+            "a": "0",
+            "b": "1",
+            "jobId": "0xa3019e486b0bb32cb0c7e6208b3390d30446394e8c259a85fea87728b3cd2a96",
+            "invoiceDigest": "0x2674e4b0881ff22161a2e2180cfda5148fbd6ea93c04d4e49950127a975addf6",
+            "nullifier": "0xc3297ae51615d16e54ef1a7987331d27b86e347363b8aa3b0c8e02d2ac4199c6",
+            "tier": 0,
+            "rating": 0,
+            "deadline": "0"
+          },
+          "domainSeparator": "0xa900a8da6ffcc2a8699259fd814665215882b29e9a3e8252cf99cfa08c2df763",
+          "structHash": "0x93435ad8a1cebdf79191fbb114e7b6552fb58264dfe3d281268e1b76c9043873",
+          "digest": "0x08958edd940445e5a4fee5d8a9e1a5c2b5904395e2600cf890ca33c129004671",
+          "signer": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+          "signature": "0xfc62b05d28b43c67d48e6af48b5f9c989697423198dcf0e5948f86c559bfcf9855d9539faa22b7677749f0d8d1e4d6dc9680af88d6974ecbd71fe46717f344ed1c"
+        }
+      }
+    ]
+  },
+  "mainLog": {
+    "origin": "api.agentsonintents.com/log",
+    "size": 73,
+    "root": "8feb3996f8f5a9bfa918f9d8a692b71f250a55085f98eeb7153f0f4f27673f6b",
+    "witnessKey": "acc07f7509a7ec348ed05e3291bb125504dc02ff7c063e58facf63af7bf85bf8"
+  }
+}

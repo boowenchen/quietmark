@@ -1,0 +1,37 @@
+Compiling 7 files with Solc 0.8.30
+Solc 0.8.30 finished in 2.23s
+Compiler run successful!
+
+Ran 10 tests for test/verifier/HonkVerifier.t.sol:HonkVerifierTest
+[PASS] testFuzz_RejectsTamperedPublicInput(uint8,uint256) (runs: 256, μ: 138348, ~: 141823)
+[PASS] test_PackMatchesProverLayout() (gas: 4519)
+[PASS] test_RejectsEachTamperedPublicInput() (gas: 1489078)
+[PASS] test_RejectsNonZkProof() (gas: 17474)
+[PASS] test_RejectsOtherTiers() (gas: 555032)
+[PASS] test_RejectsTamperedProof() (gas: 1056693660)
+[PASS] test_RejectsTruncatedProof() (gas: 1783120)
+[PASS] test_RejectsUnreducedLimb() (gas: 138833)
+[PASS] test_RejectsWrongInputCount() (gas: 26725)
+[PASS] test_VerifiesRealProof() (gas: 755588)
+Logs:
+  verify gas (in-test, excluding calldata and tx base) 745973
+  proof bytes 9536
+
+Suite result: ok. 10 passed; 0 failed; 0 skipped; finished in 75.00ms (137.97ms CPU time)
+
+╭-----------------------------------------------------+-----------------+---------+--------+------------+---------╮
+| src/verifier/HonkVerifier.sol:HonkVerifier Contract |                 |         |        |            |         |
++=================================================================================================================+
+| Deployment Cost                                     | Deployment Size |         |        |            |         |
+|-----------------------------------------------------+-----------------+---------+--------+------------+---------|
+|                                                   0 |           17136 |         |        |            |         |
+|-----------------------------------------------------+-----------------+---------+--------+------------+---------|
+|                                                     |                 |         |        |            |         |
+|-----------------------------------------------------+-----------------+---------+--------+------------+---------|
+| Function Name                                       | Min             | Avg     | Median | Max        | # Calls |
+|-----------------------------------------------------+-----------------+---------+--------+------------+---------|
+| verify                                              |             624 | 3841795 | 126751 | 1056227181 |     284 |
+╰-----------------------------------------------------+-----------------+---------+--------+------------+---------╯
+
+
+Ran 1 test suite in 94.32ms (75.00ms CPU time): 10 tests passed, 0 failed, 0 skipped (10 total tests)

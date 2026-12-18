@@ -1,0 +1,11 @@
+{
+  "origin": "api.agentsonintents.com/log",
+  "size": 9,
+  "root": "e96a33aa264c6bfb4c874f3190182e3cae9dcb8dc352e168a5640f626c297b0b",
+  "nonce": "9ca627ad0c2aa8bd1426c3f5591c688035a2436dccb0f322438a3eb660fa0ab1",
+  "payload": "{\"nonce\":\"9ca627ad0c2aa8bd1426c3f5591c688035a2436dccb0f322438a3eb660fa0ab1\",\"checkpoint\":\"api.agentsonintents.com/log\\n9\\n6WozqiZMa/tMh08xkBguPK6dy43DUuFopWQPYmwpews=\\n\"}",
+  "witnessSig": "b645dc2164add7c305f35f415c97bbaca6a9f913a9c1c895755249a3938baa332dfa50f0ccfb806d92fb1985ebd36b071e7998ea0e3f063269d6ceab8e46c109",
+  "witnessKey": "acc07f7509a7ec348ed05e3291bb125504dc02ff7c063e58facf63af7bf85bf8",
+  "expect": "reject",
+  "reason": "signed by a key other than the pinned witness key"
+}

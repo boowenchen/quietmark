@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "13",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:00:52.842Z\",\"evidenceHash\":\"b4cbf33f5be9ea49162133a9de836e6f12f83b7ba7a1eefbf6ba82ac2b08acd0\",\"resourceId\":\"op_7ZjuWn0rY3OQyol38yKIP6NAX5AJg5sNjMu-klxczFl\",\"salt\":\"01VPJIiVX1dU+ytwIuwLn3Jdo7q+62jBI/f1q7Tnrc8=\"}",
+    "terms": "{\"amount\":\"50000299\",\"asset\":\"nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near\",\"confidential\":true,\"intent_hash\":\"Hr5VeLKw3KTDNk1zAQdQNxPmcUpfXz6f7GLsBncPpV9t\",\"recipient\":\"3bd001f98842fdc5fd2557b5437ac87c8eaaf26c8d1fe097cc581dd4d98a4c56\",\"reference\":\"sha256:ee304f2eee46a4f5af4d171a68f9a258a8ecb7b54b590496e482289c64b30781\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "3bd001f98842fdc5fd2557b5437ac87c8eaaf26c8d1fe097cc581dd4d98a4c56",
+    "salt": "a5e26c058b83bbe582a8bcc47f118f091120d7b03c8267ff7d594bb087ebdd82",
+    "priceSalt": "92c784e2df6fd2a5ae7297dd4aaa123a824c8d658d86cfe582afd3dd3eca2582",
+    "asset": "nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near",
+    "amount": "50000299"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "9255",
+    "b": "26612",
+    "jobId": "2d584577d70c1aeec036324cd0a31ad47ad73f0e793ce2f0de7e29d70e083e12",
+    "tier": 2
+  },
+  "public": {
+    "entry": "0fd3ba6b8b29aa473037dd035f59e871eaf3d4db1687521eb9143976235cab93",
+    "R": "ee304f2eee46a4f5af4d171a68f9a258a8ecb7b54b590496e482289c64b30781",
+    "Cp": "7c9b971381cd963d60bf7a67ba38629c411e4d5a2332f13827a3ea7fbfd06b27",
+    "Cprice": "923ce069fef8a03a275f66c0a49c2dbf7036f40bcb8205c4367d48689f46d413",
+    "nullifier": "c2c19da3a8bc147cabe1ee89f5ef68bc23ff02d0e0cbb3aefcf2a39dc23903a9",
+    "minUnits": "10000000"
+  },
+  "expect": "accept",
+  "reason": "valid transfer, asset 4 (6 decimals), tier 2",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

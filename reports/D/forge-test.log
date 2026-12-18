@@ -1,0 +1,147 @@
+No files changed, compilation skipped
+
+Ran 3 tests for test/LiveHead.t.sol:LiveHeadTest
+[PASS] test_gas_inclusion_depth15() (gas: 71743)
+[PASS] test_live_head_accepted_after_17024() (gas: 2868348)
+[PASS] test_live_head_rejects_tampering() (gas: 1569946)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 27.93ms (23.00ms CPU time)
+
+Ran 4 tests for test/WitnessPayload.t.sol:WitnessPayloadTest
+[PASS] testFuzz_matches_cheatcode_encoders(bytes32,uint64,bytes32) (runs: 512, μ: 44065, ~: 43904)
+[PASS] test_matches_python_reference() (gas: 10249136)
+[PASS] test_origin_rules() (gas: 91040)
+[PASS] test_rebuilds_live_payload() (gas: 26468)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 254.08ms (302.39ms CPU time)
+
+Ran 10 tests for test/verifier/HonkVerifier.t.sol:HonkVerifierTest
+[PASS] testFuzz_RejectsTamperedPublicInput(uint8,uint256) (runs: 256, μ: 138000, ~: 141823)
+[PASS] test_PackMatchesProverLayout() (gas: 4519)
+[PASS] test_RejectsEachTamperedPublicInput() (gas: 1489078)
+[PASS] test_RejectsNonZkProof() (gas: 17474)
+[PASS] test_RejectsOtherTiers() (gas: 555032)
+[PASS] test_RejectsTamperedProof() (gas: 1056693660)
+[PASS] test_RejectsTruncatedProof() (gas: 1783120)
+[PASS] test_RejectsUnreducedLimb() (gas: 138833)
+[PASS] test_RejectsWrongInputCount() (gas: 26725)
+[PASS] test_VerifiesRealProof() (gas: 755588)
+Suite result: ok. 10 passed; 0 failed; 0 skipped; finished in 264.01ms (320.70ms CPU time)
+
+Ran 8 tests for test/RFC6962.t.sol:RFC6962Test
+[PASS] testFuzz_consistency_no_false_accept(uint64,uint64,bytes32,bytes32,bytes32[]) (runs: 512, μ: 23987, ~: 18582)
+[PASS] testFuzz_inclusion_no_false_accept(uint64,uint64,bytes32,bytes32[],bytes32) (runs: 512, μ: 24508, ~: 18387)
+[PASS] test_hashes_match_definitions() (gas: 12800)
+[PASS] test_inclusion_length_formula_small() (gas: 149441995)
+[PASS] test_live_17024_vectors() (gas: 1138625)
+[PASS] test_random_consistency() (gas: 190294297)
+[PASS] test_random_inclusion() (gas: 160720887)
+[PASS] test_size_zero_and_single_leaf() (gas: 89017)
+Suite result: ok. 8 passed; 0 failed; 0 skipped; finished in 1.18s (2.46s CPU time)
+
+Ran 18 tests for test/WitnessedLogClient.t.sol:WitnessedLogClientTest
+[PASS] test_constructor_rejects_bad_inputs() (gas: 4264)
+[PASS] test_constructor_state() (gas: 67634)
+[PASS] test_equal_size_different_root_rejected() (gas: 919104)
+[PASS] test_equal_size_same_root_is_noop() (gas: 1209269)
+[PASS] test_fork_after_divergence_rejected_by_consistency() (gas: 1424467)
+[PASS] test_fork_before_divergence_then_equivocation_freezes() (gas: 2405948)
+[PASS] test_gas_mock() (gas: 1047035)
+[PASS] test_initial_empty_tree() (gas: 798618)
+[PASS] test_invalid_consistency_rejected() (gas: 1177193)
+[PASS] test_invalid_signatures_rejected() (gas: 69995561)
+[PASS] test_live_message_and_noop_resubmission() (gas: 1047427)
+[PASS] test_origin_lengths_roundtrip() (gas: 50561)
+[PASS] test_reportEquivocation_needs_two_signed_different_roots() (gas: 2126777)
+[PASS] test_stale_head_rejected() (gas: 579090)
+[PASS] test_submit_chain_through_every_size() (gas: 9783226)
+[PASS] test_submit_jump_and_pairs() (gas: 9285248)
+[PASS] test_verifyInclusion_through_heads() (gas: 10940436)
+[PASS] test_verifyInclusion_works_when_frozen() (gas: 10405268)
+Suite result: ok. 18 passed; 0 failed; 0 skipped; finished in 1.19s (673.71ms CPU time)
+
+Ran 26 tests for test/ratings/QuietmarkRatings.t.sol:QuietmarkRatingsTest
+[PASS] test_assetAndTierTables() (gas: 71573)
+[PASS] test_boundsAndMalleabilityAndKeyManagement() (gas: 16957328)
+[PASS] test_eip712AndReferenceMatchCrossLanguageVectors() (gas: 398793)
+[PASS] test_equivocationFreezes() (gas: 25936793)
+[PASS] test_invalidInclusionRejected() (gas: 14965999)
+[PASS] test_jobSingleUse() (gas: 29251310)
+[PASS] test_mirrorOutOfGasKeepsRating() (gas: 43039085)
+[PASS] test_noAmountOnChain() (gas: 30746780)
+[PASS] test_noInvoiceRejected() (gas: 14134507)
+[PASS] test_notEarliestHeadRejected() (gas: 31723889)
+[PASS] test_nullifierSingleUse() (gas: 15580770)
+[PASS] test_operatorApprovalOnlyBlocksMirror() (gas: 15156100)
+[PASS] test_priceMismatchRejected() (gas: 14134425)
+[PASS] test_retryMirrorEdgeCases() (gas: 15525660)
+[PASS] test_retryMirrorRecoversFromLowGasFrontRun() (gas: 13950527)
+[PASS] test_revocationDoesNotVoidPaidInvoices() (gas: 31936551)
+[PASS] test_revokedKeyAfterCutoffRejected() (gas: 30889641)
+[PASS] test_revokedKeyAtCutoffRejected() (gas: 30889804)
+[PASS] test_revokedKeyBeforeCutoffAccepted() (gas: 31961793)
+[PASS] test_revokedKeyBeforeGraceHeadArrivesAccepted() (gas: 15209974)
+[PASS] test_sameOwnerRejected() (gas: 14175073)
+[PASS] test_selfRatingRejected() (gas: 28908968)
+[PASS] test_submissionCannotBeAlteredAndRecordsOnce() (gas: 18051741)
+[PASS] test_wocRealProofsEndToEnd() (gas: 10728908)
+[PASS] test_wrongPayeeRejected() (gas: 14213963)
+[PASS] test_zeroWalletAfterTransfer() (gas: 17273798)
+Suite result: ok. 26 passed; 0 failed; 0 skipped; finished in 1.19s (2.04s CPU time)
+
+Ran 13 tests for test/Ed25519.t.sol:Ed25519Test
+[PASS] testFuzz_arbitrary_inputs_never_accept(bytes32,bytes32,bytes32,bytes) (runs: 512, μ: 70859, ~: 11300)
+[PASS] testFuzz_live_bitflip(uint16) (runs: 512, μ: 412049, ~: 422663)
+[PASS] test_differential_vs_openssl() (gas: 109784747)
+[PASS] test_gas_live_witness() (gas: 980445)
+[PASS] test_live_witness_signature() (gas: 7493136)
+[PASS] test_rejects_S_not_below_L() (gas: 567529)
+[PASS] test_rejects_bad_public_keys() (gas: 1491696)
+[PASS] test_rejects_mixed_order_key() (gas: 151970)
+[PASS] test_rejects_mixed_order_table_collision_key() (gas: 267605)
+[PASS] test_rejects_noncanonical_and_small_order_R() (gas: 6477874)
+[PASS] test_rfc8032_vectors() (gas: 4092795)
+[PASS] test_weak_key_with_small_order_R_rejected() (gas: 1550840)
+[PASS] test_wycheproof_vectors() (gas: 53943579)
+Suite result: ok. 13 passed; 0 failed; 0 skipped; finished in 1.78s (4.23s CPU time)
+
+Ran 1 test for test/ratings/QuietmarkRatings.invariant.t.sol:QuietmarkRatingsInvariantTest
+[PASS]
+QuietmarkRatingsInvariantTest invariants:
+[PASS] invariant_mirrorFailureNeverRevertsStoredRating
+[PASS] invariant_noRatingWithoutEveryCheck
+[PASS] invariant_nullifierAndJobSingleUse
+ QuietmarkRatingsInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-------------------------+------------------+-------+---------+----------╮
+| Contract                | Selector         | Calls | Reverts | Discards |
++=========================================================================+
+| QuietmarkRatingsHandler | freezeLogClient  | 552   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitBadChecks  | 493   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | submitValid      | 510   | 0       | 0        |
+|-------------------------+------------------+-------+---------+----------|
+| QuietmarkRatingsHandler | toggleMirrorMode | 493   | 0       | 0        |
+╰-------------------------+------------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 2.85s (2.77s CPU time)
+
+Ran 1 test for test/WitnessedLogClient.invariant.t.sol:WitnessedLogClientInvariantTest
+[PASS]
+WitnessedLogClientInvariantTest invariants:
+[PASS] invariant_frozen_terminal
+[PASS] invariant_heads_consistent
+[PASS] invariant_monotonic_and_signed
+[PASS] invariant_no_two_roots_for_one_size
+ WitnessedLogClientInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-----------+----------+-------+---------+----------╮
+| Contract  | Selector | Calls | Reverts | Discards |
++===================================================+
+| C1Handler | report   | 345   | 0       | 0        |
+|-----------+----------+-------+---------+----------|
+| C1Handler | submit   | 1703  | 0       | 0        |
+╰-----------+----------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 4.72s (4.20s CPU time)
+
+Ran 9 test suites in 4.74s (13.46s CPU time): 84 tests passed, 0 failed, 0 skipped (84 total tests)

@@ -1,0 +1,40 @@
+services:
+  quietmark-relayer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: quietmark-relayer
+    restart: unless-stopped
+    mem_limit: 128m
+    memswap_limit: 128m
+    cpus: "0.5"
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:size=16m
+    ports:
+      - "127.0.0.1:8787:8787"
+    environment:
+      NODE_ENV: production
+      NODE_OPTIONS: "--max-old-space-size=96"
+      HOST: "0.0.0.0"
+      PORT: "8787"
+      QM_MODE: "${QM_MODE:-fixture}"
+      QM_AGENT_API_BASE: "${QM_AGENT_API_BASE:-https://api.agentsonintents.com}"
+      QM_LOG_BASE: "${QM_LOG_BASE:-https://log.agentsonintents.com}"
+      QM_BSC_RPC: "${QM_BSC_RPC:-https://bsc-testnet-rpc.publicnode.com}"
+      QM_POLL_INTERVAL_MS: "${QM_POLL_INTERVAL_MS:-60000}"
+      QM_HTTP_TIMEOUT_MS: "${QM_HTTP_TIMEOUT_MS:-15000}"
+      QM_C1_ADDRESS: "${QM_C1_ADDRESS:-}"
+      QM_C3_ADDRESS: "${QM_C3_ADDRESS:-}"
+      QM_DSTACK_VERIFIER_URL: "${QM_DSTACK_VERIFIER_URL:-}"
+      QM_EXPECTED_APP_ID: "${QM_EXPECTED_APP_ID:-}"
+      QM_EXPECTED_COMPOSE_HASH: "${QM_EXPECTED_COMPOSE_HASH:-}"
+      QM_EXPECTED_OS_IMAGE_HASH: "${QM_EXPECTED_OS_IMAGE_HASH:-}"
+      QM_ALLOW_STRUCTURAL_TDX: "${QM_ALLOW_STRUCTURAL_TDX:-}"
+    deploy:
+      resources:
+        limits:
+          memory: 128M
+          cpus: "0.5"

@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "17",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:01:10.119Z\",\"evidenceHash\":\"e6a8c93cf1c4d9083ebe24a37d7488c9766aa4fc5001f11b189ac1cd663c3ca5\",\"resourceId\":\"op_ypoSJKUcG25awhCrUPNXhqdk4ybDsCzU6BjfCNH2wQi\",\"salt\":\"Ir1ouaGDjOG4jWewoQ38NSYq2j5mBOSzwdAOfxdEj3U=\"}",
+    "terms": "{\"amount\":\"1000000000000000000\",\"asset\":\"nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near\",\"confidential\":true,\"intent_hash\":\"FF5xWhmx5MQFWJX3hka5xYjK3Ym6ZiS8bFShmobhFPNv\",\"recipient\":\"35b98122d974820956e2dd925910b1200ba1c83bef5c15c973cfcfd7389210b9\",\"reference\":\"sha256:f4570955aabc83bce5c72c2115aa9d8d42d3451a3b536f8b907dc551c608dd6c\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "35b98122d974820956e2dd925910b1200ba1c83bef5c15c973cfcfd7389210b9",
+    "salt": "abe5f4b28d1e23be94275b1f53f544dc10e1c6b5017d8e21215f6576a7f4a8a2",
+    "priceSalt": "044c631163f2d6fb1f19c3e73bf1669d8b8dfba78499c9d1d93fe5a764ed02e7",
+    "asset": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+    "amount": "1000000000000000000"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "6166",
+    "b": "28182",
+    "jobId": "bd5086d4e5397012ea37ca8b4a57c077d9dee9a60c4319abf38861f25deedf6b",
+    "tier": 1
+  },
+  "public": {
+    "entry": "24ecb2f64bd73dce554d0ff2657cb7c42faaec90e0fb7fc43d24b0cd7b005120",
+    "R": "f4570955aabc83bce5c72c2115aa9d8d42d3451a3b536f8b907dc551c608dd6c",
+    "Cp": "f874a5fe07e885001d275d5f8cf24c90f56782be230ede2878b7d7e84f961099",
+    "Cprice": "14edcea9a882abce43419b99c8877a25df50ba2ea2d569b235555754d56c5bc2",
+    "nullifier": "c3b001dd4c796f71031835d39bbcb1a9401f910e65ab26369a816a9820e44a95",
+    "minUnits": "1000000"
+  },
+  "expect": "accept",
+  "reason": "amount equals the tier 1 threshold exactly (18-decimal asset)",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

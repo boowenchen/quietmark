@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "65",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:04:21.660Z\",\"evidenceHash\":\"abababababababababababababababababababababababababababababababab\",\"resourceId\":\"op_4Yr6RV6nIG7zH8wLORK1aXw1Mz35sIaTn01EFAja3rI\",\"salt\":\"gfSM6X0nimDYVIycg7adHKF0AxXIjCTOvW95+tztmhQ=\"}",
+    "terms": "{\"amount\":\"20962\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"receipt_hash\":\"EaHNzq7yQvYvmnDc8GmhGTK372VA5K1JS1653T19deoA\",\"recipient\":\"a2721d266403e203b7fac0a6a2e2693ccecd4830d813692e169fcb09eb9e4107\",\"reference\":\"sha256:99e00c47261b3e0cf6947cd5cd5aefaf684b5c1e41fa962b7f7a4e4b6dd30920\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "a2721d266403e203b7fac0a6a2e2693ccecd4830d813692e169fcb09eb9e4107",
+    "salt": "c69513951286a01e350e1a88eb1e96fa856d5aeb138dc3233b688fc1a75aa348",
+    "priceSalt": "b2d4858c7868a844e46c16e3d73497f398975a65cb873a182efe8169b3de374f",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "20962"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "1994",
+    "b": "28121",
+    "jobId": "c33d278cec83b885cce5cdaad7134112310b8e0e79e62732c1010be9433a2670",
+    "tier": 0
+  },
+  "public": {
+    "entry": "b9bc71bd9b8925330826d928e5c3095093ebb103c8f324db94e8fd9047260a78",
+    "R": "99e00c47261b3e0cf6947cd5cd5aefaf684b5c1e41fa962b7f7a4e4b6dd30920",
+    "Cp": "2caf106eedbcb4ab322afcb5e71f30a119f39939d5fb65814029488c3f4b5e5b",
+    "Cprice": "f2deba55bbf04a89d70ffdfc2984d82a68e7ace6d07992b8fa7644ea3d7b5d19",
+    "nullifier": "bd5b559274c7db6b2d7cd8983006bc79e12238ce716ae6975878e484ba4106a3",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.3: evidenceHash = hex(SHA-256(terms)); opening commits to other terms",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: the terms are not what the opening committed",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

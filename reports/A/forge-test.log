@@ -1,0 +1,83 @@
+No files changed, compilation skipped
+
+Ran 3 tests for test/LiveHead.t.sol:LiveHeadTest
+[PASS] test_gas_inclusion_depth15() (gas: 72094)
+[PASS] test_live_head_accepted_after_17024() (gas: 2868348)
+[PASS] test_live_head_rejects_tampering() (gas: 1569946)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 27.39ms (23.15ms CPU time)
+
+Ran 18 tests for test/WitnessedLogClient.t.sol:WitnessedLogClientTest
+[PASS] test_constructor_rejects_bad_inputs() (gas: 4264)
+[PASS] test_constructor_state() (gas: 67634)
+[PASS] test_equal_size_different_root_rejected() (gas: 919104)
+[PASS] test_equal_size_same_root_is_noop() (gas: 1209269)
+[PASS] test_fork_after_divergence_rejected_by_consistency() (gas: 1424467)
+[PASS] test_fork_before_divergence_then_equivocation_freezes() (gas: 2405948)
+[PASS] test_gas_mock() (gas: 1047035)
+[PASS] test_initial_empty_tree() (gas: 798618)
+[PASS] test_invalid_consistency_rejected() (gas: 1177193)
+[PASS] test_invalid_signatures_rejected() (gas: 69995561)
+[PASS] test_live_message_and_noop_resubmission() (gas: 1047427)
+[PASS] test_origin_lengths_roundtrip() (gas: 50561)
+[PASS] test_reportEquivocation_needs_two_signed_different_roots() (gas: 2126777)
+[PASS] test_stale_head_rejected() (gas: 579090)
+[PASS] test_submit_chain_through_every_size() (gas: 9783226)
+[PASS] test_submit_jump_and_pairs() (gas: 9285248)
+[PASS] test_verifyInclusion_through_heads() (gas: 10940436)
+[PASS] test_verifyInclusion_works_when_frozen() (gas: 10405268)
+Suite result: ok. 18 passed; 0 failed; 0 skipped; finished in 1.13s (730.80ms CPU time)
+
+Ran 8 tests for test/RFC6962.t.sol:RFC6962Test
+[PASS] testFuzz_consistency_no_false_accept(uint64,uint64,bytes32,bytes32,bytes32[]) (runs: 512, μ: 25209, ~: 19992)
+[PASS] testFuzz_inclusion_no_false_accept(uint64,uint64,bytes32,bytes32[],bytes32) (runs: 512, μ: 25778, ~: 20940)
+[PASS] test_hashes_match_definitions() (gas: 12800)
+[PASS] test_inclusion_length_formula_small() (gas: 149441995)
+[PASS] test_live_17024_vectors() (gas: 1141082)
+[PASS] test_random_consistency() (gas: 190294297)
+[PASS] test_random_inclusion() (gas: 160720887)
+[PASS] test_size_zero_and_single_leaf() (gas: 89017)
+Suite result: ok. 8 passed; 0 failed; 0 skipped; finished in 1.56s (4.01s CPU time)
+
+Ran 4 tests for test/WitnessPayload.t.sol:WitnessPayloadTest
+[PASS] testFuzz_matches_cheatcode_encoders(bytes32,uint64,bytes32) (runs: 512, μ: 44213, ~: 44135)
+[PASS] test_matches_python_reference() (gas: 10249136)
+[PASS] test_origin_rules() (gas: 91040)
+[PASS] test_rebuilds_live_payload() (gas: 26468)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 1.56s (1.62s CPU time)
+
+Ran 12 tests for test/Ed25519.t.sol:Ed25519Test
+[PASS] testFuzz_arbitrary_inputs_never_accept(bytes32,bytes32,bytes32,bytes) (runs: 512, μ: 81121, ~: 141489)
+[PASS] testFuzz_live_bitflip(uint16) (runs: 512, μ: 423331, ~: 434457)
+[PASS] test_differential_vs_openssl() (gas: 113859175)
+[PASS] test_gas_live_witness() (gas: 1016209)
+[PASS] test_live_witness_signature() (gas: 7705428)
+[PASS] test_rejects_S_not_below_L() (gas: 615477)
+[PASS] test_rejects_bad_public_keys() (gas: 1527482)
+[PASS] test_rejects_mixed_order_key() (gas: 163955)
+[PASS] test_rejects_noncanonical_and_small_order_R() (gas: 7029276)
+[PASS] test_rfc8032_vectors() (gas: 4210735)
+[PASS] test_weak_key_with_small_order_R_rejected() (gas: 410408)
+[PASS] test_wycheproof_vectors() (gas: 56194371)
+Suite result: ok. 12 passed; 0 failed; 0 skipped; finished in 1.59s (5.88s CPU time)
+
+Ran 1 test for test/WitnessedLogClient.invariant.t.sol:WitnessedLogClientInvariantTest
+[PASS]
+WitnessedLogClientInvariantTest invariants:
+[PASS] invariant_frozen_terminal
+[PASS] invariant_heads_consistent
+[PASS] invariant_monotonic_and_signed
+[PASS] invariant_no_two_roots_for_one_size
+ WitnessedLogClientInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭-----------+----------+-------+---------+----------╮
+| Contract  | Selector | Calls | Reverts | Discards |
++===================================================+
+| C1Handler | report   | 345   | 0       | 0        |
+|-----------+----------+-------+---------+----------|
+| C1Handler | submit   | 1703  | 0       | 0        |
+╰-----------+----------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 6.72s (6.12s CPU time)
+
+Ran 6 test suites in 6.75s (12.58s CPU time): 46 tests passed, 0 failed, 0 skipped (46 total tests)
+exit 0

@@ -1,0 +1,39 @@
+
+> test
+> node --test --test-timeout=300000 "packages/*/test/*.test.ts"
+
+✔ differential: official SDK accepts every generated receipt and rejects every tampered one (10364.8785ms)
+✔ every head fixture: witness signature verifies exactly when expect is accept; payload matches fields (1195.3057ms)
+✔ equivocation heads: same size, different roots, both valid (196.8266ms)
+✔ live head fixture is signed by the real NEAR witness key (142.0469ms)
+✔ consistency and inclusion fixtures verify (own verifiers) and bad ones fail (1894.9344ms)
+✔ receipt fixtures: labels agree with the reference checker and the official SDK; derived values recompute (2337.7108ms)
+✔ max-length fixture really is at the circuit bounds (3.0745ms)
+✔ EIP-712 vectors: signatures recover to the signers (392.4063ms)
+✔ fixtures are reproducible: regenerating gives identical files (29875.3272ms)
+✔ local HTTP server: official witness check over fetch stub-free HTTP is not possible (https only), tiles and verifyForPayee work (800.5784ms)
+✔ witness path of the official SDK: pinned key, nonce, origin all enforced (115.3648ms)
+✔ publish writes tiles that the reader accepts for partial and full sizes (646.5818ms)
+✔ MerkleTree proofs verify with an independent RFC 9162 verifier for all sizes up to 70 (848.3425ms)
+✔ verifiers can fail: tampered proofs are rejected (1.1144ms)
+✔ live log 17,024: tree rebuilt from public entries gives the signed root; tiles are byte-identical (1037.9499ms)
+✔ tile path helpers match the SDK grammar (0.3053ms)
+✔ entry, leaf, node follow RFC 6962 with node:crypto (70.9125ms)
+✔ Cp, Cprice, nullifier match hand-built preimages (2.5645ms)
+✔ R matches a hand-built abi.encode (six 32-byte words) (7.4651ms)
+✔ golden values (also confirmed with Foundry cast and Python, see reports/C/crosscheck-cast.txt) (1.3101ms)
+✔ tier table and thresholds (3.0166ms)
+✔ public inputs: 11 fields, hi/lo big-endian, order fixed (0.6052ms)
+✔ EIP-712 Invoice digest equals a hand-built keccak construction (71.9487ms)
+✔ EIP-712 PaidRating digest equals a hand-built construction and binds the contract (7.0134ms)
+✔ payInvoice sends exactly the invoiced transfer with the computed reference (stub) (5.7928ms)
+✔ buildTransferRequest refuses amounts the circuit cannot take (1.9099ms)
+✔ verifyForPayee exported (0.2521ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 48819.9585

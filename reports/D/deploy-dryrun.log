@@ -1,0 +1,42 @@
+Compiling 41 files with Solc 0.8.30
+Solc 0.8.30 finished in 5.30s
+Compiler run successful!
+Script ran successfully.
+
+== Return ==
+logClient: contract WitnessedLogClient 0x58eaa5F9A961C7d98b2EA5D6A7d69C4d15994Fb0
+verifier: contract HonkVerifier 0x6D4B674131bF30DE8018A320fE2AD171A1C09653
+ratings: contract QuietmarkRatings 0x08B16b78495E012D165f77388f3BFc4e17799205
+
+== Logs ==
+  chainId 97
+  WitnessedLogClient 0x58eaa5F9A961C7d98b2EA5D6A7d69C4d15994Fb0
+  HonkVerifier 0x6D4B674131bF30DE8018A320fE2AD171A1C09653
+  QuietmarkRatings 0x08B16b78495E012D165f77388f3BFc4e17799205
+  ERC8004 Identity 0x8004A818BFB912233c491871b3d84c89A494BD9e
+  ERC8004 Reputation 0x8004B663056A597Dffe9eCcC1965A193B7388713
+  initialSize 17076
+  0xa4a32bf14d1b942806f61248b79de2f2079eede6b286c8d53798eaaca8efd872
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 97
+
+Estimated max fee per gas: 0.000000001 gwei
+Estimated base fee per gas: 0 gwei
+Estimated max priority fee per gas: 0.000000001 gwei
+
+Estimated total gas used for script: 12551309
+
+Estimated amount required: 0.000000000012551309 BNB
+
+==========================
+
+SIMULATION COMPLETE. To broadcast these transactions, add --broadcast and wallet configuration(s) to the previous command. See forge script --help for more.
+
+Transactions saved to: contracts/broadcast/DeployQuietmark.s.sol/97/dry-run/run-latest.json
+
+Sensitive values saved to: contracts/cache/DeployQuietmark.s.sol/97/dry-run/run-latest.json
+

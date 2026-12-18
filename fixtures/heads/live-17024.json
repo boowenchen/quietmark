@@ -1,0 +1,11 @@
+{
+  "origin": "api.agentsonintents.com/log",
+  "size": 17024,
+  "root": "250bec8f33d7e8eded6c754c5f4fb5eadcf585db2c672056f688b2ce3f5e6bc2",
+  "nonce": "2729dd98fc0267d8e36d48c771862fe55fe6e2329f09e6326b1a584cf3baf0fa",
+  "payload": "{\"nonce\":\"2729dd98fc0267d8e36d48c771862fe55fe6e2329f09e6326b1a584cf3baf0fa\",\"checkpoint\":\"api.agentsonintents.com/log\\n17024\\nJQvsjzPX6O3tbHVMX0+16tz1hdssZyBW9oiyzj9ea8I=\\n\"}",
+  "witnessSig": "ea2a2662281ca6697f3df415c390058caddccbb375c0c9c89f2275049bb3968baf8186d9e2c9adc37b9950597633403254ff7812413207b4097d0fac68d23b0c",
+  "witnessKey": "598165a18b588f504e159c0e2573d73983ae22bf15cf80d36902276d63a11101",
+  "expect": "accept",
+  "reason": "live witness head of api.agentsonintents.com/log, captured 2026-12-18"
+}

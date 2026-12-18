@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "14",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:00:58.525Z\",\"evidenceHash\":\"8251b0bd940533c8f476fdd95616b81c5b65755e860a44cae34789f65d0c19b1\",\"resourceId\":\"op_QvuyRohRuE9pE9tNUITTCKkok4Te9mvul7cMAe1ojny\",\"salt\":\"r7SFI3dv+BCXm36dal7WvIp3s+bse+anRp7pyjPXuek=\"}",
+    "terms": "{\"amount\":\"5000000377\",\"asset\":\"nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near\",\"confidential\":true,\"destination_tx_hash\":\"G4A86qq2B92EUSkDt3AHQCBmUWK1gZgaeZMtQaSsd3w6\",\"recipient\":\"97049d937b19ffcdf1aebd621c821123246dbb90b3302b81433e9e06866ccfa9\",\"reference\":\"sha256:5f980544027a49b85142cf7ab577604bc24cee94c41955da011531882216ec82\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "97049d937b19ffcdf1aebd621c821123246dbb90b3302b81433e9e06866ccfa9",
+    "salt": "dc941b0bbcb223c2286ffa95f8096b4610a5bc3bfde4026734961b7d1015e2c9",
+    "priceSalt": "82656068e399d48107ed8569df9157665eb09736d089451b01ecf579f66d740c",
+    "asset": "nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near",
+    "amount": "5000000377"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "3042",
+    "b": "23320",
+    "jobId": "80dddf1611ca2e5ffbde31288b1b6e10bbd67d0342db3c737d90daac7b49ab75",
+    "tier": 4
+  },
+  "public": {
+    "entry": "7e362210075c8c8fe93fe132d5a7acd1c7b704ec25c9ca92d48a9ae90ffbd07e",
+    "R": "5f980544027a49b85142cf7ab577604bc24cee94c41955da011531882216ec82",
+    "Cp": "6590f8d311cfa3b856f4e78b910da63658906a5f9fb15506d746ade3602fe5b8",
+    "Cprice": "2d1e89c83da19dc6df65e2c1bfc899d3d3b3d9612ef5ceba22bc05d1030d7de9",
+    "nullifier": "7cb87fb186de898232a558457d1ba1cc5123c2bc0822d87b48cab4e329aa5f7f",
+    "minUnits": "1000000000"
+  },
+  "expect": "accept",
+  "reason": "valid transfer, asset 4 (6 decimals), tier 4",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

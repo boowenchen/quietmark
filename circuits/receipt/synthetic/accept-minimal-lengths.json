@@ -1,0 +1,34 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "mock.quietmark.test/log",
+    "leaf_index": "7",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"1\",\"evidenceHash\":\"1630f853df3b69a25c5a40fd2bcaaefb168bcb67dd5261b1517b0bd7eba4f428\",\"resourceId\":\"x\",\"salt\":\"27i9hpKNYeIjO/2UzhmOHvMBna+YwxBw774xvCcoA0I=\"}",
+    "terms": "{\"amount\":\"10000\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"recipient\":\"a\",\"reference\":\"sha256:e24cd184a41e1af469db826fe031e1d8b2215e8d01e5f443217ee291933ae4ce\",\"tx_hash\":\"z\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "a",
+    "salt": "917054e640cf89e1431b756db0551c0a9f1cc1ffe39e1c81af70bb1c9ef05a00",
+    "priceSalt": "c2275eb91bd81ee2ed3ea3f411d1435e908255402c3195df57ed923330b05fb2",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "10000"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "41",
+    "b": "42",
+    "jobId": "bad33ad023185be606f35cc6db1d1fedc5d7a93f1b9486efa96a6259b2d997f4",
+    "tier": 0
+  },
+  "public": {
+    "entry": "e4c731cf983a4facfc8e1488df80a5ce7ffa35044a7158c466b06b5a4819d45e",
+    "R": "e24cd184a41e1af469db826fe031e1d8b2215e8d01e5f443217ee291933ae4ce",
+    "Cp": "97d66b1d72e30fcbcd9ed74683a7d334ec58017d035e736df23698953c4c4043",
+    "Cprice": "fa38177b992951bb1f580373595eb2f0f4c6258fbae93b364fdf4c5d884defee",
+    "nullifier": "014219906f9684547658021d42d257137928c4067f2043e954ade9622d02b954",
+    "minUnits": "10000"
+  },
+  "expect": "accept",
+  "reason": "one-byte createdAt, resourceId, recipient and settlement hash; NEAR USDT at tier 0"
+}

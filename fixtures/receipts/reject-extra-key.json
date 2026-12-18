@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "41",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:02:44.080Z\",\"evidenceHash\":\"d86065354b18d88931a8d6b09f2108f7c80cbe6fabc4c48d7a170d8b17a2de6d\",\"resourceId\":\"op_jxhhpLIEkrZ7HKKgf5TEBhjxdixyGQZy9aKivwYDjGT\",\"salt\":\"nHoH/upjIKwYf3711giz7RB6HRFM0b9jMQFNCZL5hM4=\"}",
+    "terms": "{\"amount\":\"70830\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"note\":\"x\",\"recipient\":\"48fce49d824bdb49cf74a82bf78add866ce8fb8b66648e4993302e09c6c21d6c\",\"reference\":\"sha256:51d78b255a8895a680ba432efc9a18d65c0eaa375dbb0c7748d40082ca7128a3\",\"tx_hash\":\"dJiXPCsRnbJfYH2qgnwTywaRr6DMZWZgLkdeuM9shV9\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "48fce49d824bdb49cf74a82bf78add866ce8fb8b66648e4993302e09c6c21d6c",
+    "salt": "741459c00225edcd7035fc75ecc46c40bb1598084cbc6964f3720fdab5dbefc5",
+    "priceSalt": "e067f66d82a68e55795f0409cf5c71a0702a47407acc54495f48f4c334146eaf",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "70830"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "6550",
+    "b": "22488",
+    "jobId": "d824884548b3a33424e17e610bb1c3ef44bfee2da3c7c9eb274c7d122d652486",
+    "tier": 0
+  },
+  "public": {
+    "entry": "adda4e807886a04c4be290cd3e9ecff6a5ef7222a2d0297985f53a28064fb517",
+    "R": "51d78b255a8895a680ba432efc9a18d65c0eaa375dbb0c7748d40082ca7128a3",
+    "Cp": "e253671e17b32c476fbca6bc1406110a3a8d3b4581984d5b234b6448623838e4",
+    "Cprice": "9f69155969940e131e6b3752bb555c76c49962333c36a7ccf751c3908ee6d65c",
+    "nullifier": "ef4d85d94c47a6587632369da297a4030a7589e115aa6aefb950b023e157d7eb",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.4: keys from the transfer allowlist; extra key `note`",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: the transfer's note is not allowed",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

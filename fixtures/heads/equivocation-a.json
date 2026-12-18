@@ -1,0 +1,11 @@
+{
+  "origin": "api.agentsonintents.com/log",
+  "size": 9,
+  "root": "e96a33aa264c6bfb4c874f3190182e3cae9dcb8dc352e168a5640f626c297b0b",
+  "nonce": "f1645d87f29bf3a33cc4c7f24296c79015968d1ed80ab369e8a24026a6c151b3",
+  "payload": "{\"nonce\":\"f1645d87f29bf3a33cc4c7f24296c79015968d1ed80ab369e8a24026a6c151b3\",\"checkpoint\":\"api.agentsonintents.com/log\\n9\\n6WozqiZMa/tMh08xkBguPK6dy43DUuFopWQPYmwpews=\\n\"}",
+  "witnessSig": "553894da74e25f3c28f8641cc75edc63632931377b2ddf4c6d1f71df8cdf744a6a4243f1923af0eaec614a062cdd20dccc4eb8eaf847a244daed814c26f3230a",
+  "witnessKey": "acc07f7509a7ec348ed05e3291bb125504dc02ff7c063e58facf63af7bf85bf8",
+  "expect": "accept",
+  "reason": "valid head; same size as equivocation-b with a different root"
+}

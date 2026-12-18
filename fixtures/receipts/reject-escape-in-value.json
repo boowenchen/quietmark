@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "39",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:02:37.824Z\",\"evidenceHash\":\"7c3fbed443d43bb65b8b4942d677433d6fc2b2bde41e164e80feb089a006e6f3\",\"resourceId\":\"op_nnwNQe_Ynlpul4Z2IH6sEq377uerr5aSKXUQzeDo9jO\",\"salt\":\"p+7v+v4QItzpzWeKcpRJUPLmOzYsmkGUNyKSRJG5S+A=\"}",
+    "terms": "{\"amount\":\"50942\",\"asset\":\"\\u006eep141:usdt.tether-token.near\",\"confidential\":true,\"destination_tx_hash\":\"3oGXRgxcMvz1M4wzivqtPhFAbAdjDipeC6zDKsuyuk8p\",\"recipient\":\"36ac3695809b366843a3d18684a673dae78e3056c1184dbdcdb1a01ebdd6e1c4\",\"reference\":\"sha256:b28abd65f784aa5ebddb492c4a8b88ba4c1a2796dd1a29ba8fbd3d6043b0772c\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "36ac3695809b366843a3d18684a673dae78e3056c1184dbdcdb1a01ebdd6e1c4",
+    "salt": "7551188d5bc23da1bd25a4b932e86ae10cd0c90c7c204ce2ea477f8cf71ba08a",
+    "priceSalt": "8a4f0f76530cbd339ff4998dec648e00059380cb7fe712ebe4ede79f3c76433d",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "50942"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "7671",
+    "b": "21780",
+    "jobId": "165ba29e0088a4b0e42a8e4c84d62a5b6741671eeb52bd7950d303f50d69acc8",
+    "tier": 0
+  },
+  "public": {
+    "entry": "1cc688d4d99a21e156f0a03fce23dea73655eb3c89ecc36e379c71980c6d45ea",
+    "R": "b28abd65f784aa5ebddb492c4a8b88ba4c1a2796dd1a29ba8fbd3d6043b0772c",
+    "Cp": "1cff031f0a212945a31068d5624725f7db55fc3cca27b1fb2c55f37e20294cde",
+    "Cprice": "c09a48088486a93b2fc4fedc107f17de916a1d30242182dd6f13c299fbf55cfb",
+    "nullifier": "23685dff10eea5d4a7976cb8092a980e5dc033a1928da17c4756b3cf7a68b9b5",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.4: string values without backslash; `asset` written with a \\u escape that decodes to the same text",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

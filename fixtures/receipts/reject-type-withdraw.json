@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "44",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:02:56.029Z\",\"evidenceHash\":\"0104e3d426c6bbfd881b86face7d99d864ec220264d79a9b2bc15feac42343a8\",\"resourceId\":\"op_eiYvRTtJ4k08m8NwUbG4nQmknbCEWrqZZBYSNhftube\",\"salt\":\"I3fp7CjQLT6pSZ/ic7q9znOOPtyPG5e9FvIhH50ukPc=\"}",
+    "terms": "{\"amount\":\"30492\",\"asset\":\"nep141:usdt.tether-token.near\",\"chain\":\"near\",\"confidential\":true,\"intent_hash\":\"9r39fsncdDW3gXcTd95zoNxtMgYAdPd8s5QzuVR5nv9F\",\"recipient\":\"a1031d5c561af4b8a0ad831c9024f285a56ca54bf64f37312b9cc3361215c6b3\",\"reference\":\"sha256:e90e55abc7dacab3da7928c9db375e26e64b527c99139e293354c93c1180e136\",\"type\":\"withdraw\"}"
+  },
+  "private": {
+    "recipient": "a1031d5c561af4b8a0ad831c9024f285a56ca54bf64f37312b9cc3361215c6b3",
+    "salt": "f876b302ad80535d0ddb8e909e13d55cc78e1712ef3456e95e55e8ace3d5bd49",
+    "priceSalt": "b1e9054d93efb7ca8702c12011eeae9cca6b29b5da0cdae481f21f99ff8d435f",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "30492"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "8289",
+    "b": "20149",
+    "jobId": "b68c6c7f306113e93ffc2d99c2d9431eeac5021da822ac0788c73b1bf58df6f2",
+    "tier": 0
+  },
+  "public": {
+    "entry": "a791579696d17286cacc34ea19524adf95d8afde8ccfbe61d8a367693145a330",
+    "R": "e90e55abc7dacab3da7928c9db375e26e64b527c99139e293354c93c1180e136",
+    "Cp": "3110571bbaa6bc8c3ecb4d0fcd08f6c5f3cb61b62b77f50f445061090dff6c1d",
+    "Cprice": "41318544b5b62b27452040811dc8e6ee88b017f286c643dd4a11b2871384191f",
+    "nullifier": "41c141836d6c434c94854e1aafa9a6a2471c953e75a95c16d7067c7a1939c8cf",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "SPEC 6.4: `type` is \"transfer\"; receipt is a withdraw",
+  "sdkVerdict": "reject",
+  "sdkError": "NoteError: the payment's chain is not the expected one",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

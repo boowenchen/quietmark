@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "19",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:01:16.318Z\",\"evidenceHash\":\"7300c41d7e246541c294ffd16ba380dc2e6f6d974f2902e1322bc47143f84002\",\"resourceId\":\"op_Up7xzLngnb8HpJPiCIXc993r34N57lK0FaOeEh9QimZ\",\"salt\":\"ImtF1LuHAAuDd87bDIZlVDhjTFJ9/FMV7oPlmdI9E0w=\"}",
+    "terms": "{\"amount\":\"10000000000000000000\",\"asset\":\"nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near\",\"confidential\":true,\"recipient\":\"09e727e858010a9fa84b2d78a59cf002214a32d8522d60f3e0076605afd506c9\",\"reference\":\"sha256:24a9126534f0b431c8a148cb6af85f0d3d654127f587fed17aed3265cfdd5ef2\",\"tx_hash\":\"3c6d9mDNpV29eG5HRcFWvxKVpbX71As1DJaBwTA7KdvY\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "09e727e858010a9fa84b2d78a59cf002214a32d8522d60f3e0076605afd506c9",
+    "salt": "70903b307c8f49951417af6cfe917d4bee10521c8ddf054a1197230fc69611b2",
+    "priceSalt": "aeb989ef08a451701f3d126144ab8edfaaaa49c29f29791f7a964caf23b1d09c",
+    "asset": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+    "amount": "10000000000000000000"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "2984",
+    "b": "21037",
+    "jobId": "424e182860803a7baa9b93f4e5579087b1f29646e749582a2c2bab33a8d8e681",
+    "tier": 2
+  },
+  "public": {
+    "entry": "436af9380659893eedaf16ae17f51d8c3ff333c8cc9c03a4a92d3537913b2879",
+    "R": "24a9126534f0b431c8a148cb6af85f0d3d654127f587fed17aed3265cfdd5ef2",
+    "Cp": "5132d7743b40fc061e32cc676104fd1c58b408755b9f91208b419a90c9173ee6",
+    "Cprice": "865a9a84f0cdd5ad6432a4ff36c69769095a226116b65e470217d1043fd7b383",
+    "nullifier": "e4e2677ee5c2dcfe68218d05faed034764addae43475370bb63d10b7c22f451b",
+    "minUnits": "10000000"
+  },
+  "expect": "accept",
+  "reason": "amount equals the tier 2 threshold exactly (18-decimal asset)",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "25",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:01:41.619Z\",\"evidenceHash\":\"874d4afaa104c76796d203cd7b02e287d037054cf0b27dfee56878fd30a3643a\",\"resourceId\":\"op_8-rKD_kQRHRMTA3r15HIx-hZ4l0MXoz_I9RXKPNNVvy\",\"salt\":\"0hcUemMPy6DSYoDw8vPctEX9CFiF3idMifGD4d1eSSY=\"}",
+    "terms": "{\"amount\":\"99999999999999999999999999999999999999\",\"asset\":\"nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1\",\"confidential\":true,\"destination_tx_hash\":\"GszX2vESjgipLZGt7DyQJo6VMSB4rVouNNV4R744gMJD\",\"intent_hash\":\"F3Sffcg2q6XvgCbb7tLU3RW4rinSNyVbJbWZRr9o5kk8\",\"receipt_hash\":\"FkCDFxj5DEUnUSGFLFT6bV5Yvr34BSPRx3ydRgdno5GG\",\"recipient\":\"a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90\",\"reference\":\"sha256:a9ec5c4dd1dc6ac187df7d0fd5d6614d96f67120931eae7f2417fdb9687048b8\",\"settlement_tx_hash\":\"71UzYPSQ2txLz3aWNKeWFLiBQWbPpvxoeBTTMevP6AVw\",\"transfer_intent_hash\":\"3p5GZYuqDfCfdvpvcY2YMrPYF4xjZ7V2x1J7SfWVxrgj\",\"tx_hash\":\"GZiZHRv8eezt94hyP1WvRxrow1qQc5F4V16YRYH6y5n3\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90",
+    "salt": "12f7c0b427bf8f9cdefb7bdafe490a51cd0c204b0b4b5b1783de60d747d24fc5",
+    "priceSalt": "254a7aa18207fe6222885e893a3197a8efbb90f56dea719c4107df3b4bb05e20",
+    "asset": "nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1",
+    "amount": "99999999999999999999999999999999999999"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "4733",
+    "b": "27097",
+    "jobId": "8d12191441bd501ed8711f09c37270ab2525ee76aa22dd05264c03fd97957e80",
+    "tier": 4
+  },
+  "public": {
+    "entry": "9fd817279b58d6741108acb4b4075141716c6315595a6ae6cc68d11078d5c32e",
+    "R": "a9ec5c4dd1dc6ac187df7d0fd5d6614d96f67120931eae7f2417fdb9687048b8",
+    "Cp": "8236af25cdf1b721610115daf9dde64af7f6120eb02eb692555d0dff758869a8",
+    "Cprice": "64087fc82cc0ac0fc0b3419ca52005081a39b0efaaba89673d73ce5708e4c715",
+    "nullifier": "13459847e9387627b854c1d3c304bef65cf9e70d34d0b41202d8ce3302aa0e0d",
+    "minUnits": "1000000000"
+  },
+  "expect": "accept",
+  "reason": "valid max-length transfer: 64-char recipient, longest asset id, 38-digit amount, all six settlement hashes",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

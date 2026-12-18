@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "5",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:00:20.767Z\",\"evidenceHash\":\"e63e1ba17ad4625cebb9c68c81e76bcc38a771d949ab502adfb9ca7c0c1da1d6\",\"resourceId\":\"op_oAOGQbsLjKsY_kh_0VudFu-EDsGmO_yD8CyIhyaUkxI\",\"salt\":\"Ci0kQGzBeOZeFdI9hfA9r4YNDebMohvhstJnaFyHK40=\"}",
+    "terms": "{\"amount\":\"1000000000000000000569\",\"asset\":\"nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near\",\"confidential\":true,\"recipient\":\"d816bd89c0703f00450df011b10445309310a458e3531b2d0a14a1d717e5a4b3\",\"reference\":\"sha256:62f8abac8e5f08634706c503032cd39e7f388556447092da75f928e17f0c9861\",\"settlement_tx_hash\":\"DHteUPdcGERkhoNFQs4EeSHopjCB18ceVSaPLpUfBusx\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "d816bd89c0703f00450df011b10445309310a458e3531b2d0a14a1d717e5a4b3",
+    "salt": "b1cfb4a2fd6ea2ceb6e02861ea998e97c987333ad1b290932f3f3fab809f5a45",
+    "priceSalt": "113ffbd449033b68f519b7547e6aab71b2fafb33922e2ac1c22ef05dd41d439a",
+    "asset": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+    "amount": "1000000000000000000569"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "2673",
+    "b": "25485",
+    "jobId": "a3019e486b0bb32cb0c7e6208b3390d30446394e8c259a85fea87728b3cd2a96",
+    "tier": 4
+  },
+  "public": {
+    "entry": "065cc073387e735b597202b2cb5203d991e12a93edbfcce8a71ef1b4277fabf5",
+    "R": "62f8abac8e5f08634706c503032cd39e7f388556447092da75f928e17f0c9861",
+    "Cp": "a8dd551d9e3d77961ae79621f4295828e602d3e69bdde1ad132950362e374937",
+    "Cprice": "38b4652df3b16c3b047515c5b39352d842224a14c030ff174073801b35bc12f5",
+    "nullifier": "c3297ae51615d16e54ef1a7987331d27b86e347363b8aa3b0c8e02d2ac4199c6",
+    "minUnits": "1000000000"
+  },
+  "expect": "accept",
+  "reason": "valid transfer, asset 1 (18 decimals), tier 4",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

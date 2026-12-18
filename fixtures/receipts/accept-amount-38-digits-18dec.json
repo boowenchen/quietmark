@@ -1,0 +1,39 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "28",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:01:54.302Z\",\"evidenceHash\":\"08970482b1d45ef1d0b4a676cd629041f2cee17f3e5d553ca5120d2a8afbb40e\",\"resourceId\":\"op_Poxcs4mZYMWv-l6iQc5F_pl6ZYbEhrmUtyyPvXN4TCZ\",\"salt\":\"vgdwFafLA5R1+k0x8LBJP3H4ZRai4osNEP+1HQ94fiU=\"}",
+    "terms": "{\"amount\":\"10000000000000000000000000000000000000\",\"asset\":\"nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near\",\"confidential\":true,\"recipient\":\"0c1c7a452436e72683f9b41cfd7b23c62d4331256ed66a742ea8c4e5130f8a97\",\"reference\":\"sha256:d03dc516de52acccd1f7ab2a894e64ec0f7d7e8418bfc7387062ef571f520988\",\"transfer_intent_hash\":\"6hK6LpSGueWtbKnbZMxChRK9isX2Qua346TPzsUWpttw\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "0c1c7a452436e72683f9b41cfd7b23c62d4331256ed66a742ea8c4e5130f8a97",
+    "salt": "9416fabb971cf0220d6f6ec4fe5740adf343220dc33fe8d86f14e398451a525c",
+    "priceSalt": "57ad594820aa1fa8091a06df88cfecdd63d9ac0f0a794f326a6e9d506560abda",
+    "asset": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+    "amount": "10000000000000000000000000000000000000"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "3054",
+    "b": "25660",
+    "jobId": "97102246a9c5b5b9b2ae575bfd51e8203ebd35b01d0a2a255e96348a6e58c16f",
+    "tier": 4
+  },
+  "public": {
+    "entry": "881227b8fbd9f6b7bcbcf44af1ff4097a918ec2ffc5acc4867548e934853be26",
+    "R": "d03dc516de52acccd1f7ab2a894e64ec0f7d7e8418bfc7387062ef571f520988",
+    "Cp": "ffd713b9dcb450c3e069cfc27bce9eb0993281d3177d47f9786c14be0f8234d9",
+    "Cprice": "28ad71f7e1434188c389eb69470cde1d7950a7942700b339e33f0bd512efce78",
+    "nullifier": "1d075a8471dbc0e50cc1bbb2e0197cd6a4b14d4ac8fb45adc6a42b8ac97a51d2",
+    "minUnits": "1000000000"
+  },
+  "expect": "accept",
+  "reason": "38-digit amount on an 18-decimal asset",
+  "sdkVerdict": "accept",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

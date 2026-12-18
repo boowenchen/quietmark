@@ -1,0 +1,23 @@
+{
+  "name": "@quietmark/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Static cryptographic audit console, interactive protocol demo, and transparency log explorer for Quietmark.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.4"
+  }
+}

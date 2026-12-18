@@ -1,0 +1,40 @@
+{
+  "receipt": {
+    "version": 1,
+    "origin": "api.agentsonintents.com/log",
+    "leaf_index": "999999",
+    "opening": "near-intents-agent-api/audit/v1\n{\"action\":\"execute.receipt\",\"createdAt\":\"2026-12-18T10:04:44.583Z\",\"evidenceHash\":\"f8a4dbf1c96a520a579206f01d731678d8713dc3ad8b06b7c0036d5bbfacd782\",\"resourceId\":\"op_YltQtAT5Vp2jqMqPpWC6HK0JlDkABUHP_xTpt9EPur0\",\"salt\":\"dIZz6B/NmQFDRZQzVwh/1KYX4a4VvusjoUtf5O2iR1Q=\"}",
+    "terms": "{\"amount\":\"80736\",\"asset\":\"nep141:usdt.tether-token.near\",\"confidential\":true,\"recipient\":\"2e1271cd93a497090308ded683cd9f19120d217801a08c038a9164cf610c16f4\",\"reference\":\"sha256:b641e72a40d09b1f17763ab725de30cd91d194e8177c6306dd11791e2592c545\",\"tx_hash\":\"Bmqrhfswb9X2dscnPvbHNHGgznxcsipwYSZ7K3TZjFZE\",\"type\":\"transfer\"}"
+  },
+  "private": {
+    "recipient": "2e1271cd93a497090308ded683cd9f19120d217801a08c038a9164cf610c16f4",
+    "salt": "e23842f2d84eb0327b066961a3be2ee4717831d337b574faf613b823b6f133e0",
+    "priceSalt": "8d64aef4d27a01ef6a8acd75182be85fef84d9dbb83ac6c716c70fd318247ee2",
+    "asset": "nep141:usdt.tether-token.near",
+    "amount": "80736"
+  },
+  "context": {
+    "chainId": 97,
+    "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "a": "6694",
+    "b": "24142",
+    "jobId": "5e2ff8fa4afcd42ab4d483e0e9f03a74eabf2258364cd4f1df5f0ec0c54510a1",
+    "tier": 0
+  },
+  "public": {
+    "entry": "89992249725aff92230d0f028514162e58929f88a35d29d05175df1566fa0ffd",
+    "R": "b641e72a40d09b1f17763ab725de30cd91d194e8177c6306dd11791e2592c545",
+    "Cp": "b7583e971bbff1f8db8e9c22189f858d0ce6c897e5977614d8956dd41fe5cc63",
+    "Cprice": "337a1e6c8ef2cfee31d25392d431a5a5482f82874b491d2a82d5863b42e0516d",
+    "nullifier": "771beca8dcbc9ea6d8cbcf26bf0d9ac78c92774491bf77ce72329e18fde8e514",
+    "minUnits": "10000"
+  },
+  "expect": "reject",
+  "reason": "inclusion: leaf_index not covered by the head",
+  "sdkVerdict": "reject",
+  "sdkError": "ReceiptNotCoveredError: the trusted checkpoint of size 73 does not cover leaf 999999 yet",
+  "log": {
+    "name": "main",
+    "size": 73
+  }
+}

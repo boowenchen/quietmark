@@ -1,0 +1,80 @@
+forge : warning[reentrancy-no-eth]: external call can be reentered before `_ratings` is updated
+At line:4 char:1
++ forge lint src/QuietmarkRatings.sol src/IQuietmarkRatings.sol src/lib ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning[reentra...ngs` is updated:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    ╭▸ src/QuietmarkRatings.sol:336:17
+    │
+336 │               try reputation.giveFeedback{gas: mirrorBudget}(
+    │ ┏━━━━━━━━━━━━━━━━━┛
+337 │ ┃                 b,
+338 │ ┃                 int128(uint128(rating)),
+339 │ ┃                 0,
+    ‡ ┃
+344 │ ┃                 bytes32(0)
+345 │ ┃             ) {
+    │ ┗━━━━━━━━━━━━━┛
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-no-eth
+
+warning[reentrancy-events]: event emitted after an external call; reentrancy can reorder or fabricate logs that off-cha
+in consumers rely on
+    ╭▸ src/QuietmarkRatings.sol:326:9
+    │
+326 │         emit PaidRating(s.a, s.b, s.jobId, s.tier, s.rating, s.headIndex, s.leafIndex, s.nullifier);
+    │         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-events
+
+warning[reentrancy-events]: event emitted after an external call; reentrancy can reorder or fabricate logs that off-cha
+in consumers rely on
+    ╭▸ src/QuietmarkRatings.sol:348:17
+    │
+348 │                 emit MirrorFailed(b, nullifier);
+    │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-events
+
+warning[reentrancy-events]: event emitted after an external call; reentrancy can reorder or fabricate logs that off-cha
+in consumers rely on
+    ╭▸ src/QuietmarkRatings.sol:351:13
+    │
+351 │             emit MirrorFailed(b, nullifier);
+    │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-events
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/QuietmarkRatings.sol:286:13
+    │
+286 │         if (block.timestamp > s.deadline) revert RatingExpired();
+    │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[unused-return]: return value of an external call is not used
+    ╭▸ src/QuietmarkRatings.sol:371:43
+    │
+371 │         (, , , uint64 latestAcceptedAt) = logClient.latestHead();
+    │                                           ━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/unused-return
+
+warning[unused-return]: return value of an external call is not used
+    ╭▸ src/QuietmarkRatings.sol:376:58
+    │
+376 │         (uint64 cutoffSize, , uint64 cutoffAcceptedAt) = logClient.head(cutoffHeadIndex);
+    │                                                          ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/unused-return
+
+warning[unused-return]: return value of an external call is not used
+    ╭▸ src/QuietmarkRatings.sol:379:43
+    │
+379 │             (, , uint64 prevAcceptedAt) = logClient.head(cutoffHeadIndex - 1);
+    │                                           ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/unused-return
+

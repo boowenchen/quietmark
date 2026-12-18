@@ -1,0 +1,19 @@
+command: node fixtures/sol/gen/live_head.mjs
+fetched at: 2026-12-18T08:52:19.221Z
+requests to NEAR Intents public endpoints: 4
+  GET https://api.agentsonintents.com/tee/witness?nonce=2f747c35ccc0ca27d51f9b40fc298f79fd39e996d586355198eb370243bb4f0c
+  GET https://log.agentsonintents.com/checkpoint
+  GET https://log.agentsonintents.com/tile/0/066.p/180
+  GET https://log.agentsonintents.com/tile/entries/066.p/180
+witness head: size 17076 root a4a32bf14d1b942806f61248b79de2f2079eede6b286c8d53798eaaca8efd872
+witness signature verified with key 598165a18b588f504e159c0e2573d73983ae22bf15cf80d36902276d63a11101 (Node Ed25519); nonce echoed
+leaves 17,024..17,075: leaf hash == SHA-256(0x00 || entry) for all 52 new entries
+recomputed RFC 6962 root over 17,076 leaves == witness-signed root; prefix 17,024 root == 250bec8f...6bc2
+consistency proof 17,024 -> 17,076: 4 hashes
+log checkpoint (signed note) at fetch time:
+api.agentsonintents.com/log
+17076
+pKMr8U0blCgG9hJIt53i8gee7eayhsjVN5jqrKjv2HI=
+
+— api.agentsonintents.com/log UQeUlQ8yaAj/1k3aVucvjteJtcoSEeqjk/WUx5+sNm5WvLp6vD/GAXIM1Mmqewl4EJTWujjliKw+mudNCNM7MnjE8QQ=
+— api.agentsonintents.com/notary ALrr3gAAAABrJOeTWY2ygxElnSoLzjQ7tGRQEJcSOlpEgCmZKyPMMOmuLeQdTebHk0e25l0zhCoY3EM0+HNrP87qPyRawOMtfBfdBg==

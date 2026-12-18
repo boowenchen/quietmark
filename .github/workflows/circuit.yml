@@ -1,0 +1,128 @@
+name: circuit
+
+on:
+  push:
+    branches: [wo-b]
+  workflow_dispatch:
+    inputs:
+      bench:
+        description: Also run the synthetic size benchmark
+        type: boolean
+        default: false
+
+concurrency:
+  group: circuit-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  NARGO_VERSION: 1.0.0
+  BB_VERSION: 6.0.0
+  FORGE_STD: v1.18.0
+  FOUNDRY_EVM_VERSION: cancun
+
+jobs:
+  circuit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - uses: actions/cache@v5
+        with:
+          path: |
+            ~/.qm-tools
+            ~/nargo
+          key: qm-tools-nargo-${{ env.NARGO_VERSION }}-bb-${{ env.BB_VERSION }}
+
+      - name: Install nargo and bb (pinned)
+        run: |
+          mkdir -p ~/.qm-tools/bin
+          if [ ! -x ~/.qm-tools/bin/nargo ]; then
+            curl -sSfL "https://github.com/noir-lang/noir/releases/download/v${NARGO_VERSION}/noir-x86_64-unknown-linux-gnu.tar.gz" -o /tmp/noir.tgz
+            mkdir -p /tmp/noir && tar xzf /tmp/noir.tgz -C /tmp/noir
+            cp "$(find /tmp/noir -name nargo -type f | head -1)" ~/.qm-tools/bin/nargo
+          fi
+          if [ ! -x ~/.qm-tools/bin/bb ]; then
+            curl -sSfL "https://registry.npmjs.org/@aztec-foundation/bb-linux-x64/-/bb-linux-x64-${BB_VERSION}.tgz" -o /tmp/bb.tgz
+            mkdir -p /tmp/bbpkg && tar xzf /tmp/bb.tgz -C /tmp/bbpkg
+            cp "$(find /tmp/bbpkg -name bb -type f | head -1)" ~/.qm-tools/bin/bb
+            chmod +x ~/.qm-tools/bin/bb
+          fi
+          echo "$HOME/.qm-tools/bin" >> "$GITHUB_PATH"
+          ~/.qm-tools/bin/nargo --version
+          ~/.qm-tools/bin/bb --version
+          nproc; free -m
+
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.8.6
+
+      - name: Workspace packages (prover, sdk)
+        run: npm install --no-audit --no-fund
+
+      - name: Synthetic fixtures are reproducible
+        run: |
+          node packages/prover/scripts/gen-synthetic.mjs "$RUNNER_TEMP/synthetic"
+          diff -r circuits/receipt/synthetic "$RUNNER_TEMP/synthetic"
+
+      - name: Size benchmark (synthetic circuit)
+        if: ${{ inputs.bench || hashFiles('circuits/receipt/src/main.nr') == '' }}
+        run: |
+          bash circuits/receipt/scripts/bench.sh circuits/receipt/bench circuits/receipt/synthetic/accept-max-length.json out/bench
+          bash circuits/receipt/scripts/sol-check.sh out/bench circuits/receipt/synthetic/accept-max-length.json out/bench/sol
+
+      - name: Receipt circuit benchmark, proofs and verifier
+        if: ${{ hashFiles('circuits/receipt/src/main.nr') != '' }}
+        run: bash circuits/receipt/scripts/bench.sh circuits/receipt circuits/receipt/synthetic/accept-max-length.json out/receipt
+
+      - name: Fixture tests (accept and reject)
+        if: ${{ hashFiles('circuits/receipt/src/main.nr') != '' }}
+        env:
+          QM_CIRCUIT: ${{ github.workspace }}/circuits/receipt/target/quietmark_receipt.json
+        run: node --test --test-reporter=spec packages/prover/test/*.test.mjs 2>&1 | tee out/receipt/fixture-tests.txt
+
+      - name: Solidity verifier tests and gas
+        if: ${{ hashFiles('circuits/receipt/src/main.nr') != '' }}
+        run: |
+          MODE=write
+          [ -f contracts/src/verifier/HonkVerifier.sol ] && MODE=check
+          bash circuits/receipt/scripts/sol-check.sh out/receipt circuits/receipt/synthetic/accept-max-length.json out/receipt/sol "$MODE"
+          cp contracts/test/verifier/ReceiptProofFixture.sol out/receipt/sol/
+
+      - name: JS prover (bb.js, WASM) on the same receipt
+        if: ${{ hashFiles('circuits/receipt/src/main.nr') != '' && hashFiles('packages/prover/bin/qm-prove.mjs') != '' }}
+        run: |
+          /usr/bin/time -v -o out/receipt/js-prove.time node packages/prover/bin/qm-prove.mjs prove \
+            --circuit circuits/receipt/target/quietmark_receipt.json \
+            --fixture circuits/receipt/synthetic/accept-max-length.json --out out/receipt/js
+          grep -E "Elapsed|Maximum resident" out/receipt/js-prove.time
+          node packages/prover/bin/qm-prove.mjs verify --circuit circuits/receipt/target/quietmark_receipt.json --proof out/receipt/js/proof.json
+          cmp packages/prover/circuit/quietmark_receipt.json circuits/receipt/target/quietmark_receipt.json \
+            || node -e "const a=require('./packages/prover/circuit/quietmark_receipt.json').bytecode, b=require('./circuits/receipt/target/quietmark_receipt.json').bytecode; if (a!==b) { console.error('shipped circuit bytecode differs from nargo build'); process.exit(1) }"
+
+      - name: Summary
+        if: always()
+        run: |
+          for f in out/*/summary.txt out/*/sol/summary.txt out/*/sol/sizes.txt; do
+            [ -f "$f" ] && { echo "== $f"; cat "$f"; }
+          done
+          true
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: circuit-out
+          path: |
+            out/
+            circuits/receipt/target/*.json
+            circuits/receipt/bench/target/*.json
+          if-no-files-found: ignore
